@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:56:45.265Z",
+  "updatedAt": "2026-11-28T20:49:48.754Z",
   "instruments": [
     {
       "key": "sp500",
@@ -88,8 +88,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.014,
-      "changePercent": 0.337,
+      "price": 104.035,
+      "changePercent": 0.02,
       "previousClose": 104.32,
       "currency": "USD",
       "history": [
@@ -119,6 +119,48 @@
     }
   ],
   "news": [
+    {
+      "source": "연합뉴스",
+      "title": "증안펀드 20조원까지 커지나…5대 금융 최대 2조씩 검토",
+      "link": "https://www.yna.co.kr/view/AKR20261128040900002",
+      "pubDate": "Sun, 29 Nov 2026 05:35:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
+      "link": "https://www.yna.co.kr/view/AKR20261128040600002",
+      "pubDate": "Sun, 29 Nov 2026 05:34:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용",
+      "link": "https://www.yna.co.kr/view/AKR20261128053100003",
+      "pubDate": "Sun, 29 Nov 2026 05:31:31 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+      "link": "https://www.yna.co.kr/view/AKR20261128000200003",
+      "pubDate": "Sun, 29 Nov 2026 05:31:20 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "관세 15∼25% 줄타기…내달 미국 G20 정상회의 분수령",
+      "link": "https://www.yna.co.kr/view/AKR20261127170900003",
+      "pubDate": "Sun, 29 Nov 2026 05:31:10 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+      "link": "https://www.yna.co.kr/view/AKR20261129002400109",
+      "pubDate": "Sun, 29 Nov 2026 02:33:55 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
+      "link": "https://www.hankyung.com/article/2026112862667",
+      "pubDate": "Sat, 28 Nov 2026 21:51:04 +0900"
+    },
     {
       "source": "연합뉴스",
       "title": "판교신도시 개발 추진한 김윤기 전 건교부 장관 별세",
@@ -166,48 +208,6 @@
       "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자",
       "link": "https://www.hankyung.com/article/202611285956i",
       "pubDate": "Sat, 28 Nov 2026 13:34:46 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'안전자산' 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
-      "link": "https://www.hankyung.com/article/202611262188i",
-      "pubDate": "Sat, 28 Nov 2026 13:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "GS, 동해 AI 데이터센터 첫삽…허태수 \"AI산업 미래 명소될 것\"",
-      "link": "https://www.yna.co.kr/view/AKR20261127140100003",
-      "pubDate": "Sat, 28 Nov 2026 12:05:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[부고] 임문택(IBK연금보험 사장)씨 모친상",
-      "link": "https://www.yna.co.kr/view/AKR20261128027400002",
-      "pubDate": "Sat, 28 Nov 2026 11:17:08 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "춘천시 골목상권 살리기 총력…야시장에 7만9천명 발길",
-      "link": "https://www.yna.co.kr/view/AKR20261127141500062",
-      "pubDate": "Sat, 28 Nov 2026 11:10:00 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "이자 2000만원 넘으면 세금 폭탄? 오해인 경우 많다",
-      "link": "https://www.hankyung.com/article/202611285951i",
-      "pubDate": "Sat, 28 Nov 2026 11:00:10 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "수능 끝나자 3만명 '우르르'…수험생들 푹 빠진 외식 메뉴 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202611275090i",
-      "pubDate": "Sat, 28 Nov 2026 11:00:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[마이더스] 연말정산, 환급 아닌 점검의 시간",
-      "link": "https://www.yna.co.kr/view/AKR20261127066700980",
-      "pubDate": "Sat, 28 Nov 2026 10:30:02 +0900"
     }
   ]
 }
