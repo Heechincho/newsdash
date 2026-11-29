@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:44:17.011Z",
+  "updatedAt": "2026-11-29T09:30:32.209Z",
   "instruments": [
     {
       "key": "sp500",
@@ -80,7 +80,7 @@
         3651.39990234375,
         3561.89990234375,
         3535.800048828125,
-        3639.60009765625
+        3668.5
       ],
       "ok": true
     },
@@ -120,94 +120,94 @@
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261129021000011",
-      "pubDate": "Sun, 29 Nov 2026 10:30:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
-      "link": "https://www.yna.co.kr/view/AKR20261129003900001",
-      "pubDate": "Sun, 29 Nov 2026 10:30:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련",
-      "link": "https://www.yna.co.kr/view/AKR20261129021800003",
-      "pubDate": "Sun, 29 Nov 2026 10:21:51 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "SK, AI 기업 100개 모아 100조원 생태계 구축한다",
-      "link": "https://www.yna.co.kr/view/AKR20261129020300003",
-      "pubDate": "Sun, 29 Nov 2026 10:06:58 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"통관까지 3분\"…CJ대한통운, 인천항에 해상특송센터 본격 가동",
-      "link": "https://www.yna.co.kr/view/AKR20261128040100030",
-      "pubDate": "Sun, 29 Nov 2026 10:00:00 +0900"
+      "source": "한국경제",
+      "title": "흔들리는 증시…'안전자산' 달러·금으로 피신하라",
+      "link": "https://www.hankyung.com/article/2026112971911",
+      "pubDate": "Sun, 29 Nov 2026 17:43:21 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'스시자로' 사러 일본 간다더니…첫 국산 비만약 초도물량 완판",
-      "link": "https://www.hankyung.com/article/2026112965677",
-      "pubDate": "Sun, 29 Nov 2026 09:36:47 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "이랜드월드, 하도급대금 연동 우수기업 선정…공정위원장 표창",
-      "link": "https://www.yna.co.kr/view/AKR20261129017200030",
-      "pubDate": "Sun, 29 Nov 2026 09:28:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "경기도, 내년 지역화폐 예산 194억 감액…시군마다 대책 강구",
-      "link": "https://www.yna.co.kr/view/AKR20261127123400061",
-      "pubDate": "Sun, 29 Nov 2026 09:01:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "전남광주 통합지원금 투자 밑그림 정부에 미리 제시…왜?",
-      "link": "https://www.yna.co.kr/view/AKR20261127121800054",
-      "pubDate": "Sun, 29 Nov 2026 09:01:03 +0900"
+      "title": "9천피때 진입한 ELS 투자자…손실 구간 진입할라 '발동동'",
+      "link": "https://www.hankyung.com/article/2026112971901",
+      "pubDate": "Sun, 29 Nov 2026 17:41:16 +0900"
     },
     {
       "source": "한국경제",
-      "title": "비트코인, 6만달러 회복했지만…\"추가 하락 가능성\" 경고",
-      "link": "https://www.hankyung.com/article/202611274488i",
-      "pubDate": "Sun, 29 Nov 2026 09:00:17 +0900"
+      "title": "中 직구 해상 배송도 3일 시대…통관부터 문앞까지 '원스톱'",
+      "link": "https://www.hankyung.com/article/202611274558i",
+      "pubDate": "Sun, 29 Nov 2026 17:41:00 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"30만원씩 따박따박 넣었는데\"…연말정산 세금 더 줄이는 법 [김연지의 연금빌드업]",
-      "link": "https://www.hankyung.com/article/2026112748776",
-      "pubDate": "Sun, 29 Nov 2026 09:00:12 +0900"
+      "title": "한은, AI 확산 반영한 잠재성장률 공개",
+      "link": "https://www.hankyung.com/article/2026112971961",
+      "pubDate": "Sun, 29 Nov 2026 17:39:10 +0900"
     },
     {
       "source": "한국경제",
-      "title": "기다리는 동안에도 열 수 있는 '코인의 문' [김민승의 ₿피셜]",
-      "link": "https://www.hankyung.com/article/202611274115i",
-      "pubDate": "Sun, 29 Nov 2026 09:00:07 +0900"
+      "title": "캐시카우로 뜬 중압케이블…\"내년 美서만 2조 매출\"",
+      "link": "https://www.hankyung.com/article/2026112971851",
+      "pubDate": "Sun, 29 Nov 2026 17:33:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "전선 수요 폭증하는 초대형 美 데이터센터",
+      "link": "https://www.hankyung.com/article/2026112971881",
+      "pubDate": "Sun, 29 Nov 2026 17:31:24 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "콩·석류로 만든 고보습 화장품",
+      "link": "https://www.hankyung.com/article/2026112971861",
+      "pubDate": "Sun, 29 Nov 2026 17:31:14 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "레미콘값 4.1% 올라…공사비 수억원 더 든다",
+      "link": "https://www.hankyung.com/article/2026112971471",
+      "pubDate": "Sun, 29 Nov 2026 17:12:09 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "AI 전력 수요에 부활한 원전…우라늄 장기계약값 사상 최고",
+      "link": "https://www.hankyung.com/article/2026112971501",
+      "pubDate": "Sun, 29 Nov 2026 17:11:38 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "호텔 60만원·마트 1만원대…성탄 케이크 양극화",
+      "link": "https://www.hankyung.com/article/2026112971491",
+      "pubDate": "Sun, 29 Nov 2026 17:11:14 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "한 알 4500원…'딸기의 왕' 킹스베리",
+      "link": "https://www.hankyung.com/article/2026112971481",
+      "pubDate": "Sun, 29 Nov 2026 17:10:55 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "이자 내느라 지갑 닫는다…\"금리 인상, 소비 회복 지연 우려\"",
+      "link": "https://www.hankyung.com/article/2026112971207",
+      "pubDate": "Sun, 29 Nov 2026 16:52:47 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "수도·가스·종량제봉투까지…더는 못 버틴 지자체, 요금 줄인상",
+      "link": "https://www.hankyung.com/article/2026112971097",
+      "pubDate": "Sun, 29 Nov 2026 16:35:53 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "세무사시험 '3점차 과락' 수험생 \"정답 오류\" 소송냈다 패소",
-      "link": "https://www.yna.co.kr/view/AKR20261128027000004",
-      "pubDate": "Sun, 29 Nov 2026 09:00:04 +0900"
+      "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+      "link": "https://www.yna.co.kr/view/AKR20261129041400001",
+      "pubDate": "Sun, 29 Nov 2026 16:35:11 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
-      "link": "https://www.yna.co.kr/view/AKR20261127164700004",
-      "pubDate": "Sun, 29 Nov 2026 09:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "농협은행, 내년 경영전략 확정…AI 은행·슈퍼플랫폼 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261128051400002",
-      "pubDate": "Sun, 29 Nov 2026 09:00:02 +0900"
+      "source": "한국경제",
+      "title": "[단독] 두께 빼먹은 中 철강, 한국 시장 파고든다…\"6mm라더니 5.1mm\"",
+      "link": "https://www.hankyung.com/article/202611297077i",
+      "pubDate": "Sun, 29 Nov 2026 16:05:46 +0900"
     }
   ]
 }
