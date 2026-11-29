@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:30:32.209Z",
+  "updatedAt": "2026-11-29T18:16:49.932Z",
   "instruments": [
     {
       "key": "sp500",
@@ -88,8 +88,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.035,
-      "changePercent": 0.02,
+      "price": 104.014,
+      "changePercent": 0,
       "previousClose": 104.32,
       "currency": "USD",
       "history": [
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "흔들리는 증시…'안전자산' 달러·금으로 피신하라",
-      "link": "https://www.hankyung.com/article/2026112971911",
-      "pubDate": "Sun, 29 Nov 2026 17:43:21 +0900"
+      "title": "\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'",
+      "link": "https://www.hankyung.com/article/2026112975067",
+      "pubDate": "Sun, 29 Nov 2026 22:13:26 +0900"
     },
     {
       "source": "한국경제",
-      "title": "9천피때 진입한 ELS 투자자…손실 구간 진입할라 '발동동'",
-      "link": "https://www.hankyung.com/article/2026112971901",
-      "pubDate": "Sun, 29 Nov 2026 17:41:16 +0900"
+      "title": "소스 300박스 주문하고 \"연락하지마\"…공정위 '지급명령'",
+      "link": "https://www.hankyung.com/article/2026112974817",
+      "pubDate": "Sun, 29 Nov 2026 21:15:15 +0900"
     },
     {
       "source": "한국경제",
-      "title": "中 직구 해상 배송도 3일 시대…통관부터 문앞까지 '원스톱'",
-      "link": "https://www.hankyung.com/article/202611274558i",
-      "pubDate": "Sun, 29 Nov 2026 17:41:00 +0900"
+      "title": "못난이 과일로 소주 만들었더니…두 달 만에 50만 병 팔렸다 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202611297356i",
+      "pubDate": "Sun, 29 Nov 2026 21:00:03 +0900"
     },
     {
       "source": "한국경제",
-      "title": "한은, AI 확산 반영한 잠재성장률 공개",
-      "link": "https://www.hankyung.com/article/2026112971961",
-      "pubDate": "Sun, 29 Nov 2026 17:39:10 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "캐시카우로 뜬 중압케이블…\"내년 美서만 2조 매출\"",
-      "link": "https://www.hankyung.com/article/2026112971851",
-      "pubDate": "Sun, 29 Nov 2026 17:33:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "전선 수요 폭증하는 초대형 美 데이터센터",
-      "link": "https://www.hankyung.com/article/2026112971881",
-      "pubDate": "Sun, 29 Nov 2026 17:31:24 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "콩·석류로 만든 고보습 화장품",
-      "link": "https://www.hankyung.com/article/2026112971861",
-      "pubDate": "Sun, 29 Nov 2026 17:31:14 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "레미콘값 4.1% 올라…공사비 수억원 더 든다",
-      "link": "https://www.hankyung.com/article/2026112971471",
-      "pubDate": "Sun, 29 Nov 2026 17:12:09 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "AI 전력 수요에 부활한 원전…우라늄 장기계약값 사상 최고",
-      "link": "https://www.hankyung.com/article/2026112971501",
-      "pubDate": "Sun, 29 Nov 2026 17:11:38 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "호텔 60만원·마트 1만원대…성탄 케이크 양극화",
-      "link": "https://www.hankyung.com/article/2026112971491",
-      "pubDate": "Sun, 29 Nov 2026 17:11:14 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "한 알 4500원…'딸기의 왕' 킹스베리",
-      "link": "https://www.hankyung.com/article/2026112971481",
-      "pubDate": "Sun, 29 Nov 2026 17:10:55 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "이자 내느라 지갑 닫는다…\"금리 인상, 소비 회복 지연 우려\"",
-      "link": "https://www.hankyung.com/article/2026112971207",
-      "pubDate": "Sun, 29 Nov 2026 16:52:47 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "수도·가스·종량제봉투까지…더는 못 버틴 지자체, 요금 줄인상",
-      "link": "https://www.hankyung.com/article/2026112971097",
-      "pubDate": "Sun, 29 Nov 2026 16:35:53 +0900"
+      "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
+      "link": "https://www.hankyung.com/article/2026112974177",
+      "pubDate": "Sun, 29 Nov 2026 20:43:18 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
-      "link": "https://www.yna.co.kr/view/AKR20261129041400001",
-      "pubDate": "Sun, 29 Nov 2026 16:35:11 +0900"
+      "title": "미래에셋, '회사채 토큰증권' 내년 2월 발행…토큰증권 본격화하나",
+      "link": "https://www.yna.co.kr/view/AKR20261129054300008",
+      "pubDate": "Sun, 29 Nov 2026 20:02:36 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
+      "link": "https://www.yna.co.kr/view/AKR20261129053400002",
+      "pubDate": "Sun, 29 Nov 2026 19:34:53 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[단독] 두께 빼먹은 中 철강, 한국 시장 파고든다…\"6mm라더니 5.1mm\"",
-      "link": "https://www.hankyung.com/article/202611297077i",
-      "pubDate": "Sun, 29 Nov 2026 16:05:46 +0900"
+      "title": "품질기준 엄격한 日…중국산 발 못붙인다",
+      "link": "https://www.hankyung.com/article/2026112972901",
+      "pubDate": "Sun, 29 Nov 2026 18:22:24 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"철강업 불황에…유통업체, 품질검증없이 수천t씩 들여와\"",
+      "link": "https://www.hankyung.com/article/2026112972921",
+      "pubDate": "Sun, 29 Nov 2026 18:22:11 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
+      "link": "https://www.hankyung.com/article/2026112972701",
+      "pubDate": "Sun, 29 Nov 2026 18:21:21 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "미용시술 에버레스 해외 검색량 급증",
+      "link": "https://www.hankyung.com/article/2026112972691",
+      "pubDate": "Sun, 29 Nov 2026 18:19:25 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "발전설비 시장 뛰어든 항공·선박 엔진 제조사",
+      "link": "https://www.hankyung.com/article/2026112972711",
+      "pubDate": "Sun, 29 Nov 2026 18:19:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
+      "link": "https://www.hankyung.com/article/2026112972671",
+      "pubDate": "Sun, 29 Nov 2026 18:15:45 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "반도체 호황에 더 번 돈 576조…기업 57%·정부 31%·가계 7% 돌아가",
+      "link": "https://www.hankyung.com/article/2026112972661",
+      "pubDate": "Sun, 29 Nov 2026 18:15:45 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "EU '플러그인 하이브리드 규제' 2030년까지 미룬다",
+      "link": "https://www.hankyung.com/article/2026112972371",
+      "pubDate": "Sun, 29 Nov 2026 18:11:29 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "삼성, CES서 손끝까지 인간 닮은 로봇 공개",
+      "link": "https://www.hankyung.com/article/2026112972591",
+      "pubDate": "Sun, 29 Nov 2026 18:10:53 +0900"
     }
   ]
 }
