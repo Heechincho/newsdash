@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:16:49.932Z",
+  "updatedAt": "2026-11-30T00:29:41.797Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 83.08,
-      "changePercent": -0.717,
+      "price": 83.28,
+      "changePercent": 0.241,
       "previousClose": 80.17,
       "currency": "USD",
       "history": [
         80.16999816894531,
         82.05000305175781,
         83.68000030517578,
-        83.08000183105469
+        83.08000183105469,
+        83.27999877929688
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3668.5,
-      "changePercent": 2.915,
+      "price": 3713.2,
+      "changePercent": 1.218,
       "previousClose": 3651.4,
       "currency": "USD",
       "history": [
         3651.39990234375,
         3561.89990234375,
         3535.800048828125,
-        3668.5
+        3639.60009765625,
+        3713.199951171875
       ],
       "ok": true
     },
@@ -88,15 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.014,
-      "changePercent": 0,
+      "price": 104.068,
+      "changePercent": 0.052,
       "previousClose": 104.32,
       "currency": "USD",
       "history": [
         104.31999969482422,
         103.80999755859375,
         103.66999816894531,
-        104.01000213623047
+        104.01000213623047,
+        104.06800079345703
       ],
       "ok": true
     },
@@ -120,94 +123,94 @@
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'",
-      "link": "https://www.hankyung.com/article/2026112975067",
-      "pubDate": "Sun, 29 Nov 2026 22:13:26 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "소스 300박스 주문하고 \"연락하지마\"…공정위 '지급명령'",
-      "link": "https://www.hankyung.com/article/2026112974817",
-      "pubDate": "Sun, 29 Nov 2026 21:15:15 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "못난이 과일로 소주 만들었더니…두 달 만에 50만 병 팔렸다 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202611297356i",
-      "pubDate": "Sun, 29 Nov 2026 21:00:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
-      "link": "https://www.hankyung.com/article/2026112974177",
-      "pubDate": "Sun, 29 Nov 2026 20:43:18 +0900"
+      "source": "연합뉴스",
+      "title": "BBQ, 인도 하이데라바드에 3호점 개점…남인도 공략 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261130034900030",
+      "pubDate": "Mon, 30 Nov 2026 09:23:57 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "미래에셋, '회사채 토큰증권' 내년 2월 발행…토큰증권 본격화하나",
-      "link": "https://www.yna.co.kr/view/AKR20261129054300008",
-      "pubDate": "Sun, 29 Nov 2026 20:02:36 +0900"
+      "title": "군산시, 투자유치 5년 연속 우수…총 6천524억 협약",
+      "link": "https://www.yna.co.kr/view/AKR20261130032700055",
+      "pubDate": "Mon, 30 Nov 2026 09:23:41 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
-      "link": "https://www.yna.co.kr/view/AKR20261129053400002",
-      "pubDate": "Sun, 29 Nov 2026 19:34:53 +0900"
+      "title": "충남도, 기업 맞춤형 AI 인재 직접 키운다…채용까지 연계",
+      "link": "https://www.yna.co.kr/view/AKR20261130034500063",
+      "pubDate": "Mon, 30 Nov 2026 09:19:25 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "DAXA 제3대 의장에 차명훈 코인원 대표",
+      "link": "https://www.yna.co.kr/view/AKR20261130035500002",
+      "pubDate": "Mon, 30 Nov 2026 09:18:41 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "bhc, 미 버지니아주에 세 번째 매장 열어…북미 출점 속도",
+      "link": "https://www.yna.co.kr/view/AKR20261130033300030",
+      "pubDate": "Mon, 30 Nov 2026 09:18:24 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[특징주] 증안펀드 논의에 증시 반등 기대?…증권주 장초반 강세",
+      "link": "https://www.yna.co.kr/view/AKR20261130033800008",
+      "pubDate": "Mon, 30 Nov 2026 09:17:55 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[특징주] 삼전닉스, 장 초반 3%·7%대 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261130033200008",
+      "pubDate": "Mon, 30 Nov 2026 09:17:04 +0900"
     },
     {
       "source": "한국경제",
-      "title": "품질기준 엄격한 日…중국산 발 못붙인다",
-      "link": "https://www.hankyung.com/article/2026112972901",
-      "pubDate": "Sun, 29 Nov 2026 18:22:24 +0900"
+      "title": "원텍, 美 AI 기업 리플렉션 AI에 전략적 투자",
+      "link": "https://www.hankyung.com/article/202611308023i",
+      "pubDate": "Mon, 30 Nov 2026 09:17:00 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"철강업 불황에…유통업체, 품질검증없이 수천t씩 들여와\"",
-      "link": "https://www.hankyung.com/article/2026112972921",
-      "pubDate": "Sun, 29 Nov 2026 18:22:11 +0900"
+      "title": "예약 1위 '이 케이크'…원희 효과에 3500만명 몰렸다",
+      "link": "https://www.hankyung.com/article/202611307931g",
+      "pubDate": "Mon, 30 Nov 2026 09:16:41 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "해태, 경기북부경찰 협업 '꼬마버스 타요' 과자 출시",
+      "link": "https://www.yna.co.kr/view/AKR20261130025500030",
+      "pubDate": "Mon, 30 Nov 2026 09:15:49 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "롯데건설, 1조1천억원 자금조달…내년 준공 현장에 투입",
+      "link": "https://www.yna.co.kr/view/AKR20261130031100003",
+      "pubDate": "Mon, 30 Nov 2026 09:13:53 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "롯데, 서울·부산서 채용박람회…9개 계열사 세 자릿수 채용",
+      "link": "https://www.yna.co.kr/view/AKR20261130025000030",
+      "pubDate": "Mon, 30 Nov 2026 09:09:50 +0900"
     },
     {
       "source": "한국경제",
-      "title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
-      "link": "https://www.hankyung.com/article/2026112972701",
-      "pubDate": "Sun, 29 Nov 2026 18:21:21 +0900"
+      "title": "깨끗한나라, 청주공장에 AI 예지보전 시스템 구축…설비 점검 2분으로 단축",
+      "link": "https://www.hankyung.com/article/202611307996i",
+      "pubDate": "Mon, 30 Nov 2026 09:09:42 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "미용시술 에버레스 해외 검색량 급증",
-      "link": "https://www.hankyung.com/article/2026112972691",
-      "pubDate": "Sun, 29 Nov 2026 18:19:25 +0900"
+      "source": "연합뉴스",
+      "title": "코스피, 2%대 상승…장중 '5천피' 탈환",
+      "link": "https://www.yna.co.kr/view/AKR20261130030900008",
+      "pubDate": "Mon, 30 Nov 2026 09:06:13 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "발전설비 시장 뛰어든 항공·선박 엔진 제조사",
-      "link": "https://www.hankyung.com/article/2026112972711",
-      "pubDate": "Sun, 29 Nov 2026 18:19:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
-      "link": "https://www.hankyung.com/article/2026112972671",
-      "pubDate": "Sun, 29 Nov 2026 18:15:45 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "반도체 호황에 더 번 돈 576조…기업 57%·정부 31%·가계 7% 돌아가",
-      "link": "https://www.hankyung.com/article/2026112972661",
-      "pubDate": "Sun, 29 Nov 2026 18:15:45 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "EU '플러그인 하이브리드 규제' 2030년까지 미룬다",
-      "link": "https://www.hankyung.com/article/2026112972371",
-      "pubDate": "Sun, 29 Nov 2026 18:11:29 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "삼성, CES서 손끝까지 인간 닮은 로봇 공개",
-      "link": "https://www.hankyung.com/article/2026112972591",
-      "pubDate": "Sun, 29 Nov 2026 18:10:53 +0900"
+      "source": "연합뉴스",
+      "title": "[속보] 코스피, 2%대 오르며 '5천피' 탈환 출발",
+      "link": "https://www.yna.co.kr/view/AKR20261130030300008",
+      "pubDate": "Mon, 30 Nov 2026 09:03:08 +0900"
     }
   ]
 }
