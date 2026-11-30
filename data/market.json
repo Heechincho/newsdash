@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T08:55:39.676Z",
+  "updatedAt": "2026-11-30T22:11:16.794Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7297.49,
-      "changePercent": 1.597,
-      "previousClose": 7175.83,
+      "price": 7344.73,
+      "changePercent": 0.647,
+      "previousClose": 6910.39,
       "currency": "USD",
       "history": [
-        6910.39013671875,
         7237.169921875,
         7201.08984375,
         7182.77978515625,
-        7297.490234375
+        7297.490234375,
+        7344.72998046875
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24129.5,
-      "changePercent": 2.305,
-      "previousClose": 23879.2,
+      "price": 24479.207,
+      "changePercent": 1.449,
+      "previousClose": 22617.73,
       "currency": "USD",
       "history": [
-        22617.73046875,
         24089.560546875,
         23733.5390625,
         23585.80078125,
-        24129.5
+        24129.5,
+        24479.20703125
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50774.94,
-      "changePercent": 1.18,
-      "previousClose": 49097.06,
+      "price": 50823.73,
+      "changePercent": 0.096,
+      "previousClose": 48147.33,
       "currency": "USD",
       "history": [
-        48147.328125,
         49595.30859375,
         50018.69921875,
         50182.94921875,
-        50774.94140625
+        50774.94140625,
+        50823.73046875
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 83.93,
-      "changePercent": 1.023,
+      "price": 82.51,
+      "changePercent": -0.686,
       "previousClose": 82.05,
       "currency": "USD",
       "history": [
         82.05000305175781,
         83.68000030517578,
         83.08000183105469,
-        83.93000030517578
+        82.51000213623047
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3680.2,
-      "changePercent": 0.319,
+      "price": 3653.2,
+      "changePercent": -0.417,
       "previousClose": 3561.9,
       "currency": "USD",
       "history": [
         3561.89990234375,
         3535.800048828125,
         3639.60009765625,
-        3680.199951171875
+        3653.199951171875
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.2,
-      "changePercent": 0.179,
+      "price": 104.435,
+      "changePercent": 0.405,
       "previousClose": 103.81,
       "currency": "USD",
       "history": [
         103.80999755859375,
         103.66999816894531,
         104.01000213623047,
-        104.19999694824219
+        104.43499755859375
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 23.29,
-      "changePercent": -2.186,
+      "price": 21.96,
+      "changePercent": -7.77,
       "previousClose": 26.36,
       "currency": "USD",
       "history": [
@@ -113,7 +113,7 @@
         28.290000915527344,
         26.799999237060547,
         23.809999465942383,
-        23.290000915527344
+        21.959999084472656
       ],
       "ok": true
     }
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "광주신세계 3조원대 광천터미널 개발 본궤도…사업 이행 협약",
-      "link": "https://www.yna.co.kr/view/AKR20261130154400054",
-      "pubDate": "Mon, 30 Nov 2026 17:45:23 +0900"
+      "title": "[우분투칼럼] 아프리카와 개발협력(19):식민 지배가 끝나지 않은 코트디부아르",
+      "link": "https://www.yna.co.kr/view/AKR20261127043800898",
+      "pubDate": "Tue, 1 Dec 2026 07:00:06 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "차기 KB국민은행장에 서기원 부행장…\"세대교체 방점\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261130153551002",
-      "pubDate": "Mon, 30 Nov 2026 17:44:06 +0900"
+      "title": "[팩트체크] '소장'으로 산 디지털 콘텐츠, 서비스 종료돼도 볼 수 있나",
+      "link": "https://www.yna.co.kr/view/AKR20261127030000518",
+      "pubDate": "Tue, 1 Dec 2026 06:30:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[속보] 재경위, 안덕수 국세청장 후보자 인사청문보고서 채택",
-      "link": "https://www.yna.co.kr/view/AKR20261130157700001",
-      "pubDate": "Mon, 30 Nov 2026 17:39:06 +0900"
+      "title": "경제심리, 미국 관세충격 이후 최저…\"주가 하락·금리 인상 영향\"",
+      "link": "https://www.yna.co.kr/view/AKR20261130160900002",
+      "pubDate": "Tue, 1 Dec 2026 06:05:01 +0900"
     },
     {
       "source": "한국경제",
-      "title": "그리네타, 3D데이터로 로봇 시장 공략",
-      "link": "https://www.hankyung.com/article/2026113098791",
-      "pubDate": "Mon, 30 Nov 2026 17:38:29 +0900"
+      "title": "\"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유",
+      "link": "https://www.hankyung.com/article/2026113099241",
+      "pubDate": "Tue, 01 Dec 2026 06:00:22 +0900"
     },
     {
       "source": "한국경제",
-      "title": "아이엘, 中업체 손잡고 산업용 로봇 직접 개발",
-      "link": "https://www.hankyung.com/article/2026113098811",
-      "pubDate": "Mon, 30 Nov 2026 17:37:44 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'삼중고' 제지 2강, 또 나란히 종이값 인상",
-      "link": "https://www.hankyung.com/article/2026113098821",
-      "pubDate": "Mon, 30 Nov 2026 17:36:59 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"엔진 하나뿐인 배, 먼바다 못가…제2의 HBM 찾아야\"",
-      "link": "https://www.hankyung.com/article/2026113097931",
-      "pubDate": "Mon, 30 Nov 2026 17:35:15 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"美·中의 AI경쟁 틈새…韓, 대안으로 급부상\"",
-      "link": "https://www.hankyung.com/article/2026113097941",
-      "pubDate": "Mon, 30 Nov 2026 17:33:13 +0900"
+      "title": "\"3년 전엔 수십조 적자였는데\"…반도체 호황에 다시 고개드는 '국민배당론'",
+      "link": "https://www.hankyung.com/article/202611309908g",
+      "pubDate": "Tue, 01 Dec 2026 06:00:20 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "원주 기업 12곳, 강원 백년기업·유망중소기업 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261130156100062",
-      "pubDate": "Mon, 30 Nov 2026 17:32:13 +0900"
+      "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대",
+      "link": "https://www.yna.co.kr/view/AKR20261130121400003",
+      "pubDate": "Tue, 1 Dec 2026 06:00:17 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"조상땅 찾아줍니다\"…임실군, 올해 후손 453명에게 96만㎡",
-      "link": "https://www.yna.co.kr/view/AKR20261130154000055",
-      "pubDate": "Mon, 30 Nov 2026 17:31:23 +0900"
+      "title": "부검 사진 판독·미소독 차량 차단…가축방역에 AI 기법 총동원",
+      "link": "https://www.yna.co.kr/view/AKR20261130135900030",
+      "pubDate": "Tue, 1 Dec 2026 06:00:11 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "케이위더스, 외국인 인재 취업·정착 돕는 '코리아드림' 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261130155100371",
-      "pubDate": "Mon, 30 Nov 2026 17:30:58 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "공정 90% 자동화…中 뚫은 현대차그룹 '수소 전진기지'",
-      "link": "https://www.hankyung.com/article/2026113098061",
-      "pubDate": "Mon, 30 Nov 2026 17:30:33 +0900"
+      "title": "지역창업, 나주 현장서 맛보다…서울시 '찾아가는 넥스트로컬'",
+      "link": "https://www.yna.co.kr/view/AKR20261130153000004",
+      "pubDate": "Tue, 1 Dec 2026 06:00:10 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한일·일한의원연맹, 경협강화 특별결의문…최태원 요청에 화답",
-      "link": "https://www.yna.co.kr/view/AKR20261130063800003",
-      "pubDate": "Mon, 30 Nov 2026 17:30:00 +0900"
+      "title": "대기업 K자형 양극화 심화…고성장 24개사가 영업익 72% 차지",
+      "link": "https://www.yna.co.kr/view/AKR20261130148600003",
+      "pubDate": "Tue, 1 Dec 2026 06:00:09 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "민관 합동 창업지원 '팁스' 유니콘 10곳으로 늘어…비수도권 63%",
+      "link": "https://www.yna.co.kr/view/AKR20261130143300030",
+      "pubDate": "Tue, 1 Dec 2026 06:00:08 +0900"
     },
     {
       "source": "한국경제",
-      "title": "효성그룹, 임원 37명 승진 '역대 최대'",
-      "link": "https://www.hankyung.com/article/2026113098041",
-      "pubDate": "Mon, 30 Nov 2026 17:27:59 +0900"
+      "title": "이틀 만에 8000명 몰렸다…기저귀 회사에 대체 무슨 일이 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202611309375i",
+      "pubDate": "Tue, 01 Dec 2026 06:00:01 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "LG전자, 신선식품용 저온 유통 설비 출시",
-      "link": "https://www.hankyung.com/article/2026113097981",
-      "pubDate": "Mon, 30 Nov 2026 17:27:02 +0900"
+      "source": "연합뉴스",
+      "title": "금융사 IT 예산 중 정보보호 비중 10% 넘어…평균 75억원",
+      "link": "https://www.yna.co.kr/view/AKR20261130152800002",
+      "pubDate": "Tue, 1 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "에코프로비엠 유증에 10월 주식발행 4배 이상↑…올 들어 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261130161100002",
+      "pubDate": "Tue, 1 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "BIS \"물가 반영한 전국 집값 2018년 수준…16분기째 하락\"",
+      "link": "https://www.yna.co.kr/view/AKR20261130143400002",
+      "pubDate": "Tue, 1 Dec 2026 05:55:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "뉴욕유가, 중동 원유 수출 지속에 하락…WTI 0.82%↓",
+      "link": "https://www.yna.co.kr/view/AKR20261201007200072",
+      "pubDate": "Tue, 1 Dec 2026 05:42:15 +0900"
     }
   ]
 }
