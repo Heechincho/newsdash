@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:11:16.794Z",
+  "updatedAt": "2026-12-01T10:58:03.923Z",
   "instruments": [
     {
       "key": "sp500",
@@ -31,7 +31,7 @@
         23733.5390625,
         23585.80078125,
         24129.5,
-        24479.20703125
+        24479.2109375
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 82.51,
-      "changePercent": -0.686,
-      "previousClose": 82.05,
+      "price": 83.54,
+      "changePercent": 1.383,
+      "previousClose": 83.68,
       "currency": "USD",
       "history": [
-        82.05000305175781,
         83.68000030517578,
         83.08000183105469,
-        82.51000213623047
+        82.4000015258789,
+        83.54000091552734
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3653.2,
-      "changePercent": -0.417,
-      "previousClose": 3561.9,
+      "price": 3679.6,
+      "changePercent": 0.376,
+      "previousClose": 3535.8,
       "currency": "USD",
       "history": [
-        3561.89990234375,
         3535.800048828125,
         3639.60009765625,
-        3653.199951171875
+        3665.800048828125,
+        3679.60009765625
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.435,
-      "changePercent": 0.405,
-      "previousClose": 103.81,
+      "price": 104.136,
+      "changePercent": -0.241,
+      "previousClose": 103.67,
       "currency": "USD",
       "history": [
-        103.80999755859375,
         103.66999816894531,
         104.01000213623047,
-        104.43499755859375
+        104.38999938964844,
+        104.13600158691406
       ],
       "ok": true
     },
@@ -104,110 +104,110 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 21.96,
-      "changePercent": -7.77,
-      "previousClose": 26.36,
+      "price": 20.84,
+      "changePercent": -5.098,
+      "previousClose": 28.29,
       "currency": "USD",
       "history": [
-        26.360000610351562,
         28.290000915527344,
         26.799999237060547,
         23.809999465942383,
-        21.959999084472656
+        21.959999084472656,
+        20.84000015258789
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "[우분투칼럼] 아프리카와 개발협력(19):식민 지배가 끝나지 않은 코트디부아르",
-      "link": "https://www.yna.co.kr/view/AKR20261127043800898",
-      "pubDate": "Tue, 1 Dec 2026 07:00:06 +0900"
+      "source": "한국경제",
+      "title": "탑텐은 강남, 마르디는 명동…K패션 오프라인 전쟁 불붙는다 [장서우의 하입:hype]",
+      "link": "https://www.hankyung.com/article/202612012070i",
+      "pubDate": "Tue, 01 Dec 2026 19:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[팩트체크] '소장'으로 산 디지털 콘텐츠, 서비스 종료돼도 볼 수 있나",
-      "link": "https://www.yna.co.kr/view/AKR20261127030000518",
-      "pubDate": "Tue, 1 Dec 2026 06:30:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "경제심리, 미국 관세충격 이후 최저…\"주가 하락·금리 인상 영향\"",
-      "link": "https://www.yna.co.kr/view/AKR20261130160900002",
-      "pubDate": "Tue, 1 Dec 2026 06:05:01 +0900"
+      "title": "올해 국민연금 지급 예산 1조2천500억원 증액…55조7천600억원",
+      "link": "https://www.yna.co.kr/view/AKR20261201177900530",
+      "pubDate": "Tue, 1 Dec 2026 18:22:04 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유",
-      "link": "https://www.hankyung.com/article/2026113099241",
-      "pubDate": "Tue, 01 Dec 2026 06:00:22 +0900"
+      "title": "박형민 \"25년간 음성인식 연구…'피지컬 AI의 귀' 만들겠다\"",
+      "link": "https://www.hankyung.com/article/2026120127691",
+      "pubDate": "Tue, 01 Dec 2026 18:19:56 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"3년 전엔 수십조 적자였는데\"…반도체 호황에 다시 고개드는 '국민배당론'",
-      "link": "https://www.hankyung.com/article/202611309908g",
-      "pubDate": "Tue, 01 Dec 2026 06:00:20 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대",
-      "link": "https://www.yna.co.kr/view/AKR20261130121400003",
-      "pubDate": "Tue, 1 Dec 2026 06:00:17 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "부검 사진 판독·미소독 차량 차단…가축방역에 AI 기법 총동원",
-      "link": "https://www.yna.co.kr/view/AKR20261130135900030",
-      "pubDate": "Tue, 1 Dec 2026 06:00:11 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "지역창업, 나주 현장서 맛보다…서울시 '찾아가는 넥스트로컬'",
-      "link": "https://www.yna.co.kr/view/AKR20261130153000004",
-      "pubDate": "Tue, 1 Dec 2026 06:00:10 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "대기업 K자형 양극화 심화…고성장 24개사가 영업익 72% 차지",
-      "link": "https://www.yna.co.kr/view/AKR20261130148600003",
-      "pubDate": "Tue, 1 Dec 2026 06:00:09 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "민관 합동 창업지원 '팁스' 유니콘 10곳으로 늘어…비수도권 63%",
-      "link": "https://www.yna.co.kr/view/AKR20261130143300030",
-      "pubDate": "Tue, 1 Dec 2026 06:00:08 +0900"
+      "title": "\"아이 원하면 태국 여성을…\" 창업자 막말에 주가 '날벼락'",
+      "link": "https://www.hankyung.com/article/2026120126397",
+      "pubDate": "Tue, 01 Dec 2026 18:18:43 +0900"
     },
     {
       "source": "한국경제",
-      "title": "이틀 만에 8000명 몰렸다…기저귀 회사에 대체 무슨 일이 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202611309375i",
-      "pubDate": "Tue, 01 Dec 2026 06:00:01 +0900"
+      "title": "삼성, 임직원과 함께 연말 이웃사랑 나눔",
+      "link": "https://www.hankyung.com/article/2026120127681",
+      "pubDate": "Tue, 01 Dec 2026 18:18:26 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "GM 한국사업장, 11월 4만3881대 판매…6개월 연속 증가",
+      "link": "https://www.hankyung.com/article/202612012542g",
+      "pubDate": "Tue, 01 Dec 2026 18:13:53 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[단독] 에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
+      "link": "https://www.hankyung.com/article/2026120126491",
+      "pubDate": "Tue, 01 Dec 2026 18:12:06 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "금융사 IT 예산 중 정보보호 비중 10% 넘어…평균 75억원",
-      "link": "https://www.yna.co.kr/view/AKR20261130152800002",
-      "pubDate": "Tue, 1 Dec 2026 06:00:00 +0900"
+      "title": "민간재해예방기관 '안전혁신 어워즈'…우수기관 6곳 시상",
+      "link": "https://www.yna.co.kr/view/AKR20261201176500530",
+      "pubDate": "Tue, 1 Dec 2026 18:08:09 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "66~75세 노인 빈곤율 사상 첫 20%대로 하락",
+      "link": "https://www.hankyung.com/article/2026120127231",
+      "pubDate": "Tue, 01 Dec 2026 18:02:54 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "삼성重, 美 텍사스서 '바다 위 AI센터' 띄운다",
+      "link": "https://www.hankyung.com/article/2026120126431",
+      "pubDate": "Tue, 01 Dec 2026 18:01:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "두발로 걷는 'LG 클로이드', CES서 신형 휴머노이드 공개",
+      "link": "https://www.hankyung.com/article/2026120126351",
+      "pubDate": "Tue, 01 Dec 2026 18:00:25 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "에코프로비엠 유증에 10월 주식발행 4배 이상↑…올 들어 최대",
-      "link": "https://www.yna.co.kr/view/AKR20261130161100002",
-      "pubDate": "Tue, 1 Dec 2026 06:00:00 +0900"
+      "title": "전주시, 내년 노인일자리 1만3천800여명 모집…8일부터 신청",
+      "link": "https://www.yna.co.kr/view/AKR20261201172400055",
+      "pubDate": "Tue, 1 Dec 2026 18:00:10 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"올영서 못보던 브랜드 들이니 매출 쑥\"…홍대서 벌어진 '분홍빛 전쟁' [장서우의 하입:hype]",
+      "link": "https://www.hankyung.com/article/202612012451i",
+      "pubDate": "Tue, 01 Dec 2026 18:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "세아베스틸, 中 저가 공세에…\"방산·로봇 고부가 철강 집중\"",
+      "link": "https://www.hankyung.com/article/2026120126421",
+      "pubDate": "Tue, 01 Dec 2026 18:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "BIS \"물가 반영한 전국 집값 2018년 수준…16분기째 하락\"",
-      "link": "https://www.yna.co.kr/view/AKR20261130143400002",
-      "pubDate": "Tue, 1 Dec 2026 05:55:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "뉴욕유가, 중동 원유 수출 지속에 하락…WTI 0.82%↓",
-      "link": "https://www.yna.co.kr/view/AKR20261201007200072",
-      "pubDate": "Tue, 1 Dec 2026 05:42:15 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261201167000011",
+      "pubDate": "Tue, 1 Dec 2026 18:00:00 +0900"
     }
   ]
 }
