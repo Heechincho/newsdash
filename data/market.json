@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-03T10:43:49.228Z",
+  "updatedAt": "2026-12-04T07:16:34.763Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7401.26,
-      "changePercent": -0.04,
-      "previousClose": 7201.09,
+      "price": 7405.98,
+      "changePercent": 0.064,
+      "previousClose": 7182.78,
       "currency": "USD",
       "history": [
-        7182.77978515625,
         7297.490234375,
         7344.72998046875,
         7404.2001953125,
-        7401.259765625
+        7401.259765625,
+        7405.97998046875
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24689.012,
-      "changePercent": -0.448,
-      "previousClose": 23733.54,
+      "price": 24773.02,
+      "changePercent": 0.34,
+      "previousClose": 23585.8,
       "currency": "USD",
       "history": [
-        23585.80078125,
         24129.5,
         24479.2109375,
         24800.05078125,
-        24689.009765625
+        24689.009765625,
+        24773.01953125
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 51257.32,
-      "changePercent": 0.632,
-      "previousClose": 50018.7,
+      "price": 51156.87,
+      "changePercent": -0.196,
+      "previousClose": 50182.95,
       "currency": "USD",
       "history": [
-        50182.94921875,
         50774.94140625,
         50823.73046875,
         50935.328125,
-        51257.3203125
+        51257.3203125,
+        51156.87109375
       ],
       "ok": true
     },
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 85.55,
-      "changePercent": -1.655,
+      "price": 84.17,
+      "changePercent": -0.225,
       "previousClose": 82.4,
       "currency": "USD",
       "history": [
         82.4000015258789,
         86.41000366210938,
         86.98999786376953,
-        85.55000305175781
+        84.36000061035156,
+        84.16999816894531
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3745.3,
-      "changePercent": 1.788,
+      "price": 3663.1,
+      "changePercent": -2.859,
       "previousClose": 3665.8,
       "currency": "USD",
       "history": [
         3665.800048828125,
         3627.699951171875,
         3679.5,
-        3745.300048828125
+        3770.89990234375,
+        3663.10009765625
       ],
       "ok": true
     },
@@ -88,15 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.884,
-      "changePercent": 0.046,
+      "price": 105.17,
+      "changePercent": 0.125,
       "previousClose": 104.39,
       "currency": "USD",
       "history": [
         104.38999938964844,
         104.72000122070312,
         104.83999633789062,
-        104.88400268554688
+        105.04000091552734,
+        105.16999816894531
       ],
       "ok": true
     },
@@ -104,8 +107,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 19.95,
-      "changePercent": 8.547,
+      "price": 18.46,
+      "changePercent": 0.435,
       "previousClose": 23.81,
       "currency": "USD",
       "history": [
@@ -113,7 +116,7 @@
         21.959999084472656,
         19.260000228881836,
         18.3799991607666,
-        19.950000762939453
+        18.459999084472656
       ],
       "ok": true
     }
@@ -121,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "[인사] 금융위원회",
-      "link": "https://www.yna.co.kr/view/AKR20261203189100002",
-      "pubDate": "Thu, 3 Dec 2026 19:19:48 +0900"
+      "title": "'AI반도체 밸류체인 투자' 등 ETF 5종, 신규 상장",
+      "link": "https://www.yna.co.kr/view/AKR20261204133500008",
+      "pubDate": "Fri, 4 Dec 2026 16:12:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
-      "link": "https://www.yna.co.kr/view/AKR20261203189900053",
-      "pubDate": "Thu, 3 Dec 2026 19:19:23 +0900"
+      "title": "원주시의회, 지역업체 참여 확대 특위 출범",
+      "link": "https://www.yna.co.kr/view/AKR20261204133600062",
+      "pubDate": "Fri, 4 Dec 2026 16:11:53 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"실손보험 자기부담률 높이면 의료비 감소…4세대 연 59만원↓\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261203134251002",
-      "pubDate": "Thu, 3 Dec 2026 18:48:15 +0900"
+      "title": "CJ, 2027년 정기 임원인사…신임 경영리더 37명 승진",
+      "link": "https://www.yna.co.kr/view/AKR20261204127200030",
+      "pubDate": "Fri, 4 Dec 2026 16:10:29 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
-      "link": "https://www.yna.co.kr/view/AKR20261203184700054",
-      "pubDate": "Thu, 3 Dec 2026 18:20:49 +0900"
+      "title": "하나생명 남궁원·하나저축은행 양동원 대표 연임",
+      "link": "https://www.yna.co.kr/view/AKR20261204128400002",
+      "pubDate": "Fri, 4 Dec 2026 16:08:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한국잡월드 이사장에 박효진 전 전교조 사무처장",
-      "link": "https://www.yna.co.kr/view/AKR20261203185100530",
-      "pubDate": "Thu, 3 Dec 2026 18:20:17 +0900"
+      "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+      "link": "https://www.yna.co.kr/view/AKR20261204127400002",
+      "pubDate": "Fri, 4 Dec 2026 16:08:35 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "與특위, '2037년 65세 정년' 법안 발의…입법 절차 본격화",
-      "link": "https://www.yna.co.kr/view/AKR20261203176200001",
-      "pubDate": "Thu, 3 Dec 2026 18:11:03 +0900"
+      "title": "삼전닉스, 4~7%대 급등하다 6% 급락…7일만 상승세 꺾여(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261204041351008",
+      "pubDate": "Fri, 4 Dec 2026 15:55:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "경기도 소방 인건비 한숨 돌리나…국비 2천억 이상 전망",
-      "link": "https://www.yna.co.kr/view/AKR20261203182100061",
-      "pubDate": "Thu, 3 Dec 2026 18:07:15 +0900"
+      "title": "주택건설협회 전남광주, 취약계층에 난방물품 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261204126800054",
+      "pubDate": "Fri, 4 Dec 2026 15:54:15 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261203175900011",
-      "pubDate": "Thu, 3 Dec 2026 18:00:00 +0900"
+      "title": "서울시 \"고양신사선 등 5차 국가철도망 반영…서북부 교통 개선\"",
+      "link": "https://www.yna.co.kr/view/AKR20261204127000004",
+      "pubDate": "Fri, 4 Dec 2026 15:51:03 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "강원 고성군, 내년 농어촌 기본소득 추진…지역사회 기대감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261203158851062",
-      "pubDate": "Thu, 3 Dec 2026 17:55:07 +0900"
+      "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261204043951008",
+      "pubDate": "Fri, 4 Dec 2026 15:45:03 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "경찰, '심야소집 갑질' DL그룹 회장 수사 속도…내일 고발인 조사",
-      "link": "https://www.yna.co.kr/view/AKR20261203181400004",
-      "pubDate": "Thu, 3 Dec 2026 17:48:32 +0900"
+      "title": "창업진흥원, 'AX 추진계획' 수립…창업지원 서비스에 AI 접목",
+      "link": "https://www.yna.co.kr/view/AKR20261204125700030",
+      "pubDate": "Fri, 4 Dec 2026 15:41:39 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "'도현이법' 상임위 통과에도 유족 반발…\"입증 책임 완화 부족\"",
-      "link": "https://www.yna.co.kr/view/AKR20261203180900062",
-      "pubDate": "Thu, 3 Dec 2026 17:45:39 +0900"
+      "title": "코스피, 7거래일 만에 상승세 꺾여…5% 급락 마감",
+      "link": "https://www.yna.co.kr/view/AKR20261204125300008",
+      "pubDate": "Fri, 4 Dec 2026 15:36:45 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "송미령, 한식당 찾아 한식 인재 양성 논의…\"실전형 교육 강화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261203163500030",
-      "pubDate": "Thu, 3 Dec 2026 17:30:01 +0900"
+      "title": "외국환시세(12월4일·15:30 기준가)",
+      "link": "https://www.yna.co.kr/view/AKR20261204125200002",
+      "pubDate": "Fri, 4 Dec 2026 15:35:31 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[동정] 노용석 중기차관, '벤처캐피탈 송년의 밤' 행사서 유공자 포상",
-      "link": "https://www.yna.co.kr/view/AKR20261203108200030",
-      "pubDate": "Thu, 3 Dec 2026 17:30:01 +0900"
+      "title": "[속보] 코스피, 7거래일만에 상승세 꺾여…5% 급락 마감",
+      "link": "https://www.yna.co.kr/view/AKR20261204124100008",
+      "pubDate": "Fri, 4 Dec 2026 15:34:43 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "KB·하나 이어 신한도 은행장 교체…'변화·혁신'에 무게(종합2보)",
-      "link": "https://www.yna.co.kr/view/AKR20261203167451002",
-      "pubDate": "Thu, 3 Dec 2026 17:24:33 +0900"
+      "title": "삼성증권, 정보유출 고객에 인당 3만원·보상보험 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261204121900008",
+      "pubDate": "Fri, 4 Dec 2026 15:32:24 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "중기부, '모두의 창업' 정보 유출 업체 퇴출…1년간 참여 제한",
-      "link": "https://www.yna.co.kr/view/AKR20261203174000030",
-      "pubDate": "Thu, 3 Dec 2026 17:18:38 +0900"
+      "title": "[외환] 원/달러 환율 1.4원 오른 1,322.7원(15:30 기준가)",
+      "link": "https://www.yna.co.kr/view/AKR20261204123100002",
+      "pubDate": "Fri, 4 Dec 2026 15:30:47 +0900"
     }
   ]
 }
