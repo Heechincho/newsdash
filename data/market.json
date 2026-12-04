@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T16:05:57.072Z",
+  "updatedAt": "2026-12-04T23:12:56.490Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7312.56,
-      "changePercent": -1.261,
+      "price": 7297.07,
+      "changePercent": -1.471,
       "previousClose": 7297.49,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7404.2001953125,
         7401.259765625,
         7405.97998046875,
-        7312.56005859375
+        7297.06982421875
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24186.588,
-      "changePercent": -2.367,
+      "price": 24186.78,
+      "changePercent": -2.366,
       "previousClose": 24129.5,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         24800.05078125,
         24689.009765625,
         24773.01953125,
-        24186.587890625
+        24186.779296875
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 51119.64,
-      "changePercent": -0.073,
+      "price": 50760.79,
+      "changePercent": -0.774,
       "previousClose": 50774.94,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         50935.328125,
         51257.3203125,
         51156.87109375,
-        51119.640625
+        50760.7890625
       ],
       "ok": true
     },
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 82.15,
-      "changePercent": -2.62,
+      "price": 83.07,
+      "changePercent": -1.529,
       "previousClose": 82.4,
       "currency": "USD",
       "history": [
@@ -65,7 +65,7 @@
         86.41000366210938,
         86.98999786376953,
         84.36000061035156,
-        82.1500015258789
+        83.06999969482422
       ],
       "ok": true
     },
@@ -73,8 +73,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3761.9,
-      "changePercent": -0.239,
+      "price": 3820.1,
+      "changePercent": 1.305,
       "previousClose": 3665.8,
       "currency": "USD",
       "history": [
@@ -82,7 +82,7 @@
         3627.699951171875,
         3679.5,
         3770.89990234375,
-        3761.89990234375
+        3820.10009765625
       ],
       "ok": true
     },
@@ -90,8 +90,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.817,
-      "changePercent": -0.211,
+      "price": 104.945,
+      "changePercent": -0.089,
       "previousClose": 104.39,
       "currency": "USD",
       "history": [
@@ -99,7 +99,7 @@
         104.72000122070312,
         104.83999633789062,
         105.04000091552734,
-        104.81700134277344
+        104.94499969482422
       ],
       "ok": true
     },
@@ -107,8 +107,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 21.06,
-      "changePercent": 14.13,
+      "price": 21.67,
+      "changePercent": 17.389,
       "previousClose": 21.96,
       "currency": "USD",
       "history": [
@@ -116,101 +116,101 @@
         19.260000228881836,
         18.3799991607666,
         18.459999084472656,
-        21.059999465942383
+        21.670000076293945
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 5%대 하락",
-      "link": "https://www.hankyung.com/article/202612040890i",
-      "pubDate": "Fri, 04 Dec 2026 23:42:19 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[속보] \"SK하이닉스, 美 450억달러 '낸드 공장 계획' 철회\"",
-      "link": "https://www.hankyung.com/article/2026120408677",
-      "pubDate": "Fri, 04 Dec 2026 22:33:09 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'하룻밤 묵었을 뿐인데 단골 됐다'…호텔 욕실의 은밀한 비밀 [씬메이커]",
-      "link": "https://www.hankyung.com/article/202612048826g",
-      "pubDate": "Fri, 04 Dec 2026 21:00:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+]",
-      "link": "https://www.hankyung.com/article/202612040042g",
-      "pubDate": "Fri, 04 Dec 2026 20:00:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도'",
-      "link": "https://www.hankyung.com/article/2026120407691",
-      "pubDate": "Fri, 04 Dec 2026 19:56:35 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "OECD \"올해 명목성장률 23.6%\"…45년만에 최고",
-      "link": "https://www.hankyung.com/article/2026120406081",
-      "pubDate": "Fri, 04 Dec 2026 19:53:20 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "심상치 않은 비트코인…개당 7000만원도 붕괴됐다",
-      "link": "https://www.hankyung.com/article/2026120407807",
-      "pubDate": "Fri, 04 Dec 2026 19:53:03 +0900"
+      "source": "연합뉴스",
+      "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+      "link": "https://www.yna.co.kr/view/AKR20261204154600003",
+      "pubDate": "Sat, 5 Dec 2026 08:05:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
-      "link": "https://www.yna.co.kr/view/AKR20261204169200002",
-      "pubDate": "Fri, 4 Dec 2026 19:41:03 +0900"
+      "title": "농진원，버섯 부산재 포장재로 스티로폼 대체소재 개발",
+      "link": "https://www.yna.co.kr/view/AKR20261204032100055",
+      "pubDate": "Sat, 5 Dec 2026 08:00:09 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
-      "link": "https://www.yna.co.kr/view/AKR20261204168700030",
-      "pubDate": "Fri, 4 Dec 2026 19:40:10 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
-      "link": "https://www.yna.co.kr/view/AKR20261204165300030",
-      "pubDate": "Fri, 4 Dec 2026 19:39:36 +0900"
+      "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+      "link": "https://www.yna.co.kr/view/AKR20261205016000002",
+      "pubDate": "Sat, 5 Dec 2026 07:57:12 +0900"
     },
     {
       "source": "한국경제",
-      "title": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-      "link": "https://www.hankyung.com/article/2026120407437",
-      "pubDate": "Fri, 04 Dec 2026 19:12:36 +0900"
+      "title": "서학개미, 주식으로 번 돈 지키려면…해 넘기기 전 '이것'해야 [고정삼의 절세GPT]",
+      "link": "https://www.hankyung.com/article/2026120401656",
+      "pubDate": "Sat, 05 Dec 2026 07:00:10 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-      "link": "https://www.yna.co.kr/view/AKR20261204130700002",
-      "pubDate": "Fri, 4 Dec 2026 19:00:01 +0900"
+      "title": "[우분투칼럼] 나이지리아 가스관 두 길…사하라인가 대서양인가",
+      "link": "https://www.yna.co.kr/view/AKR20261203118300898",
+      "pubDate": "Sat, 5 Dec 2026 07:00:09 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
-      "link": "https://www.yna.co.kr/view/AKR20261204159800030",
-      "pubDate": "Fri, 4 Dec 2026 18:32:48 +0900"
+      "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+      "link": "https://www.yna.co.kr/view/AKR20261204108600030",
+      "pubDate": "Sat, 5 Dec 2026 07:00:08 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울전자통신, 151억원 제3자 배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261204161200008",
-      "pubDate": "Fri, 4 Dec 2026 18:19:10 +0900"
+      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205007500071",
+      "pubDate": "Sat, 5 Dec 2026 06:06:19 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+      "link": "https://www.hankyung.com/article/2026120405761",
+      "pubDate": "Sat, 05 Dec 2026 06:00:15 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"개그우먼 꿈 포기했지만\"…식당 알바 뛰던 35세 여성의 반전 [권용훈의 직업불만족(族)]",
+      "link": "https://www.hankyung.com/article/202611275200i",
+      "pubDate": "Sat, 05 Dec 2026 06:00:09 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261204147300011",
-      "pubDate": "Fri, 4 Dec 2026 18:00:01 +0900"
+      "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+      "link": "https://www.yna.co.kr/view/AKR20261204140400003",
+      "pubDate": "Sat, 5 Dec 2026 06:00:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "주유소 기름값 29주째 하락…서울 3주 연속 평균 1천800원대",
+      "link": "https://www.yna.co.kr/view/AKR20261204143000003",
+      "pubDate": "Sat, 5 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
+      "link": "https://www.hankyung.com/article/202612050928i",
+      "pubDate": "Sat, 05 Dec 2026 04:54:50 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+      "link": "https://www.hankyung.com/article/2026120408851",
+      "pubDate": "Sat, 05 Dec 2026 02:03:59 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"솔리다임, 450억달러 규모 美뉴욕 낸드공장 계획 철회\"",
+      "link": "https://www.hankyung.com/article/2026120408861",
+      "pubDate": "Sat, 05 Dec 2026 01:58:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612050916i",
+      "pubDate": "Sat, 05 Dec 2026 01:30:35 +0900"
     }
   ]
 }
