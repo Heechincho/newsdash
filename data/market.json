@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:40:36.969Z",
+  "updatedAt": "2026-12-05T21:34:37.482Z",
   "instruments": [
     {
       "key": "sp500",
@@ -123,6 +123,84 @@
   ],
   "news": [
     {
+      "source": "연합뉴스",
+      "title": "미래대응기금, 중단기채 새 매수처로…30년물 발행 부담은 여전",
+      "link": "https://www.yna.co.kr/view/AKR20261205023000008",
+      "pubDate": "Sun, 6 Dec 2026 06:30:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+      "link": "https://www.yna.co.kr/view/AKR20261205032800008",
+      "pubDate": "Sun, 6 Dec 2026 06:25:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+      "link": "https://www.yna.co.kr/view/AKR20261205039900003",
+      "pubDate": "Sun, 6 Dec 2026 06:25:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "증시 안정·개혁 투트랙 본격화…증안펀드 출자사 규제완화 고심",
+      "link": "https://www.yna.co.kr/view/AKR20261205047900002",
+      "pubDate": "Sun, 6 Dec 2026 06:23:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "코스닥 70% IR 미실시…거래소, 내달 공청회·의무화 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261205025100008",
+      "pubDate": "Sun, 6 Dec 2026 06:20:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261205040600002",
+      "pubDate": "Sun, 6 Dec 2026 06:11:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "정년연장 혜택도 양극화 우려…30인미만 사업장 79% 정년제 없어",
+      "link": "https://www.yna.co.kr/view/AKR20261204138700530",
+      "pubDate": "Sun, 6 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "정년연장 2029년에 구직하는 30세 61만명…3년 늦추면 12만명↓",
+      "link": "https://www.yna.co.kr/view/AKR20261204146600003",
+      "pubDate": "Sun, 6 Dec 2026 06:01:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+      "link": "https://www.yna.co.kr/view/AKR20261205028400008",
+      "pubDate": "Sun, 6 Dec 2026 06:00:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "비에 썩은 귤·줄어든 오징어…농수산업 덮친 이상기후",
+      "link": "https://www.yna.co.kr/view/AKR20261205026700030",
+      "pubDate": "Sun, 6 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑",
+      "link": "https://www.yna.co.kr/view/AKR20261205037600003",
+      "pubDate": "Sun, 6 Dec 2026 05:55:10 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑",
+      "link": "https://www.yna.co.kr/view/AKR20261204174400002",
+      "pubDate": "Sun, 6 Dec 2026 05:53:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+      "link": "https://www.yna.co.kr/view/AKR20261205043400002",
+      "pubDate": "Sun, 6 Dec 2026 05:50:01 +0900"
+    },
+    {
       "source": "한국경제",
       "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
       "link": "https://www.hankyung.com/article/2026120514747",
@@ -133,84 +211,6 @@
       "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
       "link": "https://www.hankyung.com/article/2026120514387",
       "pubDate": "Sat, 05 Dec 2026 20:03:54 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "명품도 위스키도 '파격 세일'…한국인 '쇼핑성지' 문 닫는다 [류은혁의 유통기한]",
-      "link": "https://www.hankyung.com/article/202612040864i",
-      "pubDate": "Sat, 05 Dec 2026 20:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
-      "link": "https://www.yna.co.kr/view/AKR20261205049800030",
-      "pubDate": "Sat, 5 Dec 2026 19:29:54 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261204169900051",
-      "pubDate": "Sat, 5 Dec 2026 19:27:34 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612023072i",
-      "pubDate": "Sat, 05 Dec 2026 18:00:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
-      "link": "https://www.hankyung.com/article/2026120513217",
-      "pubDate": "Sat, 05 Dec 2026 15:30:48 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
-      "link": "https://www.hankyung.com/article/202612049392g",
-      "pubDate": "Sat, 05 Dec 2026 14:57:31 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'60만원 vs 3900원'…크리스마스 앞두고 벌어진 가격 대전",
-      "link": "https://www.hankyung.com/article/2026120512937",
-      "pubDate": "Sat, 05 Dec 2026 14:54:57 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "올리브영만 가는 줄 알았더니…외국인들 지갑 여는 '이곳'",
-      "link": "https://www.hankyung.com/article/2026120512827",
-      "pubDate": "Sat, 05 Dec 2026 14:36:47 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
-      "link": "https://www.yna.co.kr/view/AKR20261205035000030",
-      "pubDate": "Sat, 5 Dec 2026 14:33:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "송미령 장관 \"화천, 지역자산 활용 기본소득 모범 사례\"",
-      "link": "https://www.yna.co.kr/view/AKR20261205021000030",
-      "pubDate": "Sat, 5 Dec 2026 14:00:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"제니처럼 입을래요\"…입는 족족 팔리자 백화점도 '러브콜' [김소연의 얼굴전략]",
-      "link": "https://www.hankyung.com/article/202612040008g",
-      "pubDate": "Sat, 05 Dec 2026 13:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
-      "link": "https://www.yna.co.kr/view/AKR20261205028900530",
-      "pubDate": "Sat, 5 Dec 2026 11:11:05 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"단돈 3000원에 이런 걸\"…연말에 인기 폭발하는 다이소 제품",
-      "link": "https://www.hankyung.com/article/2026120511707",
-      "pubDate": "Sat, 05 Dec 2026 11:02:48 +0900"
     }
   ]
 }
