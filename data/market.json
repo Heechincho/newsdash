@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:12:56.490Z",
+  "updatedAt": "2026-12-05T04:29:13.198Z",
   "instruments": [
     {
       "key": "sp500",
@@ -39,7 +39,7 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50760.79,
+      "price": 50760.8,
       "changePercent": -0.774,
       "previousClose": 50774.94,
       "currency": "USD",
@@ -48,7 +48,7 @@
         50935.328125,
         51257.3203125,
         51156.87109375,
-        50760.7890625
+        50760.80078125
       ],
       "ok": true
     },
@@ -57,7 +57,7 @@
       "label": "WTI유가",
       "symbol": "CL=F",
       "price": 83.07,
-      "changePercent": -1.529,
+      "changePercent": -1.528,
       "previousClose": 82.4,
       "currency": "USD",
       "history": [
@@ -74,7 +74,7 @@
       "label": "금",
       "symbol": "GC=F",
       "price": 3820.1,
-      "changePercent": 1.305,
+      "changePercent": 1.318,
       "previousClose": 3665.8,
       "currency": "USD",
       "history": [
@@ -90,8 +90,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.945,
-      "changePercent": -0.089,
+      "price": 104.898,
+      "changePercent": 0,
       "previousClose": 104.39,
       "currency": "USD",
       "history": [
@@ -99,7 +99,7 @@
         104.72000122070312,
         104.83999633789062,
         105.04000091552734,
-        104.94499969482422
+        104.89800262451172
       ],
       "ok": true
     },
@@ -124,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
-      "link": "https://www.yna.co.kr/view/AKR20261204154600003",
-      "pubDate": "Sat, 5 Dec 2026 08:05:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "농진원，버섯 부산재 포장재로 스티로폼 대체소재 개발",
-      "link": "https://www.yna.co.kr/view/AKR20261204032100055",
-      "pubDate": "Sat, 5 Dec 2026 08:00:09 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
-      "link": "https://www.yna.co.kr/view/AKR20261205016000002",
-      "pubDate": "Sat, 5 Dec 2026 07:57:12 +0900"
+      "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+      "pubDate": "Sat, 5 Dec 2026 11:11:05 +0900"
     },
     {
       "source": "한국경제",
-      "title": "서학개미, 주식으로 번 돈 지키려면…해 넘기기 전 '이것'해야 [고정삼의 절세GPT]",
-      "link": "https://www.hankyung.com/article/2026120401656",
-      "pubDate": "Sat, 05 Dec 2026 07:00:10 +0900"
+      "title": "\"단돈 3000원에 이런 걸\"…연말에 인기 폭발하는 다이소 제품",
+      "link": "https://www.hankyung.com/article/2026120511707",
+      "pubDate": "Sat, 05 Dec 2026 11:02:48 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[우분투칼럼] 나이지리아 가스관 두 길…사하라인가 대서양인가",
-      "link": "https://www.yna.co.kr/view/AKR20261203118300898",
-      "pubDate": "Sat, 5 Dec 2026 07:00:09 +0900"
+      "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+      "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+      "pubDate": "Sat, 5 Dec 2026 10:49:56 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
-      "link": "https://www.yna.co.kr/view/AKR20261204108600030",
-      "pubDate": "Sat, 5 Dec 2026 07:00:08 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261205026100011",
+      "pubDate": "Sat, 5 Dec 2026 10:30:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-      "link": "https://www.yna.co.kr/view/AKR20261205007500071",
-      "pubDate": "Sat, 5 Dec 2026 06:06:19 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
-      "link": "https://www.hankyung.com/article/2026120405761",
-      "pubDate": "Sat, 05 Dec 2026 06:00:15 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"개그우먼 꿈 포기했지만\"…식당 알바 뛰던 35세 여성의 반전 [권용훈의 직업불만족(族)]",
-      "link": "https://www.hankyung.com/article/202611275200i",
-      "pubDate": "Sat, 05 Dec 2026 06:00:09 +0900"
+      "title": "화천군, 캄보디아와 계절근로자 협약…농촌 인력난 해소",
+      "link": "https://www.yna.co.kr/view/AKR20261204135400062",
+      "pubDate": "Sat, 5 Dec 2026 10:10:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
-      "link": "https://www.yna.co.kr/view/AKR20261204140400003",
-      "pubDate": "Sat, 5 Dec 2026 06:00:01 +0900"
+      "title": "용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑",
+      "link": "https://www.yna.co.kr/view/AKR20261204044800061",
+      "pubDate": "Sat, 5 Dec 2026 10:00:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "주유소 기름값 29주째 하락…서울 3주 연속 평균 1천800원대",
-      "link": "https://www.yna.co.kr/view/AKR20261204143000003",
-      "pubDate": "Sat, 5 Dec 2026 06:00:00 +0900"
+      "title": "[바이오사이언스] 식약처 신속심사로 4년간 혁신의약품 62개 허가",
+      "link": "https://www.yna.co.kr/view/AKR20261204154300017",
+      "pubDate": "Sat, 5 Dec 2026 10:00:03 +0900"
     },
     {
       "source": "한국경제",
-      "title": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
-      "link": "https://www.hankyung.com/article/202612050928i",
-      "pubDate": "Sat, 05 Dec 2026 04:54:50 +0900"
+      "title": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]",
+      "link": "https://www.hankyung.com/article/202612023066i",
+      "pubDate": "Sat, 05 Dec 2026 10:00:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
-      "link": "https://www.hankyung.com/article/2026120408851",
-      "pubDate": "Sat, 05 Dec 2026 02:03:59 +0900"
+      "title": "머스크·젠슨 황 '우주 야심'에…한국이 내밀 '비장의 카드' [강경주의 테크X]",
+      "link": "https://www.hankyung.com/article/2026120495856",
+      "pubDate": "Sat, 05 Dec 2026 09:30:01 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"솔리다임, 450억달러 규모 美뉴욕 낸드공장 계획 철회\"",
-      "link": "https://www.hankyung.com/article/2026120408861",
-      "pubDate": "Sat, 05 Dec 2026 01:58:00 +0900"
+      "title": "\"못생기면 어때요\"…고물가에 인기 폭발한 '1만원 삼겹살'",
+      "link": "https://www.hankyung.com/article/2026120511077",
+      "pubDate": "Sat, 05 Dec 2026 09:24:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "전북외국인노동자지원센터 전국평가 1위…국비 6억 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261205022200055",
+      "pubDate": "Sat, 5 Dec 2026 09:20:48 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "안산시, 내년 8국 체제로 첫 조직 개편…미래산업국 등 신설",
+      "link": "https://www.yna.co.kr/view/AKR20261204135900061",
+      "pubDate": "Sat, 5 Dec 2026 09:09:00 +0900"
     },
     {
       "source": "한국경제",
-      "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202612050916i",
-      "pubDate": "Sat, 05 Dec 2026 01:30:35 +0900"
+      "title": "모자 쓰고 20분 만에 '이럴 줄은'…中서 나온 놀라운 연구 결과 [차이나 워치]",
+      "link": "https://www.hankyung.com/article/202612038417i",
+      "pubDate": "Sat, 05 Dec 2026 09:05:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "고프로 제친 中의 두 강자…이젠 세계 1위 놓고 집안싸움",
+      "link": "https://www.hankyung.com/article/202610114594i",
+      "pubDate": "Sat, 05 Dec 2026 09:00:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261204165500002",
+      "pubDate": "Sat, 5 Dec 2026 09:00:02 +0900"
     }
   ]
 }
