@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:44:14.117Z",
+  "updatedAt": "2026-12-06T10:58:20.685Z",
   "instruments": [
     {
       "key": "sp500",
@@ -58,10 +58,9 @@
       "symbol": "CL=F",
       "price": 83.15,
       "changePercent": -1.434,
-      "previousClose": 82.4,
+      "previousClose": 86.41,
       "currency": "USD",
       "history": [
-        82.4000015258789,
         86.41000366210938,
         86.98999786376953,
         84.36000061035156,
@@ -75,10 +74,9 @@
       "symbol": "GC=F",
       "price": 3783.3,
       "changePercent": 0.329,
-      "previousClose": 3665.8,
+      "previousClose": 3627.7,
       "currency": "USD",
       "history": [
-        3665.800048828125,
         3627.699951171875,
         3679.5,
         3770.89990234375,
@@ -92,10 +90,9 @@
       "symbol": "DX-Y.NYB",
       "price": 104.945,
       "changePercent": 0.045,
-      "previousClose": 104.39,
+      "previousClose": 104.72,
       "currency": "USD",
       "history": [
-        104.38999938964844,
         104.72000122070312,
         104.83999633789062,
         105.04000091552734,
@@ -123,94 +120,94 @@
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "서울시, 60세 이상 근무환경 '시니어 동행기업' 30곳 인증",
-      "link": "https://www.yna.co.kr/view/AKR20261205024400004",
-      "pubDate": "Sun, 6 Dec 2026 11:15:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "위례선 트램 건설 현장소장 등 13명에 '서울시 건설상'",
-      "link": "https://www.yna.co.kr/view/AKR20261205024900004",
-      "pubDate": "Sun, 6 Dec 2026 11:15:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "서울시, 2026 중장년 가치동행일자리 성과공유회",
-      "link": "https://www.yna.co.kr/view/AKR20261205025000004",
-      "pubDate": "Sun, 6 Dec 2026 11:15:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "서울시 '서울그린바이오허브' 입주기업 12곳 모집",
-      "link": "https://www.yna.co.kr/view/AKR20261205025200004",
-      "pubDate": "Sun, 6 Dec 2026 11:15:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "건설 추락사고 막을 국민 아이디어 16건 선정…현장 적용 검토",
-      "link": "https://www.yna.co.kr/view/AKR20261204153500530",
-      "pubDate": "Sun, 6 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "국립종자원, 보리·밀 정부 보급종 124t 추가 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261204137800030",
-      "pubDate": "Sun, 6 Dec 2026 11:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\"",
-      "link": "https://www.yna.co.kr/view/AKR20261206013800003",
-      "pubDate": "Sun, 6 Dec 2026 11:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"20대 비정규직 비중 5년 새 40→44%…월평균 임금은 1.6%↓\"",
-      "link": "https://www.yna.co.kr/view/AKR20261206021200003",
-      "pubDate": "Sun, 6 Dec 2026 11:00:00 +0900"
+      "source": "한국경제",
+      "title": "최근 5년 실질임금…20대 '나홀로' 감소",
+      "link": "https://www.hankyung.com/article/2026120623671",
+      "pubDate": "Sun, 06 Dec 2026 18:05:53 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'10억 부자' 54.5만 명…사상 첫 50만·인구 1% 돌파",
-      "link": "https://www.hankyung.com/article/202612061869i",
-      "pubDate": "Sun, 06 Dec 2026 10:48:21 +0900"
+      "title": "연습생 뽑을 필요 없다?…中서 등장한 '신종 아이돌'에 발칵",
+      "link": "https://www.hankyung.com/article/2026120623851",
+      "pubDate": "Sun, 06 Dec 2026 18:02:26 +0900"
     },
     {
       "source": "한국경제",
-      "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
-      "link": "https://www.hankyung.com/article/202612061794i",
-      "pubDate": "Sun, 06 Dec 2026 10:32:12 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261206016700011",
-      "pubDate": "Sun, 6 Dec 2026 10:30:01 +0900"
+      "title": "삼전닉스, 첨단 패키징 강화…후공정업계는 '낙수효과'",
+      "link": "https://www.hankyung.com/article/2026120624321",
+      "pubDate": "Sun, 06 Dec 2026 18:01:31 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"테슬라보다 더 싸게\"…중국산 반값 로보택시의 역습 [최수진의 모빌리티톡]",
-      "link": "https://www.hankyung.com/article/202612040359g",
-      "pubDate": "Sun, 06 Dec 2026 10:30:01 +0900"
+      "title": "옛 동지에서 적으로…로템·LIG '로봇개' 격돌",
+      "link": "https://www.hankyung.com/article/2026120624301",
+      "pubDate": "Sun, 06 Dec 2026 18:00:33 +0900"
     },
     {
       "source": "한국경제",
-      "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
-      "link": "https://www.hankyung.com/article/202612061819g",
-      "pubDate": "Sun, 06 Dec 2026 10:18:46 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "LGU+, 야구 방송 중계에 5G 네트워크 슬라이싱 실증",
-      "link": "https://www.yna.co.kr/view/AKR20261206015700017",
-      "pubDate": "Sun, 6 Dec 2026 10:04:15 +0900"
+      "title": "내년 韓 조선 수주 17% 감소 전망…발주량 줄고 中과 경쟁 격화",
+      "link": "https://www.hankyung.com/article/2026120624271",
+      "pubDate": "Sun, 06 Dec 2026 17:59:31 +0900"
     },
     {
       "source": "한국경제",
-      "title": "“대출부터 갚지 마세요”…월세 300만원 받는 부부의 재테크",
-      "link": "https://www.hankyung.com/article/202612049579i",
-      "pubDate": "Sun, 06 Dec 2026 10:00:05 +0900"
+      "title": "韓 반도체 패키징 거점 떠오른 베트남",
+      "link": "https://www.hankyung.com/article/2026120624311",
+      "pubDate": "Sun, 06 Dec 2026 17:59:20 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "신한금융 '부장 노하우' 담은 AI에이전트 개발",
+      "link": "https://www.hankyung.com/article/2026120624281",
+      "pubDate": "Sun, 06 Dec 2026 17:58:42 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "60t 변압기에 종이 1.6t…AI센터 파고든 제지",
+      "link": "https://www.hankyung.com/article/2026120624481",
+      "pubDate": "Sun, 06 Dec 2026 17:58:10 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'고향사랑기부' 한경과 함께 나눠요",
+      "link": "https://www.hankyung.com/article/2026120624031",
+      "pubDate": "Sun, 06 Dec 2026 17:42:21 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "고향 아니어도, 환급받아도, 다른 기부했어도…혜택은 그대로",
+      "link": "https://www.hankyung.com/article/2026120624241",
+      "pubDate": "Sun, 06 Dec 2026 17:41:34 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"10억 부자 됐어요\"…한국인들 돈 불려준 '효자' 정체",
+      "link": "https://www.hankyung.com/article/2026120623661",
+      "pubDate": "Sun, 06 Dec 2026 17:38:26 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "차세대 사료 원료로 뜨는 곤충…건기식 소재로 영토 넓힌다",
+      "link": "https://www.hankyung.com/article/2026120623471",
+      "pubDate": "Sun, 06 Dec 2026 17:36:21 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "원가 절감에 사활 건 해외기업…분리수거 잘하는 韓에 눈독",
+      "link": "https://www.hankyung.com/article/2026120623481",
+      "pubDate": "Sun, 06 Dec 2026 17:35:43 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "단순 사육 넘어 '기업화' 가속…해외 수주 따고 스마트팜 구축",
+      "link": "https://www.hankyung.com/article/2026120623461",
+      "pubDate": "Sun, 06 Dec 2026 17:35:36 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"백화점 VIP 혜택도 선물\"…신세계, 기프트카드 출시",
+      "link": "https://www.hankyung.com/article/2026120623421",
+      "pubDate": "Sun, 06 Dec 2026 17:34:50 +0900"
     }
   ]
 }
