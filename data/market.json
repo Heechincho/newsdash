@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:10:32.482Z",
+  "updatedAt": "2026-12-07T01:17:19.858Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 83.15,
-      "changePercent": -1.434,
+      "price": 83.25,
+      "changePercent": 0.12,
       "previousClose": 86.41,
       "currency": "USD",
       "history": [
         86.41000366210938,
         86.98999786376953,
         84.36000061035156,
-        83.1500015258789
+        83.1500015258789,
+        83.25
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3783.3,
-      "changePercent": 0.329,
+      "price": 3815.3,
+      "changePercent": 0.846,
       "previousClose": 3627.7,
       "currency": "USD",
       "history": [
         3627.699951171875,
         3679.5,
         3770.89990234375,
-        3783.300048828125
+        3783.300048828125,
+        3815.300048828125
       ],
       "ok": true
     },
@@ -88,15 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.945,
-      "changePercent": 0.045,
+      "price": 104.888,
+      "changePercent": -0.01,
       "previousClose": 104.72,
       "currency": "USD",
       "history": [
         104.72000122070312,
         104.83999633789062,
         105.04000091552734,
-        104.9000015258789
+        104.9000015258789,
+        104.88800048828125
       ],
       "ok": true
     },
@@ -121,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
-      "link": "https://www.yna.co.kr/view/AKR20261207001500071",
-      "pubDate": "Mon, 7 Dec 2026 01:38:43 +0900"
+      "title": "창립 80주년 앞둔 현대건설, 해외 에너지 밸류체인 집중 공략",
+      "link": "https://www.yna.co.kr/view/AKR20261207039300003",
+      "pubDate": "Mon, 7 Dec 2026 10:08:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "GS건설, 사가정·여의도서 1조6천억원 정비사업 수주",
-      "link": "https://www.yna.co.kr/view/AKR20261206028900003",
-      "pubDate": "Sun, 6 Dec 2026 17:23:31 +0900"
+      "title": "한국마즈, 젤리 '스키틀즈 클라우즈' 아시아 최초로 국내 출시",
+      "link": "https://www.yna.co.kr/view/AKR20261207030800030",
+      "pubDate": "Mon, 7 Dec 2026 10:04:43 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
-      "link": "https://www.yna.co.kr/view/AKR20261206027500003",
-      "pubDate": "Sun, 6 Dec 2026 16:00:01 +0900"
+      "title": "정비사업 지연 막는다…성동구 '지연제로 전문가 자문단' 출범",
+      "link": "https://www.yna.co.kr/view/AKR20261207052900004",
+      "pubDate": "Mon, 7 Dec 2026 10:04:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "link": "https://www.yna.co.kr/view/AKR20261206031800011",
-      "pubDate": "Sun, 6 Dec 2026 15:00:00 +0900"
+      "title": "카카오뱅크·비자, 트래블 체크카드 출시…부족액 자동 환전",
+      "link": "https://www.yna.co.kr/view/AKR20261207049800002",
+      "pubDate": "Mon, 7 Dec 2026 10:00:21 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "신대방역 일대 복합 역세권으로…지구단위계획 열람공고",
-      "link": "https://www.yna.co.kr/view/AKR20261206029200004",
-      "pubDate": "Sun, 6 Dec 2026 13:56:01 +0900"
+      "title": "대한상의, 2026 청년 커리어 페어…30여개 기업 참가",
+      "link": "https://www.yna.co.kr/view/AKR20261206040300003",
+      "pubDate": "Mon, 7 Dec 2026 10:00:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "함안군, 말레이시아서 단감 판촉…연 100만달러 농산물 수출협약",
-      "link": "https://www.yna.co.kr/view/AKR20261206028400052",
-      "pubDate": "Sun, 6 Dec 2026 13:36:25 +0900"
+      "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261206026300003",
+      "pubDate": "Mon, 7 Dec 2026 10:00:12 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "롯데, 한일 대학생·대학원생 대상 첫 공동 디자인 공모전",
-      "link": "https://www.yna.co.kr/view/AKR20261206025800030",
-      "pubDate": "Sun, 6 Dec 2026 12:25:07 +0900"
+      "title": "영화·공연 예매 때 '시야 제한석' 미리 알려준다",
+      "link": "https://www.yna.co.kr/view/AKR20261207040700002",
+      "pubDate": "Mon, 7 Dec 2026 10:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
-      "link": "https://www.yna.co.kr/view/AKR20261204131900063",
-      "pubDate": "Sun, 6 Dec 2026 12:00:14 +0900"
+      "title": "[특징주] 보안주, 'AI발 암호체계 위협' 우려에 장 초반 강세",
+      "link": "https://www.yna.co.kr/view/AKR20261207045700008",
+      "pubDate": "Mon, 7 Dec 2026 09:59:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "중기부, 코엑스서 'K-벤처 인베스트먼트 커넥트'…투자전략 공유",
-      "link": "https://www.yna.co.kr/view/AKR20261204170900030",
-      "pubDate": "Sun, 6 Dec 2026 12:00:06 +0900"
+      "title": "한국벤처투자, 미주개발은행과 국내 스타트업 중남미 진출 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261207046600030",
+      "pubDate": "Mon, 7 Dec 2026 09:58:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "대부중개사이트서 등록증 위조·개인정보 불법거래 적발",
-      "link": "https://www.yna.co.kr/view/AKR20261205047200002",
-      "pubDate": "Sun, 6 Dec 2026 12:00:06 +0900"
+      "title": "음저협 전직 고위 간부 2명, 배임수재 혐의로 구속",
+      "link": "https://www.yna.co.kr/view/AKR20261207047000005",
+      "pubDate": "Mon, 7 Dec 2026 09:57:57 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "대한상의, 제주서 찾아가는 사회적가치 페스타 첫 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261206012300003",
-      "pubDate": "Sun, 6 Dec 2026 12:00:04 +0900"
+      "title": "원주시, 마을의 기억 담은 지역문화기록집 발간",
+      "link": "https://www.yna.co.kr/view/AKR20261207048900062",
+      "pubDate": "Mon, 7 Dec 2026 09:56:09 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회",
-      "link": "https://www.yna.co.kr/view/AKR20261206015300003",
-      "pubDate": "Sun, 6 Dec 2026 12:00:04 +0900"
+      "title": "원주시, 청년이 머물고 싶은 산업단지 조성 아이디어 발굴",
+      "link": "https://www.yna.co.kr/view/AKR20261207047900062",
+      "pubDate": "Mon, 7 Dec 2026 09:54:36 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
-      "link": "https://www.yna.co.kr/view/AKR20261206023100003",
-      "pubDate": "Sun, 6 Dec 2026 12:00:00 +0900"
+      "title": "원주시, 옛 원주역 활용·원도심 활성화 해법 모색",
+      "link": "https://www.yna.co.kr/view/AKR20261207047700062",
+      "pubDate": "Mon, 7 Dec 2026 09:53:58 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"1분만 늦어도 1천원 보상\"…쿠팡이츠, '도착 보장' 전국 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261206024300030",
-      "pubDate": "Sun, 6 Dec 2026 11:57:41 +0900"
+      "title": "[머니톡스] 영끌 부동산불패 시대 종말…돈이 일하게 하는 자산가들",
+      "link": "https://www.yna.co.kr/view/AKR20261207041100546",
+      "pubDate": "Mon, 7 Dec 2026 09:53:54 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울시, 60세 이상 근무환경 '시니어 동행기업' 30곳 인증",
-      "link": "https://www.yna.co.kr/view/AKR20261205024400004",
-      "pubDate": "Sun, 6 Dec 2026 11:15:05 +0900"
+      "title": "[게시판] 블록체인 기업 DSRV, '100만불 수출의 탑' 수상",
+      "link": "https://www.yna.co.kr/view/AKR20261207047300002",
+      "pubDate": "Mon, 7 Dec 2026 09:53:42 +0900"
     }
   ]
 }
