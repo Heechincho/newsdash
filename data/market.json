@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-07T09:57:49.933Z",
+  "updatedAt": "2026-12-07T23:44:09.864Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7297.07,
-      "changePercent": -1.471,
-      "previousClose": 7297.49,
+      "price": 7222.54,
+      "changePercent": -1.021,
+      "previousClose": 7344.73,
       "currency": "USD",
       "history": [
-        7344.72998046875,
         7404.2001953125,
         7401.259765625,
         7405.97998046875,
-        7297.06982421875
+        7297.06982421875,
+        7222.5400390625
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24186.78,
-      "changePercent": -2.366,
-      "previousClose": 24129.5,
+      "price": 23826.035,
+      "changePercent": -1.491,
+      "previousClose": 24479.21,
       "currency": "USD",
       "history": [
-        24479.2109375,
         24800.05078125,
         24689.009765625,
         24773.01953125,
-        24186.779296875
+        24186.779296875,
+        23826.03515625
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50760.79,
-      "changePercent": -0.774,
-      "previousClose": 50774.94,
+      "price": 50420.61,
+      "changePercent": -0.67,
+      "previousClose": 50823.73,
       "currency": "USD",
       "history": [
-        50823.73046875,
         50935.328125,
         51257.3203125,
         51156.87109375,
-        50760.7890625
+        50760.7890625,
+        50420.609375
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 83.87,
-      "changePercent": 0.866,
+      "price": 81.21,
+      "changePercent": -0.466,
       "previousClose": 86.99,
       "currency": "USD",
       "history": [
         86.98999786376953,
         84.36000061035156,
         83.1500015258789,
-        83.87000274658203
+        81.20999908447266
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3806.1,
-      "changePercent": 0.603,
+      "price": 3816.8,
+      "changePercent": 0.845,
       "previousClose": 3679.5,
       "currency": "USD",
       "history": [
         3679.5,
         3770.89990234375,
         3783.300048828125,
-        3806.10009765625
+        3816.800048828125
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.735,
-      "changePercent": -0.155,
+      "price": 104.675,
+      "changePercent": -0.213,
       "previousClose": 104.84,
       "currency": "USD",
       "history": [
         104.83999633789062,
         105.04000091552734,
         104.9000015258789,
-        104.73500061035156
+        104.67500305175781
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 21.41,
-      "changePercent": -1.2,
+      "price": 23.26,
+      "changePercent": 7.337,
       "previousClose": 19.26,
       "currency": "USD",
       "history": [
@@ -113,7 +113,7 @@
         18.3799991607666,
         18.459999084472656,
         21.670000076293945,
-        21.40999984741211
+        23.260000228881836
       ],
       "ok": true
     }
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261207155700030",
-      "pubDate": "Mon, 7 Dec 2026 18:52:21 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "한경협 \"내년 성장률 3.9%, 반도체 빼면 1.6%에 그쳐\"",
-      "link": "https://www.hankyung.com/article/2026120749281",
-      "pubDate": "Mon, 07 Dec 2026 18:08:28 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"원전 찬성해도 내 집 앞 안돼\"…국민 70%, 에너지 시설 갈등 '심각'",
-      "link": "https://www.hankyung.com/article/2026120749301",
-      "pubDate": "Mon, 07 Dec 2026 18:08:12 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"주52시간 근로시간 도입…제조업 매출 14% 줄었다\"",
-      "link": "https://www.hankyung.com/article/2026120749311",
-      "pubDate": "Mon, 07 Dec 2026 18:07:41 +0900"
+      "title": "돈줄 마른 전주시, 빚 갚으려 대형사업도 복지도 줄인다",
+      "link": "https://www.yna.co.kr/view/AKR20261208029200055",
+      "pubDate": "Tue, 8 Dec 2026 08:37:59 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수",
-      "link": "https://www.yna.co.kr/view/AKR20261207151100002",
-      "pubDate": "Mon, 7 Dec 2026 18:07:21 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "기준금리보다 낮은 연금보험 공시이율",
-      "link": "https://www.hankyung.com/article/2026120749561",
-      "pubDate": "Mon, 07 Dec 2026 18:04:23 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "지주 임원·부행장도 인사태풍…10명 중 7명 올해 임기 만료",
-      "link": "https://www.hankyung.com/article/2026120749551",
-      "pubDate": "Mon, 07 Dec 2026 18:03:26 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'꼬마 계열사' 수장서 은행장 직행…신한 승계 공식 깬 김정남",
-      "link": "https://www.hankyung.com/article/2026120749521",
-      "pubDate": "Mon, 07 Dec 2026 18:02:25 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "中, 내년 경제정책 최우선에 내수·고용…증시 떠받치고 부동산 침체 막는다",
-      "link": "https://www.hankyung.com/article/202612074923i",
-      "pubDate": "Mon, 07 Dec 2026 18:02:09 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"한 번 뚫리면 재앙\"…반도체·철강·석화 긴장",
-      "link": "https://www.hankyung.com/article/2026120749081",
-      "pubDate": "Mon, 07 Dec 2026 18:02:07 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "제조업체는 왜 랜섬웨어 조직 표적됐나",
-      "link": "https://www.hankyung.com/article/2026120749091",
-      "pubDate": "Mon, 07 Dec 2026 18:01:46 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "신산업 대출·정책성 펀드 투자 손실 나도 금융사 면책",
-      "link": "https://www.hankyung.com/article/2026120749571",
-      "pubDate": "Mon, 07 Dec 2026 18:01:38 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[포토] 신한금융, 청년 창업 지원",
-      "link": "https://www.hankyung.com/article/2026120749531",
-      "pubDate": "Mon, 07 Dec 2026 18:01:05 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "LG엔솔 하루 매출 1100억 날아가…LG, 그룹망 끊고 비상체제",
-      "link": "https://www.hankyung.com/article/2026120749071",
-      "pubDate": "Mon, 07 Dec 2026 18:01:03 +0900"
+      "title": "다올투자, 내년 코스피 4,710∼6,850…\"반도체주 견인 어려워\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208030300008",
+      "pubDate": "Tue, 8 Dec 2026 08:36:44 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "뇌출혈·심근경색 내세운 오메가3 공포마케팅에 '주의'",
-      "link": "https://www.yna.co.kr/view/AKR20261207150800017",
-      "pubDate": "Mon, 7 Dec 2026 18:00:52 +0900"
+      "title": "키움증권 \"미 예산안 협상, 중동 관련 위험 변곡점 가능성\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208029100008",
+      "pubDate": "Tue, 8 Dec 2026 08:33:47 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "신한증권 \"보험, 주주환원 기대…최선호주 삼성생명·DB손보\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208027800008",
+      "pubDate": "Tue, 8 Dec 2026 08:27:15 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "한투증권, 항공주 비중 확대…\"겨울 성수기 LCC 이익 모멘텀\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208026600008",
+      "pubDate": "Tue, 8 Dec 2026 08:21:09 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "李대통령 \"부동산 투기비호 보도에 나쁜통계 인용·조작 많아\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208021900001",
+      "pubDate": "Tue, 8 Dec 2026 08:12:53 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "부산시, 무역의 날 행사…수출 유공 기업인 포상",
+      "link": "https://www.yna.co.kr/view/AKR20261208020800051",
+      "pubDate": "Tue, 8 Dec 2026 08:05:35 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯",
+      "link": "https://www.yna.co.kr/view/AKR20261208021700008",
+      "pubDate": "Tue, 8 Dec 2026 08:03:18 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "마포구 구금고 내년부터 하나은행…\"82년 만에 교체\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208023100004",
+      "pubDate": "Tue, 8 Dec 2026 08:01:24 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[밤 사이 해외뉴스] 테슬라·스페이스X 3조6000억달러 초대형 합병 무산…테슬라 장중 10%대 급락 이유",
+      "link": "https://www.hankyung.com/article/202612085437i",
+      "pubDate": "Tue, 08 Dec 2026 08:01:08 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위",
+      "link": "https://www.yna.co.kr/view/AKR20261208018400002",
+      "pubDate": "Tue, 8 Dec 2026 08:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "부산·경남은행 통합 은행 지향점은 부·울·경 지역 메가뱅크",
+      "link": "https://www.yna.co.kr/view/AKR20261207097700051",
+      "pubDate": "Tue, 8 Dec 2026 07:30:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261208015000011",
+      "pubDate": "Tue, 8 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'버티니까 이런 날도 오네요'…시험 치를 때마다 '매출 폭발'",
+      "link": "https://www.hankyung.com/article/2026120749491",
+      "pubDate": "Tue, 08 Dec 2026 07:00:12 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유통 체크인]",
+      "link": "https://www.hankyung.com/article/202612074161i",
+      "pubDate": "Tue, 08 Dec 2026 07:00:09 +0900"
     }
   ]
 }
