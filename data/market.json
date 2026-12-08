@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:44:09.864Z",
+  "updatedAt": "2026-12-08T08:39:45.607Z",
   "instruments": [
     {
       "key": "sp500",
@@ -31,7 +31,7 @@
         24689.009765625,
         24773.01953125,
         24186.779296875,
-        23826.03515625
+        23826.0390625
       ],
       "ok": true
     },
@@ -39,7 +39,7 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50420.61,
+      "price": 50420.6,
       "changePercent": -0.67,
       "previousClose": 50823.73,
       "currency": "USD",
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.21,
-      "changePercent": -0.466,
-      "previousClose": 86.99,
+      "price": 82.11,
+      "changePercent": 0.637,
+      "previousClose": 84.36,
       "currency": "USD",
       "history": [
-        86.98999786376953,
         84.36000061035156,
         83.1500015258789,
-        81.20999908447266
+        81.58999633789062,
+        82.11000061035156
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3816.8,
-      "changePercent": 0.845,
-      "previousClose": 3679.5,
+      "price": 3805.3,
+      "changePercent": 0.542,
+      "previousClose": 3770.9,
       "currency": "USD",
       "history": [
-        3679.5,
         3770.89990234375,
         3783.300048828125,
-        3816.800048828125
+        3784.800048828125,
+        3805.300048828125
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.675,
-      "changePercent": -0.213,
-      "previousClose": 104.84,
+      "price": 104.727,
+      "changePercent": 0.079,
+      "previousClose": 105.04,
       "currency": "USD",
       "history": [
-        104.83999633789062,
         105.04000091552734,
         104.9000015258789,
-        104.67500305175781
+        104.63999938964844,
+        104.72699737548828
       ],
       "ok": true
     },
@@ -104,16 +104,16 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 23.26,
-      "changePercent": 7.337,
-      "previousClose": 19.26,
+      "price": 22.35,
+      "changePercent": -3.912,
+      "previousClose": 18.38,
       "currency": "USD",
       "history": [
-        19.260000228881836,
         18.3799991607666,
         18.459999084472656,
         21.670000076293945,
-        23.260000228881836
+        23.260000228881836,
+        22.350000381469727
       ],
       "ok": true
     }
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "돈줄 마른 전주시, 빚 갚으려 대형사업도 복지도 줄인다",
-      "link": "https://www.yna.co.kr/view/AKR20261208029200055",
-      "pubDate": "Tue, 8 Dec 2026 08:37:59 +0900"
+      "title": "시장군수구청장 협의회, 고향사랑기부 세액공제 확대 건의",
+      "link": "https://www.yna.co.kr/view/AKR20261208168100054",
+      "pubDate": "Tue, 8 Dec 2026 17:34:27 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "다올투자, 내년 코스피 4,710∼6,850…\"반도체주 견인 어려워\"",
-      "link": "https://www.yna.co.kr/view/AKR20261208030300008",
-      "pubDate": "Tue, 8 Dec 2026 08:36:44 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "키움증권 \"미 예산안 협상, 중동 관련 위험 변곡점 가능성\"",
-      "link": "https://www.yna.co.kr/view/AKR20261208029100008",
-      "pubDate": "Tue, 8 Dec 2026 08:33:47 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "신한증권 \"보험, 주주환원 기대…최선호주 삼성생명·DB손보\"",
-      "link": "https://www.yna.co.kr/view/AKR20261208027800008",
-      "pubDate": "Tue, 8 Dec 2026 08:27:15 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "한투증권, 항공주 비중 확대…\"겨울 성수기 LCC 이익 모멘텀\"",
-      "link": "https://www.yna.co.kr/view/AKR20261208026600008",
-      "pubDate": "Tue, 8 Dec 2026 08:21:09 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "李대통령 \"부동산 투기비호 보도에 나쁜통계 인용·조작 많아\"",
-      "link": "https://www.yna.co.kr/view/AKR20261208021900001",
-      "pubDate": "Tue, 8 Dec 2026 08:12:53 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "부산시, 무역의 날 행사…수출 유공 기업인 포상",
-      "link": "https://www.yna.co.kr/view/AKR20261208020800051",
-      "pubDate": "Tue, 8 Dec 2026 08:05:35 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯",
-      "link": "https://www.yna.co.kr/view/AKR20261208021700008",
-      "pubDate": "Tue, 8 Dec 2026 08:03:18 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "마포구 구금고 내년부터 하나은행…\"82년 만에 교체\"",
-      "link": "https://www.yna.co.kr/view/AKR20261208023100004",
-      "pubDate": "Tue, 8 Dec 2026 08:01:24 +0900"
+      "title": "소비자물가에 마라탕·온라인 구독료 추가…땅콩·유치원비 제외",
+      "link": "https://www.yna.co.kr/view/AKR20261208164900002",
+      "pubDate": "Tue, 8 Dec 2026 17:33:43 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[밤 사이 해외뉴스] 테슬라·스페이스X 3조6000억달러 초대형 합병 무산…테슬라 장중 10%대 급락 이유",
-      "link": "https://www.hankyung.com/article/202612085437i",
-      "pubDate": "Tue, 08 Dec 2026 08:01:08 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위",
-      "link": "https://www.yna.co.kr/view/AKR20261208018400002",
-      "pubDate": "Tue, 8 Dec 2026 08:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "부산·경남은행 통합 은행 지향점은 부·울·경 지역 메가뱅크",
-      "link": "https://www.yna.co.kr/view/AKR20261207097700051",
-      "pubDate": "Tue, 8 Dec 2026 07:30:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261208015000011",
-      "pubDate": "Tue, 8 Dec 2026 07:30:00 +0900"
+      "title": "매출 꺾인 '캠핑계 에르메스'…중국 노려 돌파구 찾는다",
+      "link": "https://www.hankyung.com/article/2026120873651",
+      "pubDate": "Tue, 08 Dec 2026 17:33:19 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'버티니까 이런 날도 오네요'…시험 치를 때마다 '매출 폭발'",
-      "link": "https://www.hankyung.com/article/2026120749491",
-      "pubDate": "Tue, 08 Dec 2026 07:00:12 +0900"
+      "title": "K뷰티 새 판로로 뜬 한의원",
+      "link": "https://www.hankyung.com/article/2026120873641",
+      "pubDate": "Tue, 08 Dec 2026 17:32:50 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유통 체크인]",
-      "link": "https://www.hankyung.com/article/202612074161i",
-      "pubDate": "Tue, 08 Dec 2026 07:00:09 +0900"
+      "title": "삼양, 美 크로거와 협업…'불닭 히트롤' 내놓는다",
+      "link": "https://www.hankyung.com/article/2026120873631",
+      "pubDate": "Tue, 08 Dec 2026 17:32:17 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "스타벅스 줄 세운 '헬로키티'",
+      "link": "https://www.hankyung.com/article/2026120873671",
+      "pubDate": "Tue, 08 Dec 2026 17:31:49 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[포토] 도미노피자, 겨울 신제품 출시",
+      "link": "https://www.hankyung.com/article/2026120873661",
+      "pubDate": "Tue, 08 Dec 2026 17:31:11 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "그리드위즈 \"종속회사 Gridwiz에 200억원 출자\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208167500008",
+      "pubDate": "Tue, 8 Dec 2026 17:31:09 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "KAI, 시너지IB투자와 우주항공 혁신기업 지원 협력",
+      "link": "https://www.yna.co.kr/view/AKR20261208156400003",
+      "pubDate": "Tue, 8 Dec 2026 17:31:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "제주·전남광주 우박에 차량 1천71대 피해…손해율 상승 우려",
+      "link": "https://www.yna.co.kr/view/AKR20261208164500002",
+      "pubDate": "Tue, 8 Dec 2026 17:30:45 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "32세 남성 혼인 비율 9년새 43%→23%…결혼할 때 빚 1.5억(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261208094151002",
+      "pubDate": "Tue, 8 Dec 2026 17:28:25 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "아이진, 50억원 유상증자…㈜한국비엠아이에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261208165300008",
+      "pubDate": "Tue, 8 Dec 2026 17:24:07 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "흥국화재 후순위채 수요예측 미매각…1천억 모집에 600억 참여",
+      "link": "https://www.yna.co.kr/view/AKR20261208163200008",
+      "pubDate": "Tue, 8 Dec 2026 17:22:22 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "공정위 늑장 제재…OK금융 보험사 인수 '암초'",
+      "link": "https://www.hankyung.com/article/2026120872941",
+      "pubDate": "Tue, 08 Dec 2026 17:16:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "11월 중기대출 6조 급증…4년 만에 최대폭 증가",
+      "link": "https://www.hankyung.com/article/2026120873001",
+      "pubDate": "Tue, 08 Dec 2026 17:15:02 +0900"
     }
   ]
 }
