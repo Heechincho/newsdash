@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T19:17:07.838Z",
+  "updatedAt": "2026-12-10T08:22:48.378Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7189.56,
-      "changePercent": -0.93,
+      "price": 7258.07,
+      "changePercent": 0.014,
       "previousClose": 7401.26,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7297.06982421875,
         7222.5400390625,
         7257.080078125,
-        7189.56005859375
+        7258.06982421875
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 23819.871,
-      "changePercent": -0.858,
+      "price": 24063.383,
+      "changePercent": 0.155,
       "previousClose": 24689.01,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         24186.779296875,
         23826.0390625,
         24026.109375,
-        23819.87109375
+        24063.380859375
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50268.01,
-      "changePercent": -0.928,
+      "price": 50735.17,
+      "changePercent": -0.007,
       "previousClose": 51257.32,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         50760.7890625,
         50420.609375,
         50738.80078125,
-        50268.01171875
+        50735.171875
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 82.44,
-      "changePercent": 0.182,
-      "previousClose": 83.15,
+      "price": 81.78,
+      "changePercent": -0.28,
+      "previousClose": 81.59,
       "currency": "USD",
       "history": [
-        83.1500015258789,
         81.58999633789062,
         82.29000091552734,
-        82.44000244140625
+        82.01000213623047,
+        81.77999877929688
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3757.4,
-      "changePercent": -1.046,
-      "previousClose": 3783.3,
+      "price": 3783,
+      "changePercent": -0.495,
+      "previousClose": 3784.8,
       "currency": "USD",
       "history": [
-        3783.300048828125,
         3784.800048828125,
         3797.10009765625,
-        3757.39990234375
+        3801.800048828125,
+        3783
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.129,
-      "changePercent": 0.368,
-      "previousClose": 104.9,
+      "price": 104.861,
+      "changePercent": 0.199,
+      "previousClose": 104.64,
       "currency": "USD",
       "history": [
-        104.9000015258789,
         104.63999938964844,
         104.73999786376953,
-        105.12899780273438
+        104.6500015258789,
+        104.86100006103516
       ],
       "ok": true
     },
@@ -104,110 +104,109 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 21.94,
-      "changePercent": 0.5,
-      "previousClose": 18.46,
+      "price": 20.73,
+      "changePercent": 0,
+      "previousClose": 21.67,
       "currency": "USD",
       "history": [
-        18.459999084472656,
         21.670000076293945,
         23.260000228881836,
         21.829999923706055,
-        21.940000534057617
+        20.729999542236328
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
-      "link": "https://www.hankyung.com/article/2026120903791",
-      "pubDate": "Thu, 10 Dec 2026 02:03:57 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-      "link": "https://www.hankyung.com/article/202612090399i",
-      "pubDate": "Thu, 10 Dec 2026 00:05:20 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
-      "link": "https://www.hankyung.com/article/202612090364i",
-      "pubDate": "Wed, 09 Dec 2026 22:19:22 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
-      "link": "https://www.hankyung.com/article/2026120903727",
-      "pubDate": "Wed, 09 Dec 2026 22:18:45 +0900"
+      "source": "연합뉴스",
+      "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261210165651008",
+      "pubDate": "Thu, 10 Dec 2026 17:18:53 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261209061551003",
-      "pubDate": "Wed, 9 Dec 2026 22:17:20 +0900"
+      "title": "대통령 페루 방문에 잠수함 수출 속도 기대…정기선도 동행할 듯",
+      "link": "https://www.yna.co.kr/view/AKR20261210173200003",
+      "pubDate": "Thu, 10 Dec 2026 17:17:38 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261209180151001",
-      "pubDate": "Wed, 9 Dec 2026 22:10:58 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "美, 반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
-      "link": "https://www.hankyung.com/article/202612090319i",
-      "pubDate": "Wed, 09 Dec 2026 21:23:06 +0900"
+      "title": "우상호 강원지사 \"지방교부세율·지방소비세율 높여야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261210170800062",
+      "pubDate": "Thu, 10 Dec 2026 17:11:25 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261209053551071",
-      "pubDate": "Wed, 9 Dec 2026 21:16:20 +0900"
+      "title": "대구 법원 연호동 신청사 내년 12월 착공·2031년 5월 준공 목표",
+      "link": "https://www.yna.co.kr/view/AKR20261210170500053",
+      "pubDate": "Thu, 10 Dec 2026 17:04:11 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
-      "link": "https://www.yna.co.kr/view/AKR20261209180100001",
-      "pubDate": "Wed, 9 Dec 2026 21:06:53 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"커피 한 잔에 명품 에코백\"…비 오는 새벽에도 '오픈런' [박수림의 요즘 여기]",
-      "link": "https://www.hankyung.com/article/202612099172g",
-      "pubDate": "Wed, 09 Dec 2026 21:00:04 +0900"
+      "title": "한화갤러리아, 파이브가이즈 운영사 350억에 매각…지분 9% 유지",
+      "link": "https://www.yna.co.kr/view/AKR20261210168900030",
+      "pubDate": "Thu, 10 Dec 2026 17:02:41 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
-      "link": "https://www.yna.co.kr/view/AKR20261209177000002",
-      "pubDate": "Wed, 9 Dec 2026 19:55:07 +0900"
+      "title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\"",
+      "link": "https://www.yna.co.kr/view/AKR20261210142500063",
+      "pubDate": "Thu, 10 Dec 2026 17:00:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "산업은행, KDB생명·IBK연금보험 합병 검토",
-      "link": "https://www.yna.co.kr/view/AKR20261209177700002",
-      "pubDate": "Wed, 9 Dec 2026 19:53:16 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
-      "link": "https://www.hankyung.com/article/202612090255i",
-      "pubDate": "Wed, 09 Dec 2026 19:28:25 +0900"
+      "title": "정부 \"북극항로, 연료비 21% 절감…9천TEU급 선박 운항 가능\"",
+      "link": "https://www.yna.co.kr/view/AKR20261210155400051",
+      "pubDate": "Thu, 10 Dec 2026 17:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "홍문표 전 aT 사장 \"하명 감사로 임기 박탈\"…해임 부당성 주장",
-      "link": "https://www.yna.co.kr/view/AKR20261209172900030",
-      "pubDate": "Wed, 9 Dec 2026 18:49:43 +0900"
+      "title": "[게시판] 농식품부, 청주서 '제23회 농어촌물포럼' 개최",
+      "link": "https://www.yna.co.kr/view/AKR20261210142000030",
+      "pubDate": "Thu, 10 Dec 2026 17:00:01 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "물류 현장 누비던 컨설턴트 \"이제 AI로 광고효과 분석\"",
-      "link": "https://www.hankyung.com/article/2026120900531",
-      "pubDate": "Wed, 09 Dec 2026 18:33:52 +0900"
+      "source": "연합뉴스",
+      "title": "식품진흥원-전북중기청, 해외바이어 초청 수출상담",
+      "link": "https://www.yna.co.kr/view/AKR20261210166500055",
+      "pubDate": "Thu, 10 Dec 2026 16:54:39 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "국고채 금리 대체로 상승 …3년물 연 3.628%",
+      "link": "https://www.yna.co.kr/view/AKR20261210165600008",
+      "pubDate": "Thu, 10 Dec 2026 16:45:19 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "AMRO, 내년 한국 성장률 4.0%로 상향…\"반도체 수요 강세 유지\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261210126351002",
+      "pubDate": "Thu, 10 Dec 2026 16:33:55 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
+      "link": "https://www.yna.co.kr/view/AKR20261210160400003",
+      "pubDate": "Thu, 10 Dec 2026 16:18:21 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
+      "link": "https://www.yna.co.kr/view/AKR20261210157400052",
+      "pubDate": "Thu, 10 Dec 2026 16:18:14 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261210156400008",
+      "pubDate": "Thu, 10 Dec 2026 16:14:16 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
+      "link": "https://www.yna.co.kr/view/AKR20261210156700030",
+      "pubDate": "Thu, 10 Dec 2026 16:10:49 +0900"
     }
   ]
 }
