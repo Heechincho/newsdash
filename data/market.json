@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T17:48:24.844Z",
+  "updatedAt": "2026-12-12T08:58:32.272Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7103.35,
-      "changePercent": 0.806,
+      "price": 7066.17,
+      "changePercent": 0.278,
       "previousClose": 7297.07,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7257.080078125,
         7258.06982421875,
         7046.56982421875,
-        7103.35009765625
+        7066.169921875
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 23631.193,
-      "changePercent": 1.272,
+      "price": 23587.96,
+      "changePercent": 1.087,
       "previousClose": 24186.78,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         24026.109375,
         24063.380859375,
         23334.33984375,
-        23631.193359375
+        23587.9609375
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49333.24,
-      "changePercent": 0.376,
+      "price": 48993.88,
+      "changePercent": -0.315,
       "previousClose": 50760.79,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         50738.80078125,
         50735.171875,
         49148.58984375,
-        49333.23828125
+        48993.87890625
       ],
       "ok": true
     },
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 77.09,
-      "changePercent": -5.885,
+      "price": 77.2,
+      "changePercent": -5.75,
       "previousClose": 81.59,
       "currency": "USD",
       "history": [
@@ -65,7 +65,7 @@
         82.29000091552734,
         82.01000213623047,
         81.91000366210938,
-        77.08999633789062
+        77.19999694824219
       ],
       "ok": true
     },
@@ -73,8 +73,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3735.2,
-      "changePercent": -0.283,
+      "price": 3743.7,
+      "changePercent": -0.056,
       "previousClose": 3784.8,
       "currency": "USD",
       "history": [
@@ -82,7 +82,7 @@
         3797.10009765625,
         3801.800048828125,
         3745.800048828125,
-        3735.199951171875
+        3743.699951171875
       ],
       "ok": true
     },
@@ -90,8 +90,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.572,
-      "changePercent": -0.093,
+      "price": 105.493,
+      "changePercent": -0.012,
       "previousClose": 104.64,
       "currency": "USD",
       "history": [
@@ -99,7 +99,7 @@
         104.73999786376953,
         104.6500015258789,
         105.66999816894531,
-        105.5719985961914
+        105.51000213623047
       ],
       "ok": true
     },
@@ -107,8 +107,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 23.45,
-      "changePercent": -10.59,
+      "price": 23.25,
+      "changePercent": -11.361,
       "previousClose": 23.26,
       "currency": "USD",
       "history": [
@@ -116,7 +116,7 @@
         21.829999923706055,
         20.729999542236328,
         26.229999542236328,
-        23.450000762939453
+        23.25
       ],
       "ok": true
     }
@@ -124,93 +124,93 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "[포토] 쌍둥이 판다 “이젠 안녕”",
-      "link": "https://www.hankyung.com/article/2026121151791",
-      "pubDate": "Sat, 12 Dec 2026 00:32:42 +0900"
+      "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
+      "link": "https://www.hankyung.com/article/2026121258477",
+      "pubDate": "Sat, 12 Dec 2026 16:20:20 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"삼성이 선택한 이유는…\" 마케팅 전문가가 본 '갤럭시 이어폰'",
-      "link": "https://www.hankyung.com/article/2026121153097",
-      "pubDate": "Fri, 11 Dec 2026 20:04:04 +0900"
+      "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+      "link": "https://www.hankyung.com/article/2026121258297",
+      "pubDate": "Sat, 12 Dec 2026 15:35:47 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
-      "link": "https://www.yna.co.kr/view/AKR20261211174500003",
-      "pubDate": "Fri, 11 Dec 2026 19:53:07 +0900"
+      "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
+      "link": "https://www.yna.co.kr/view/AKR20261212036100055",
+      "pubDate": "Sat, 12 Dec 2026 15:22:59 +0900"
     },
     {
       "source": "한국경제",
-      "title": "태광그룹, 케이조선 인수 철회",
-      "link": "https://www.hankyung.com/article/2026121153101",
-      "pubDate": "Fri, 11 Dec 2026 19:47:47 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
-      "link": "https://www.yna.co.kr/view/AKR20261211109652008",
-      "pubDate": "Fri, 11 Dec 2026 19:38:26 +0900"
+      "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
+      "link": "https://www.hankyung.com/article/2026121258247",
+      "pubDate": "Sat, 12 Dec 2026 15:15:23 +0900"
     },
     {
       "source": "한국경제",
-      "title": "조원태 한진그룹 회장, 한진칼 최대주주 되찾아",
-      "link": "https://www.hankyung.com/article/2026121152991",
-      "pubDate": "Fri, 11 Dec 2026 19:37:32 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "폴라리스우노 \"TS트릴리온 주식 305억원어치 취득…지분율 51%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261211166200008",
-      "pubDate": "Fri, 11 Dec 2026 18:26:46 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정",
-      "link": "https://www.yna.co.kr/view/AKR20261211166300008",
-      "pubDate": "Fri, 11 Dec 2026 18:26:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "건기식 '아쉬아간다' 먹고 간손상?…식약처 \"국내서 보고 없어\"",
-      "link": "https://www.yna.co.kr/view/AKR20261211163500017",
-      "pubDate": "Fri, 11 Dec 2026 18:14:54 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "업비트·빗썸, 비트코인 새 콜드월렛 주소로 이전",
-      "link": "https://www.yna.co.kr/view/AKR20261211165200002",
-      "pubDate": "Fri, 11 Dec 2026 18:13:52 +0900"
+      "title": "주담대 한도로 좁아진 상급지 선택지, 이주비 승계로 넓힌다",
+      "link": "https://www.hankyung.com/article/202612099656i",
+      "pubDate": "Sat, 12 Dec 2026 15:00:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "이재용 장남 이지호, 美 국적 포기 이어 '위험지역 파병' 자원",
-      "link": "https://www.hankyung.com/article/2026121151751",
-      "pubDate": "Fri, 11 Dec 2026 18:13:41 +0900"
+      "title": "\"이게 된다고?\" 열일 영상 찍었을 뿐인데…4년차 알바의 '기적' [김소연의 얼굴전략]",
+      "link": "https://www.hankyung.com/article/202612114294g",
+      "pubDate": "Sat, 12 Dec 2026 13:00:04 +0900"
     },
     {
       "source": "한국경제",
-      "title": "조원태, 한 달 만에 한진칼 최대주주 탈환…호반과 격차 0.36%p",
-      "link": "https://www.hankyung.com/article/202612115056g",
-      "pubDate": "Fri, 11 Dec 2026 18:13:15 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "韓로날드맥도날드하우스 이사에 조원태",
-      "link": "https://www.hankyung.com/article/2026121151691",
-      "pubDate": "Fri, 11 Dec 2026 18:12:57 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "LG공익재단 이사장에 이명관 前원장",
-      "link": "https://www.hankyung.com/article/2026121151901",
-      "pubDate": "Fri, 11 Dec 2026 18:12:24 +0900"
+      "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]",
+      "link": "https://www.hankyung.com/article/202612099722i",
+      "pubDate": "Sat, 12 Dec 2026 13:00:03 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "강유정 \"한중FTA 후속 협상 타결로 中 현지 해외관광 사업 열려\"",
-      "link": "https://www.yna.co.kr/view/AKR20261211163200030",
-      "pubDate": "Fri, 11 Dec 2026 18:12:22 +0900"
+      "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+      "link": "https://www.yna.co.kr/view/AKR20261211175700002",
+      "pubDate": "Sat, 12 Dec 2026 13:00:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261212030700051",
+      "pubDate": "Sat, 12 Dec 2026 12:22:24 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
+      "link": "https://www.hankyung.com/article/2026121257037",
+      "pubDate": "Sat, 12 Dec 2026 10:58:13 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261212025000011",
+      "pubDate": "Sat, 12 Dec 2026 10:30:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612114005i",
+      "pubDate": "Sat, 12 Dec 2026 10:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
+      "link": "https://www.hankyung.com/article/2026121144446",
+      "pubDate": "Sat, 12 Dec 2026 09:30:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "글로벌 방산 전문가들 서울 집결…“유럽 재무장에 K방산 역할 커질 것”",
+      "link": "https://www.hankyung.com/article/202612125628i",
+      "pubDate": "Sat, 12 Dec 2026 09:14:31 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+      "link": "https://www.yna.co.kr/view/AKR20261211175600003",
+      "pubDate": "Sat, 12 Dec 2026 09:05:00 +0900"
     }
   ]
 }
