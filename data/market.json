@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:23:25.440Z",
+  "updatedAt": "2026-12-14T05:14:46.409Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 77.2,
-      "changePercent": -5.75,
-      "previousClose": 82.29,
+      "price": 78.01,
+      "changePercent": 1.049,
+      "previousClose": 82.01,
       "currency": "USD",
       "history": [
-        82.29000091552734,
         82.01000213623047,
         81.91000366210938,
-        77.19999694824219
+        77.19999694824219,
+        78.01000213623047
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3743.7,
-      "changePercent": -0.056,
-      "previousClose": 3797.1,
+      "price": 3724.4,
+      "changePercent": -0.516,
+      "previousClose": 3801.8,
       "currency": "USD",
       "history": [
-        3797.10009765625,
         3801.800048828125,
         3745.800048828125,
-        3743.699951171875
+        3743.699951171875,
+        3724.39990234375
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.493,
-      "changePercent": -0.012,
-      "previousClose": 104.74,
+      "price": 105.487,
+      "changePercent": -0.018,
+      "previousClose": 104.65,
       "currency": "USD",
       "history": [
-        104.73999786376953,
         104.6500015258789,
         105.66999816894531,
-        105.51000213623047
+        105.51000213623047,
+        105.48699951171875
       ],
       "ok": true
     },
@@ -120,94 +120,94 @@
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "택배 재배송비 4000원 결제하려다…270만원 털린 이유",
-      "link": "https://www.hankyung.com/article/2026121369097",
-      "pubDate": "Sun, 13 Dec 2026 20:28:38 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁'",
-      "link": "https://www.hankyung.com/article/2026121368677",
-      "pubDate": "Sun, 13 Dec 2026 19:52:19 +0900"
+      "source": "연합뉴스",
+      "title": "대우건설, 목동8단지·신월시영 재건축 시공사로…2.4조원 수주",
+      "link": "https://www.yna.co.kr/view/AKR20261214101500003",
+      "pubDate": "Mon, 14 Dec 2026 14:11:30 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[부고] 김대경(쥬비스다이어트 대표이사)씨 부친상(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261213044551030",
-      "pubDate": "Sun, 13 Dec 2026 19:12:29 +0900"
+      "title": "셀트리온, 충남 예산공장 투자 규모 3천억→5천억원 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261214103200063",
+      "pubDate": "Mon, 14 Dec 2026 14:11:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[부고] 김대경(쥬비스다이어트 대표이사)씨 부친상",
-      "link": "https://www.yna.co.kr/view/AKR20261213044500030",
-      "pubDate": "Sun, 13 Dec 2026 18:42:35 +0900"
+      "title": "현대차 새만금투자 본궤도…군산시, 인허가·정주 여건 총력",
+      "link": "https://www.yna.co.kr/view/AKR20261214097600055",
+      "pubDate": "Mon, 14 Dec 2026 14:05:26 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"韓 데이터센터 건설 환경 꼴찌…큰손 MS 떠나면 산업계 피해\"",
-      "link": "https://www.hankyung.com/article/2026121367791",
-      "pubDate": "Sun, 13 Dec 2026 18:27:26 +0900"
+      "source": "연합뉴스",
+      "title": "수은, 피지컬 AI 반도체 기업 '딥엑스'에 200억원 직접투자",
+      "link": "https://www.yna.co.kr/view/AKR20261214097800002",
+      "pubDate": "Mon, 14 Dec 2026 13:58:58 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\"",
-      "link": "https://www.hankyung.com/article/2026121367211",
-      "pubDate": "Sun, 13 Dec 2026 18:26:31 +0900"
+      "source": "연합뉴스",
+      "title": "[경제스냅] IBK기업은행, 소상공인 오케스트라와 연말 연주회",
+      "link": "https://www.yna.co.kr/view/AKR20261214097900002",
+      "pubDate": "Mon, 14 Dec 2026 13:57:34 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"韓 중동 건설 신화 잘 알아…AI·로봇·방산으로 협력 이어가자\"",
-      "link": "https://www.hankyung.com/article/2026121367221",
-      "pubDate": "Sun, 13 Dec 2026 18:25:43 +0900"
+      "source": "연합뉴스",
+      "title": "횡성∼서울 강남 직통 고속버스 내년 1월 4일 운행",
+      "link": "https://www.yna.co.kr/view/AKR20261214099000062",
+      "pubDate": "Mon, 14 Dec 2026 13:54:39 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "[포토] 삼성, CES서 '비스포크 AI 냉장고' 공개",
-      "link": "https://www.hankyung.com/article/2026121367961",
-      "pubDate": "Sun, 13 Dec 2026 18:24:13 +0900"
+      "source": "연합뉴스",
+      "title": "외국인 인플루언서가 알린 한국 농촌여행…콘텐츠 노출 540만회",
+      "link": "https://www.yna.co.kr/view/AKR20261214081300030",
+      "pubDate": "Mon, 14 Dec 2026 13:30:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "韓 재산 세수 비중, 3년째 OECD 1위",
-      "link": "https://www.hankyung.com/article/2026121367891",
-      "pubDate": "Sun, 13 Dec 2026 18:19:45 +0900"
+      "source": "연합뉴스",
+      "title": "지재처, AI 활용한 위조상품 확인 서비스 시범운영",
+      "link": "https://www.yna.co.kr/view/AKR20261214087100063",
+      "pubDate": "Mon, 14 Dec 2026 12:32:01 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "미래기금, '국채 조달금리' 웃도는 수익률 정조준",
-      "link": "https://www.hankyung.com/article/2026121367861",
-      "pubDate": "Sun, 13 Dec 2026 18:19:32 +0900"
+      "source": "연합뉴스",
+      "title": "하숙비·놀이방 이용료도 10만원 이상이면 현금영수증 의무발급",
+      "link": "https://www.yna.co.kr/view/AKR20261214048000002",
+      "pubDate": "Mon, 14 Dec 2026 12:00:12 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "개편된 소비자물가 촉각…금통위 의사록도 공개",
-      "link": "https://www.hankyung.com/article/2026121368031",
-      "pubDate": "Sun, 13 Dec 2026 18:18:48 +0900"
+      "source": "연합뉴스",
+      "title": "하도급대금 1억5천만원 안 준 마이스터건설, 공정위 제재",
+      "link": "https://www.yna.co.kr/view/AKR20261214049700002",
+      "pubDate": "Mon, 14 Dec 2026 12:00:11 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"장사법은 딴판인데\"…불황에도 손님 몰리더니 나란히 일냈다",
-      "link": "https://www.hankyung.com/article/2026121367291",
-      "pubDate": "Sun, 13 Dec 2026 18:11:24 +0900"
+      "source": "연합뉴스",
+      "title": "노동자 5명 숨진 HD현대중, 안전·보건 규칙 위반 798건 적발",
+      "link": "https://www.yna.co.kr/view/AKR20261214045000530",
+      "pubDate": "Mon, 14 Dec 2026 12:00:11 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "롯데마트 'AI 소믈리에' 매장 재고 기반 와인 추천",
-      "link": "https://www.hankyung.com/article/2026121367301",
-      "pubDate": "Sun, 13 Dec 2026 18:10:55 +0900"
+      "source": "연합뉴스",
+      "title": "교육부, 'BK21 5단계 사업' 기본계획 시안 공청회",
+      "link": "https://www.yna.co.kr/view/AKR20261214064600530",
+      "pubDate": "Mon, 14 Dec 2026 12:00:10 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"딸기값 왜 이래?\"…1만8000원 주고 사 먹었는데 '대반전'",
-      "link": "https://www.hankyung.com/article/2026121367311",
-      "pubDate": "Sun, 13 Dec 2026 18:08:49 +0900"
+      "source": "연합뉴스",
+      "title": "작년 신혼부부 97만쌍 '첫 반등'…절반은 자녀 없어",
+      "link": "https://www.yna.co.kr/view/AKR20261214066700002",
+      "pubDate": "Mon, 14 Dec 2026 12:00:07 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "삼익·콜텍 '악기 위탁생산'…K팝 덕에 수출 60% 뛰었다",
-      "link": "https://www.hankyung.com/article/2026121368111",
-      "pubDate": "Sun, 13 Dec 2026 18:08:06 +0900"
+      "source": "연합뉴스",
+      "title": "청년 고용보험 가입자 51개월 연속 감소…경력직 선호·AI 영향",
+      "link": "https://www.yna.co.kr/view/AKR20261214075200530",
+      "pubDate": "Mon, 14 Dec 2026 12:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "\"저비용항공사 종합만족도 3.62점…불만·피해 64%는 운항 지연\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211134800030",
+      "pubDate": "Mon, 14 Dec 2026 12:00:03 +0900"
     }
   ]
 }
