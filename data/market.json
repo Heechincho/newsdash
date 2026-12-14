@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-14T05:14:46.409Z",
+  "updatedAt": "2026-12-14T22:55:55.723Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7066.17,
-      "changePercent": 0.278,
-      "previousClose": 7297.07,
+      "price": 6984.58,
+      "changePercent": -1.155,
+      "previousClose": 7222.54,
       "currency": "USD",
       "history": [
-        7222.5400390625,
         7257.080078125,
         7258.06982421875,
         7046.56982421875,
-        7066.169921875
+        7066.169921875,
+        6984.580078125
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 23587.96,
-      "changePercent": 1.087,
-      "previousClose": 24186.78,
+      "price": 23308.75,
+      "changePercent": -1.184,
+      "previousClose": 23826.04,
       "currency": "USD",
       "history": [
-        23826.0390625,
         24026.109375,
         24063.380859375,
         23334.33984375,
-        23587.9609375
+        23587.9609375,
+        23308.75
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 48993.88,
-      "changePercent": -0.315,
-      "previousClose": 50760.79,
+      "price": 48499.55,
+      "changePercent": -1.009,
+      "previousClose": 50420.61,
       "currency": "USD",
       "history": [
-        50420.609375,
         50738.80078125,
         50735.171875,
         49148.58984375,
-        48993.87890625
+        48993.87890625,
+        48499.55078125
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 78.01,
-      "changePercent": 1.049,
+      "price": 77.31,
+      "changePercent": 0.142,
       "previousClose": 82.01,
       "currency": "USD",
       "history": [
         82.01000213623047,
         81.91000366210938,
         77.19999694824219,
-        78.01000213623047
+        77.30999755859375
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3724.4,
-      "changePercent": -0.516,
+      "price": 3686.5,
+      "changePercent": -1.528,
       "previousClose": 3801.8,
       "currency": "USD",
       "history": [
         3801.800048828125,
         3745.800048828125,
         3743.699951171875,
-        3724.39990234375
+        3686.5
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.487,
-      "changePercent": -0.018,
+      "price": 105.904,
+      "changePercent": 0.377,
       "previousClose": 104.65,
       "currency": "USD",
       "history": [
         104.6500015258789,
         105.66999816894531,
         105.51000213623047,
-        105.48699951171875
+        105.90399932861328
       ],
       "ok": true
     },
@@ -104,16 +104,16 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 23.25,
-      "changePercent": -11.361,
-      "previousClose": 23.26,
+      "price": 24.61,
+      "changePercent": 5.849,
+      "previousClose": 21.83,
       "currency": "USD",
       "history": [
-        23.260000228881836,
         21.829999923706055,
         20.729999542236328,
         26.229999542236328,
-        23.25
+        23.25,
+        24.610000610351562
       ],
       "ok": true
     }
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "대우건설, 목동8단지·신월시영 재건축 시공사로…2.4조원 수주",
-      "link": "https://www.yna.co.kr/view/AKR20261214101500003",
-      "pubDate": "Mon, 14 Dec 2026 14:11:30 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261215016400011",
+      "pubDate": "Tue, 15 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "1480만명 몰린 명동…정관장 127평 최대 매장 연다",
+      "link": "https://www.hankyung.com/article/202612159750g",
+      "pubDate": "Tue, 15 Dec 2026 07:04:22 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "셀트리온, 충남 예산공장 투자 규모 3천억→5천억원 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261214103200063",
-      "pubDate": "Mon, 14 Dec 2026 14:11:01 +0900"
+      "title": "[우분투칼럼] 아프리카 흔드는 러시아 삼각파도…'군사·광물·반식민'",
+      "link": "https://www.yna.co.kr/view/AKR20261211083900898",
+      "pubDate": "Tue, 15 Dec 2026 07:00:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "현대차 새만금투자 본궤도…군산시, 인허가·정주 여건 총력",
-      "link": "https://www.yna.co.kr/view/AKR20261214097600055",
-      "pubDate": "Mon, 14 Dec 2026 14:05:26 +0900"
+      "title": "[반려동물] \"집 비운 사이 발 핥고 귀 긁는 모습 기록\"…펫업계 파고든 AI",
+      "link": "https://www.yna.co.kr/view/AKR20261214129100030",
+      "pubDate": "Tue, 15 Dec 2026 07:00:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"22년 추억 안녕\"…건대 앞 1세대 카페 문 닫는다",
+      "link": "https://www.hankyung.com/article/2026121597397",
+      "pubDate": "Tue, 15 Dec 2026 06:56:50 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "수은, 피지컬 AI 반도체 기업 '딥엑스'에 200억원 직접투자",
-      "link": "https://www.yna.co.kr/view/AKR20261214097800002",
-      "pubDate": "Mon, 14 Dec 2026 13:58:58 +0900"
+      "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
+      "link": "https://www.yna.co.kr/view/AKR20261214153900030",
+      "pubDate": "Tue, 15 Dec 2026 06:31:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[경제스냅] IBK기업은행, 소상공인 오케스트라와 연말 연주회",
-      "link": "https://www.yna.co.kr/view/AKR20261214097900002",
-      "pubDate": "Mon, 14 Dec 2026 13:57:34 +0900"
+      "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261214120800002",
+      "pubDate": "Tue, 15 Dec 2026 06:13:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "횡성∼서울 강남 직통 고속버스 내년 1월 4일 운행",
-      "link": "https://www.yna.co.kr/view/AKR20261214099000062",
-      "pubDate": "Mon, 14 Dec 2026 13:54:39 +0900"
+      "title": "\"반도체 비중 큰 대만이 한국보다 수요확대 초기반응 커\"",
+      "link": "https://www.yna.co.kr/view/AKR20261214169000003",
+      "pubDate": "Tue, 15 Dec 2026 06:07:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "외국인 인플루언서가 알린 한국 농촌여행…콘텐츠 노출 540만회",
-      "link": "https://www.yna.co.kr/view/AKR20261214081300030",
-      "pubDate": "Mon, 14 Dec 2026 13:30:00 +0900"
+      "title": "'슈퍼 엘니뇨' 복병 만난 농산물…겨울 습해·봄 냉해 이중 우려",
+      "link": "https://www.yna.co.kr/view/AKR20261214147100030",
+      "pubDate": "Tue, 15 Dec 2026 06:05:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'배보다 배꼽이 더 크네'…광고비 4000만원 쓴 사장님 '허탈' [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612147496i",
+      "pubDate": "Tue, 15 Dec 2026 06:00:12 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'100만원 더 내고 타겠네'…연말 다가오자 계약 몰리는 車",
+      "link": "https://www.hankyung.com/article/202612148965g",
+      "pubDate": "Tue, 15 Dec 2026 06:00:11 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "지재처, AI 활용한 위조상품 확인 서비스 시범운영",
-      "link": "https://www.yna.co.kr/view/AKR20261214087100063",
-      "pubDate": "Mon, 14 Dec 2026 12:32:01 +0900"
+      "title": "기업 3곳 중 1곳 \"영업해 번돈으로 경영재원 마련 어려워\"",
+      "link": "https://www.yna.co.kr/view/AKR20261214137800003",
+      "pubDate": "Tue, 15 Dec 2026 06:00:10 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "하숙비·놀이방 이용료도 10만원 이상이면 현금영수증 의무발급",
-      "link": "https://www.yna.co.kr/view/AKR20261214048000002",
-      "pubDate": "Mon, 14 Dec 2026 12:00:12 +0900"
+      "title": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속",
+      "link": "https://www.yna.co.kr/view/AKR20261214161300004",
+      "pubDate": "Tue, 15 Dec 2026 06:00:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "하도급대금 1억5천만원 안 준 마이스터건설, 공정위 제재",
-      "link": "https://www.yna.co.kr/view/AKR20261214049700002",
-      "pubDate": "Mon, 14 Dec 2026 12:00:11 +0900"
+      "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
+      "link": "https://www.yna.co.kr/view/AKR20261214166200002",
+      "pubDate": "Tue, 15 Dec 2026 06:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "노동자 5명 숨진 HD현대중, 안전·보건 규칙 위반 798건 적발",
-      "link": "https://www.yna.co.kr/view/AKR20261214045000530",
-      "pubDate": "Mon, 14 Dec 2026 12:00:11 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "교육부, 'BK21 5단계 사업' 기본계획 시안 공청회",
-      "link": "https://www.yna.co.kr/view/AKR20261214064600530",
-      "pubDate": "Mon, 14 Dec 2026 12:00:10 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "작년 신혼부부 97만쌍 '첫 반등'…절반은 자녀 없어",
-      "link": "https://www.yna.co.kr/view/AKR20261214066700002",
-      "pubDate": "Mon, 14 Dec 2026 12:00:07 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "청년 고용보험 가입자 51개월 연속 감소…경력직 선호·AI 영향",
-      "link": "https://www.yna.co.kr/view/AKR20261214075200530",
-      "pubDate": "Mon, 14 Dec 2026 12:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"저비용항공사 종합만족도 3.62점…불만·피해 64%는 운항 지연\"",
-      "link": "https://www.yna.co.kr/view/AKR20261211134800030",
-      "pubDate": "Mon, 14 Dec 2026 12:00:03 +0900"
+      "title": "오세훈, 도쿄서 서울 야간경제 구상…빛축제와 골목상권 잇는다",
+      "link": "https://www.yna.co.kr/view/AKR20261214170800004",
+      "pubDate": "Tue, 15 Dec 2026 06:00:00 +0900"
     }
   ]
 }
