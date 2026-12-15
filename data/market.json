@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-14T22:55:55.723Z",
+  "updatedAt": "2026-12-15T16:33:42.242Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 6984.58,
-      "changePercent": -1.155,
-      "previousClose": 7222.54,
+      "price": 6967.66,
+      "changePercent": -0.242,
+      "previousClose": 7257.08,
       "currency": "USD",
       "history": [
-        7257.080078125,
         7258.06982421875,
         7046.56982421875,
         7066.169921875,
-        6984.580078125
+        6984.580078125,
+        6967.66015625
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 23308.75,
-      "changePercent": -1.184,
-      "previousClose": 23826.04,
+      "price": 23400.87,
+      "changePercent": 0.395,
+      "previousClose": 24026.11,
       "currency": "USD",
       "history": [
-        24026.109375,
         24063.380859375,
         23334.33984375,
         23587.9609375,
-        23308.75
+        23308.75,
+        23400.869140625
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 48499.55,
-      "changePercent": -1.009,
-      "previousClose": 50420.61,
+      "price": 48092.04,
+      "changePercent": -0.84,
+      "previousClose": 50738.8,
       "currency": "USD",
       "history": [
-        50738.80078125,
         50735.171875,
         49148.58984375,
         48993.87890625,
-        48499.55078125
+        48499.55078125,
+        48092.0390625
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 77.31,
-      "changePercent": 0.142,
-      "previousClose": 82.01,
+      "price": 75.8,
+      "changePercent": -2.219,
+      "previousClose": 81.91,
       "currency": "USD",
       "history": [
-        82.01000213623047,
         81.91000366210938,
         77.19999694824219,
-        77.30999755859375
+        77.5199966430664,
+        75.80000305175781
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3686.5,
-      "changePercent": -1.528,
-      "previousClose": 3801.8,
+      "price": 3722.3,
+      "changePercent": 0.886,
+      "previousClose": 3745.8,
       "currency": "USD",
       "history": [
-        3801.800048828125,
         3745.800048828125,
         3743.699951171875,
-        3686.5
+        3689.60009765625,
+        3722.300048828125
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.904,
-      "changePercent": 0.377,
-      "previousClose": 104.65,
+      "price": 105.887,
+      "changePercent": -0.03,
+      "previousClose": 105.67,
       "currency": "USD",
       "history": [
-        104.6500015258789,
         105.66999816894531,
         105.51000213623047,
-        105.90399932861328
+        105.91999816894531,
+        105.88700103759766
       ],
       "ok": true
     },
@@ -104,110 +104,110 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 24.61,
-      "changePercent": 5.849,
-      "previousClose": 21.83,
+      "price": 24.8,
+      "changePercent": 0.771,
+      "previousClose": 20.73,
       "currency": "USD",
       "history": [
-        21.829999923706055,
         20.729999542236328,
         26.229999542236328,
         23.25,
-        24.610000610351562
+        24.610000610351562,
+        24.799999237060547
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261215016400011",
-      "pubDate": "Tue, 15 Dec 2026 07:30:00 +0900"
+      "source": "한국경제",
+      "title": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612162246i",
+      "pubDate": "Wed, 16 Dec 2026 00:21:43 +0900"
     },
     {
       "source": "한국경제",
-      "title": "1480만명 몰린 명동…정관장 127평 최대 매장 연다",
-      "link": "https://www.hankyung.com/article/202612159750g",
-      "pubDate": "Tue, 15 Dec 2026 07:04:22 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[우분투칼럼] 아프리카 흔드는 러시아 삼각파도…'군사·광물·반식민'",
-      "link": "https://www.yna.co.kr/view/AKR20261211083900898",
-      "pubDate": "Tue, 15 Dec 2026 07:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[반려동물] \"집 비운 사이 발 핥고 귀 긁는 모습 기록\"…펫업계 파고든 AI",
-      "link": "https://www.yna.co.kr/view/AKR20261214129100030",
-      "pubDate": "Tue, 15 Dec 2026 07:00:03 +0900"
+      "title": "[포토] 한화생명 '사람 살리는 금융' 동참",
+      "link": "https://www.hankyung.com/article/2026121518311",
+      "pubDate": "Wed, 16 Dec 2026 00:11:22 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"22년 추억 안녕\"…건대 앞 1세대 카페 문 닫는다",
-      "link": "https://www.hankyung.com/article/2026121597397",
-      "pubDate": "Tue, 15 Dec 2026 06:56:50 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
-      "link": "https://www.yna.co.kr/view/AKR20261214153900030",
-      "pubDate": "Tue, 15 Dec 2026 06:31:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261214120800002",
-      "pubDate": "Tue, 15 Dec 2026 06:13:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"반도체 비중 큰 대만이 한국보다 수요확대 초기반응 커\"",
-      "link": "https://www.yna.co.kr/view/AKR20261214169000003",
-      "pubDate": "Tue, 15 Dec 2026 06:07:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "'슈퍼 엘니뇨' 복병 만난 농산물…겨울 습해·봄 냉해 이중 우려",
-      "link": "https://www.yna.co.kr/view/AKR20261214147100030",
-      "pubDate": "Tue, 15 Dec 2026 06:05:01 +0900"
+      "title": "\"유가 내려도 인플레 안 잡히네\"…11월 美근원생산자물가 4.9%↑",
+      "link": "https://www.hankyung.com/article/202612152230i",
+      "pubDate": "Tue, 15 Dec 2026 23:21:05 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'배보다 배꼽이 더 크네'…광고비 4000만원 쓴 사장님 '허탈' [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612147496i",
-      "pubDate": "Tue, 15 Dec 2026 06:00:12 +0900"
+      "title": "[속보] 美 11월 생산자물가 전년대비 5.7%↑…시장 예상치 하회",
+      "link": "https://www.hankyung.com/article/2026121522257",
+      "pubDate": "Tue, 15 Dec 2026 22:53:15 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'100만원 더 내고 타겠네'…연말 다가오자 계약 몰리는 車",
-      "link": "https://www.hankyung.com/article/202612148965g",
-      "pubDate": "Tue, 15 Dec 2026 06:00:11 +0900"
+      "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
+      "link": "https://www.hankyung.com/article/202612152207i",
+      "pubDate": "Tue, 15 Dec 2026 22:21:54 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"中기업, 美데이터센터도 못쓰게 해야\"…對中 통제수위 높이는 美의회",
+      "link": "https://www.hankyung.com/article/202612152164i",
+      "pubDate": "Tue, 15 Dec 2026 22:07:39 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "너도나도 '유니클로' 입더니 해냈다…한국서 세운 '대기록'",
+      "link": "https://www.hankyung.com/article/202612150944g",
+      "pubDate": "Tue, 15 Dec 2026 21:00:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "기업 3곳 중 1곳 \"영업해 번돈으로 경영재원 마련 어려워\"",
-      "link": "https://www.yna.co.kr/view/AKR20261214137800003",
-      "pubDate": "Tue, 15 Dec 2026 06:00:10 +0900"
+      "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+      "link": "https://www.yna.co.kr/view/AKR20261215181400030",
+      "pubDate": "Tue, 15 Dec 2026 20:48:36 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속",
-      "link": "https://www.yna.co.kr/view/AKR20261214161300004",
-      "pubDate": "Tue, 15 Dec 2026 06:00:05 +0900"
+      "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261215181600030",
+      "pubDate": "Tue, 15 Dec 2026 20:48:16 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"나보다 세금 더 낸다\"던 비서에게 40억 유산…주변 챙기고 떠난 버핏",
+      "link": "https://www.hankyung.com/article/202612152153i",
+      "pubDate": "Tue, 15 Dec 2026 20:20:21 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
-      "link": "https://www.yna.co.kr/view/AKR20261214166200002",
-      "pubDate": "Tue, 15 Dec 2026 06:00:01 +0900"
+      "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+      "link": "https://www.yna.co.kr/view/AKR20261215183000003",
+      "pubDate": "Tue, 15 Dec 2026 20:20:03 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "오세훈, 도쿄서 서울 야간경제 구상…빛축제와 골목상권 잇는다",
-      "link": "https://www.yna.co.kr/view/AKR20261214170800004",
-      "pubDate": "Tue, 15 Dec 2026 06:00:00 +0900"
+      "source": "한국경제",
+      "title": "엔비디아, 결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
+      "link": "https://www.hankyung.com/article/202612152106i",
+      "pubDate": "Tue, 15 Dec 2026 19:38:42 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "하루 9000억씩 받쳐주던 돈 사라진다…개미들 '초긴장'",
+      "link": "https://www.hankyung.com/article/2026121521027",
+      "pubDate": "Tue, 15 Dec 2026 19:21:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[단독] 물 샌 김에 집수리까지…줄줄 새는 보험금, 4년 새 2배 이상 늘었다",
+      "link": "https://www.hankyung.com/article/2026121518271",
+      "pubDate": "Tue, 15 Dec 2026 18:40:07 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "김용선 지식재산처장 IP 영향력 있는 50인 선정",
+      "link": "https://www.hankyung.com/article/2026121518481",
+      "pubDate": "Tue, 15 Dec 2026 18:20:39 +0900"
     }
   ]
 }
