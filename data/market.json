@@ -1,19 +1,20 @@
 {
-  "updatedAt": "2026-12-16T07:46:23.510Z",
+  "updatedAt": "2026-12-16T18:27:06.595Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 6893.46,
-      "changePercent": -1.305,
-      "previousClose": 7257.08,
+      "price": 6935.15,
+      "changePercent": 0.605,
+      "previousClose": 7258.07,
       "currency": "USD",
       "history": [
-        7258.06982421875,
         7046.56982421875,
         7066.169921875,
-        6984.580078125
+        6984.580078125,
+        6893.4599609375,
+        6935.14990234375
       ],
       "ok": true
     },
@@ -21,15 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 23106.428,
-      "changePercent": -0.868,
-      "previousClose": 24026.11,
+      "price": 23270.865,
+      "changePercent": 0.712,
+      "previousClose": 24063.38,
       "currency": "USD",
       "history": [
-        24063.380859375,
         23334.33984375,
         23587.9609375,
-        23308.75
+        23308.75,
+        23106.4296875,
+        23270.865234375
       ],
       "ok": true
     },
@@ -37,15 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 47713.51,
-      "changePercent": -1.621,
-      "previousClose": 50738.8,
+      "price": 47828.81,
+      "changePercent": 0.242,
+      "previousClose": 50735.17,
       "currency": "USD",
       "history": [
-        50735.171875,
         49148.58984375,
         48993.87890625,
-        48499.55078125
+        48499.55078125,
+        47713.51171875,
+        47828.80859375
       ],
       "ok": true
     },
@@ -53,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 76.44,
-      "changePercent": 0.473,
+      "price": 78.43,
+      "changePercent": 3.089,
       "previousClose": 77.2,
       "currency": "USD",
       "history": [
         77.19999694824219,
         77.5199966430664,
         76.08000183105469,
-        76.44000244140625
+        78.43000030517578
       ],
       "ok": true
     },
@@ -69,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3704.9,
-      "changePercent": -0.888,
+      "price": 3637.1,
+      "changePercent": -2.702,
       "previousClose": 3743.7,
       "currency": "USD",
       "history": [
         3743.699951171875,
         3689.60009765625,
         3738.10009765625,
-        3704.89990234375
+        3637.10009765625
       ],
       "ok": true
     },
@@ -85,14 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.053,
-      "changePercent": 0.314,
+      "price": 106.634,
+      "changePercent": 0.864,
       "previousClose": 105.51,
       "currency": "USD",
       "history": [
         105.51000213623047,
         105.91999816894531,
-        106.0530014038086
+        105.72000122070312,
+        106.63400268554688
       ],
       "ok": true
     },
@@ -100,109 +104,110 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 25.4,
-      "changePercent": 3.21,
-      "previousClose": 20.73,
+      "price": 24.04,
+      "changePercent": -5.352,
+      "previousClose": 26.23,
       "currency": "USD",
       "history": [
-        20.729999542236328,
         26.229999542236328,
         23.25,
-        24.610000610351562
+        24.610000610351562,
+        25.399999618530273,
+        24.040000915527344
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "국고채 금리 혼조세…3년물 연 3.475%",
-      "link": "https://www.yna.co.kr/view/AKR20261216153000008",
-      "pubDate": "Wed, 16 Dec 2026 16:40:18 +0900"
+      "source": "한국경제",
+      "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
+      "link": "https://www.hankyung.com/article/202612174964i",
+      "pubDate": "Thu, 17 Dec 2026 02:07:46 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
+      "link": "https://www.hankyung.com/article/202612174959i",
+      "pubDate": "Thu, 17 Dec 2026 01:21:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612174948i",
+      "pubDate": "Thu, 17 Dec 2026 00:45:47 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "AI거품붕괴보다 더 무섭다…월가를 덮친 새로운 공포",
+      "link": "https://www.hankyung.com/article/202612174946i",
+      "pubDate": "Thu, 17 Dec 2026 00:36:05 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
+      "link": "https://www.hankyung.com/article/202612164569i",
+      "pubDate": "Wed, 16 Dec 2026 23:45:35 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "애플,마이크론과 11.5조원 규모 특수메모리 공급계약 체결",
+      "link": "https://www.hankyung.com/article/202612164924i",
+      "pubDate": "Wed, 16 Dec 2026 23:38:58 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "전세계가 지켜봤다…아시아나 '마지막 비행'에 울컥 [영상]",
+      "link": "https://www.hankyung.com/article/202612164899g",
+      "pubDate": "Wed, 16 Dec 2026 23:38:28 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "기름값 하락에 美소비 회복…11월 소매판매, 휘발유제외시 0.7%↑",
+      "link": "https://www.hankyung.com/article/202612164913i",
+      "pubDate": "Wed, 16 Dec 2026 23:15:38 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "앨리스 황만이 아니었다…젠슨 황, 美 의회서 추가 불륜 시인",
+      "link": "https://www.hankyung.com/article/202612164895i",
+      "pubDate": "Wed, 16 Dec 2026 22:16:36 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "美 의회는 빗장 더 잠그자는데…트럼프 \"中에 반도체수출 늘릴 용의\"",
+      "link": "https://www.hankyung.com/article/202612164862i",
+      "pubDate": "Wed, 16 Dec 2026 21:16:23 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+]",
+      "link": "https://www.hankyung.com/article/202612163761g",
+      "pubDate": "Wed, 16 Dec 2026 21:00:46 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "관세청, 가족·지인 명의로 숨긴 체납자 가상자산도 추적",
-      "link": "https://www.yna.co.kr/view/AKR20261216150900002",
-      "pubDate": "Wed, 16 Dec 2026 16:39:17 +0900"
+      "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216170500008",
+      "pubDate": "Wed, 16 Dec 2026 21:00:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "롯데마트, 기프트카드 시장 진출…내년 1월 매장 판매",
-      "link": "https://www.yna.co.kr/view/AKR20261216138600030",
-      "pubDate": "Wed, 16 Dec 2026 16:31:34 +0900"
+      "title": "HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216169100008",
+      "pubDate": "Wed, 16 Dec 2026 21:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "젠슨 황 '불륜 스캔들' 후폭풍…뉴욕주도 엔비디아 조사 착수",
+      "link": "https://www.hankyung.com/article/2026121648517",
+      "pubDate": "Wed, 16 Dec 2026 20:56:44 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "부산상의·영산대, 관광·마이스 청년취업 활성화 협력",
-      "link": "https://www.yna.co.kr/view/AKR20261216115200051",
-      "pubDate": "Wed, 16 Dec 2026 16:30:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 공정거래위원회",
-      "link": "https://www.yna.co.kr/view/AKR20261216148500002",
-      "pubDate": "Wed, 16 Dec 2026 16:16:43 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "강광석 전남광주시의원 \"앰코 반도체 증설에 지역 노동자 배제\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216146700054",
-      "pubDate": "Wed, 16 Dec 2026 16:10:16 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "李대통령 \"韓-페루 방산협력 진전 노력…잠수함 공동개발 협력\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216143900001",
-      "pubDate": "Wed, 16 Dec 2026 16:09:37 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "우아한형제들, '배민'으로 사명 변경…김범석 \"고객경험 단순화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216135100030",
-      "pubDate": "Wed, 16 Dec 2026 16:06:42 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261216139551008",
-      "pubDate": "Wed, 16 Dec 2026 16:02:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "재정사업 평가 따라 예산 감액 차등화…AI·복지사업 심화평가",
-      "link": "https://www.yna.co.kr/view/AKR20261216143400002",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[특징주] 은행주, 장중 급락세 딛고 상승 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261216060251008",
-      "pubDate": "Wed, 16 Dec 2026 15:55:50 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "울산서 '책으로 잇는 한국-미얀마 문화교류'…선바위도서관 견학",
-      "link": "https://www.yna.co.kr/view/AKR20261216138200057",
-      "pubDate": "Wed, 16 Dec 2026 15:53:35 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261216057151008",
-      "pubDate": "Wed, 16 Dec 2026 15:53:33 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216143000003",
-      "pubDate": "Wed, 16 Dec 2026 15:52:16 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261216138451002",
-      "pubDate": "Wed, 16 Dec 2026 15:48:48 +0900"
+      "title": "박홍근 \"당 분열 매우 우려…국민 삶 개선 관점서 평가 받아야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216183900002",
+      "pubDate": "Wed, 16 Dec 2026 20:51:16 +0900"
     }
   ]
 }
