@@ -1,19 +1,20 @@
 {
-  "updatedAt": "2026-12-17T00:32:03.957Z",
+  "updatedAt": "2026-12-17T06:35:21.731Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 6893.46,
-      "changePercent": -1.305,
+      "price": 6974.08,
+      "changePercent": 1.17,
       "previousClose": 7258.07,
       "currency": "USD",
       "history": [
         7046.56982421875,
         7066.169921875,
         6984.580078125,
-        6893.4599609375
+        6893.4599609375,
+        6974.080078125
       ],
       "ok": true
     },
@@ -30,7 +31,7 @@
         23587.9609375,
         23308.75,
         23106.4296875,
-        23448.498046875
+        23448.5
       ],
       "ok": true
     },
@@ -55,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 78.75,
-      "changePercent": 0.523,
-      "previousClose": 77.2,
+      "price": 79.98,
+      "changePercent": 2.093,
+      "previousClose": 77.52,
       "currency": "USD",
       "history": [
-        77.19999694824219,
         77.5199966430664,
         76.08000183105469,
-        78.75
+        78.33999633789062,
+        79.9800033569336
       ],
       "ok": true
     },
@@ -71,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3681.7,
-      "changePercent": 1.179,
-      "previousClose": 3743.7,
+      "price": 3699.4,
+      "changePercent": 1.665,
+      "previousClose": 3689.6,
       "currency": "USD",
       "history": [
-        3743.699951171875,
         3689.60009765625,
         3738.10009765625,
-        3681.699951171875
+        3638.800048828125,
+        3699.39990234375
       ],
       "ok": true
     },
@@ -87,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.586,
-      "changePercent": -0.03,
-      "previousClose": 105.51,
+      "price": 106.479,
+      "changePercent": -0.13,
+      "previousClose": 105.92,
       "currency": "USD",
       "history": [
-        105.51000213623047,
         105.91999816894531,
         105.72000122070312,
-        106.58599853515625
+        106.62000274658203,
+        106.47899627685547
       ],
       "ok": true
     },
@@ -120,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261217037751008",
-      "pubDate": "Thu, 17 Dec 2026 09:26:57 +0900"
+      "title": "동대구 AI창업허브 개관…제조기업 AI 도입·창업기업 실증지원",
+      "link": "https://www.yna.co.kr/view/AKR20261217135900053",
+      "pubDate": "Thu, 17 Dec 2026 15:26:37 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한은 지방 이전 갈등 격화…노조, 파업 찬반 투표 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261217042700002",
-      "pubDate": "Thu, 17 Dec 2026 09:23:20 +0900"
+      "title": "이창용 \"금융 다 서울 있는데 한은만 뺀다니…정말 유감\"",
+      "link": "https://www.yna.co.kr/view/AKR20261217138000002",
+      "pubDate": "Thu, 17 Dec 2026 15:20:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략",
-      "link": "https://www.yna.co.kr/view/AKR20261217042200054",
-      "pubDate": "Thu, 17 Dec 2026 09:20:11 +0900"
+      "title": "안성시시설관리공단, 내년 3월 도시공사로 전환…시의회 의결",
+      "link": "https://www.yna.co.kr/view/AKR20261217130600061",
+      "pubDate": "Thu, 17 Dec 2026 15:11:11 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "예탁원, '자본시장 인프라의 이해' 발간…\"8년만 전면개정판\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217039900008",
-      "pubDate": "Thu, 17 Dec 2026 09:17:36 +0900"
+      "title": "7년 만에 귀환한 어벤져스…신세계몰 마블 굿즈 매출 껑충",
+      "link": "https://www.yna.co.kr/view/AKR20261217099100030",
+      "pubDate": "Thu, 17 Dec 2026 15:10:43 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "엔저에 \"명품 사러 일본 간다\"더니…제대로 따져보니 '반전' [트렌드+]",
+      "link": "https://www.hankyung.com/article/202612176329g",
+      "pubDate": "Thu, 17 Dec 2026 15:10:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[특징주] 삼전·닉스, 美반도체 급반등에 장 초반 2∼3%대 강세",
-      "link": "https://www.yna.co.kr/view/AKR20261217040200008",
-      "pubDate": "Thu, 17 Dec 2026 09:16:25 +0900"
+      "title": "방미통위, 통신 3사·삼성·애플과 휴대폰 이용자 보호 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261217065500017",
+      "pubDate": "Thu, 17 Dec 2026 15:08:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "이형일 \"2028년 G20, 새 성장의 길 열어야…의장국 착실히 준비\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217041200002",
-      "pubDate": "Thu, 17 Dec 2026 09:15:46 +0900"
+      "title": "창원시, 재개발·재건축 실태점검 강화…추진위 단계부터 점검",
+      "link": "https://www.yna.co.kr/view/AKR20261217133400052",
+      "pubDate": "Thu, 17 Dec 2026 15:07:13 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[단독] 심사위원 바뀔 때마다 달라지는 기준…中企 판로 막는 성능인증제",
+      "link": "https://www.hankyung.com/article/202612176482i",
+      "pubDate": "Thu, 17 Dec 2026 15:05:21 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"그간 감사했습니다\"…한가인·박주미, 승무원복 사진 꺼냈다",
+      "link": "https://www.hankyung.com/article/2026121764717",
+      "pubDate": "Thu, 17 Dec 2026 15:04:38 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "신한운용 \"미 예탁결제기관의 디지털자산 글로벌 논의 참여\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217037200008",
-      "pubDate": "Thu, 17 Dec 2026 09:10:45 +0900"
+      "title": "주택도시보증공사, '전월세 안심신탁' 1호 임대차 계약 체결",
+      "link": "https://www.yna.co.kr/view/AKR20261217130400051",
+      "pubDate": "Thu, 17 Dec 2026 15:03:26 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "삼표산업 송도공장, 콘크리트 기술경연대회서 산업부 장관상 수상",
+      "link": "https://www.hankyung.com/article/202612176565i",
+      "pubDate": "Thu, 17 Dec 2026 15:03:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코스피, 장초반 2%대 상승 5,100대 회복…코스닥 1%대↑",
-      "link": "https://www.yna.co.kr/view/AKR20261217037700008",
-      "pubDate": "Thu, 17 Dec 2026 09:05:09 +0900"
+      "title": "GS25, 내년 카페25 아이스 아메리카노 300원 인하",
+      "link": "https://www.yna.co.kr/view/AKR20261217121700030",
+      "pubDate": "Thu, 17 Dec 2026 15:02:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "방한 아프리카 스타트업, 국내외 기관·기업과 50여건 업무협약",
-      "link": "https://www.yna.co.kr/view/AKR20261217023300371",
-      "pubDate": "Thu, 17 Dec 2026 09:02:49 +0900"
+      "title": "화성시·아주대, 'K-AI 시티 조성·AX 기업 전환' 업무협약",
+      "link": "https://www.yna.co.kr/view/AKR20261217112300061",
+      "pubDate": "Thu, 17 Dec 2026 15:01:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "당진에 폴리텍대 직업훈련센터 개설 추진…내년 2개 과정부터",
-      "link": "https://www.yna.co.kr/view/AKR20261217036200063",
-      "pubDate": "Thu, 17 Dec 2026 09:02:43 +0900"
+      "title": "한준호 \"재정분권 논의 속도 내겠다…100일 내 현안 해결\"",
+      "link": "https://www.yna.co.kr/view/AKR20261217131000530",
+      "pubDate": "Thu, 17 Dec 2026 15:00:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "전문가들 \"청년 고용 부진·일자리 격차 심화…정책 대응 시급\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216178400530",
-      "pubDate": "Thu, 17 Dec 2026 09:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "울산시, 주력산업 AX 국가연구개발사업 발굴…95개 과제 검토",
-      "link": "https://www.yna.co.kr/view/AKR20261216185600057",
-      "pubDate": "Thu, 17 Dec 2026 09:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "울산시, 공동주택 용적률 최대 10% 완화…층간소음 방지 등 조건",
-      "link": "https://www.yna.co.kr/view/AKR20261216186500057",
-      "pubDate": "Thu, 17 Dec 2026 09:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "울산시, 조직운영 우수 지방정부 선정…인력 재배치 부문 1위",
-      "link": "https://www.yna.co.kr/view/AKR20261216186900057",
-      "pubDate": "Thu, 17 Dec 2026 09:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "송파구 \"마천4구역 재개발 조기 착공\"…최고 33층 1천254가구",
-      "link": "https://www.yna.co.kr/view/AKR20261217034400004",
-      "pubDate": "Thu, 17 Dec 2026 08:52:48 +0900"
+      "title": "한투증권, 퇴직연금 ELB 12월물 발행 중단…\"공정위 조사 고려\"",
+      "link": "https://www.yna.co.kr/view/AKR20261217128800008",
+      "pubDate": "Thu, 17 Dec 2026 15:00:03 +0900"
     }
   ]
 }
