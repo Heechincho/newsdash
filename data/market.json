@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17T18:41:49.832Z",
+  "updatedAt": "2026-12-17T22:34:22.187Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7178.71,
-      "changePercent": 2.934,
+      "price": 7196.6,
+      "changePercent": 3.191,
       "previousClose": 7046.57,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         6984.580078125,
         6893.4599609375,
         6974.080078125,
-        7178.7099609375
+        7196.60009765625
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24368.053,
-      "changePercent": 3.922,
+      "price": 24420.176,
+      "changePercent": 4.144,
       "previousClose": 23334.34,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         23308.75,
         23106.4296875,
         23448.5,
-        24368.052734375
+        24420.17578125
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 48863.81,
-      "changePercent": 1.977,
+      "price": 48973.79,
+      "changePercent": 2.207,
       "previousClose": 49148.59,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         48499.55078125,
         47713.51171875,
         47916.421875,
-        48863.80859375
+        48973.7890625
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.63,
-      "changePercent": 3.451,
+      "price": 80.64,
+      "changePercent": 3.464,
       "previousClose": 77.52,
       "currency": "USD",
       "history": [
         77.5199966430664,
         76.08000183105469,
         78.33999633789062,
-        80.62999725341797
+        80.63999938964844
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3728.5,
-      "changePercent": 2.465,
+      "price": 3714.2,
+      "changePercent": 2.072,
       "previousClose": 3689.6,
       "currency": "USD",
       "history": [
         3689.60009765625,
         3738.10009765625,
         3638.800048828125,
-        3728.5
+        3714.199951171875
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.157,
-      "changePercent": -0.432,
+      "price": 106.098,
+      "changePercent": -0.488,
       "previousClose": 105.92,
       "currency": "USD",
       "history": [
         105.91999816894531,
         105.72000122070312,
         106.62000274658203,
-        106.15699768066406
+        106.0979995727539
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 20.5,
-      "changePercent": -13.763,
+      "price": 20.38,
+      "changePercent": -14.262,
       "previousClose": 23.25,
       "currency": "USD",
       "history": [
@@ -113,7 +113,7 @@
         24.610000610351562,
         25.399999618530273,
         23.770000457763672,
-        20.5
+        20.3799991607666
       ],
       "ok": true
     }
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-      "link": "https://www.yna.co.kr/view/AKR20261217186300017",
-      "pubDate": "Thu, 17 Dec 2026 20:53:59 +0900"
+      "title": "영종 바이오특화단지 조성 본격화…산업부 경제자유구역위 심의",
+      "link": "https://www.yna.co.kr/view/AKR20261217083200065",
+      "pubDate": "Fri, 18 Dec 2026 07:17:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "충격테스트까지 거쳐 완성…1500만개 넘게 팔린 '케이크' 정체 [씬메이커]",
+      "link": "https://www.hankyung.com/article/202612176209g",
+      "pubDate": "Fri, 18 Dec 2026 07:05:07 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
-      "link": "https://www.yna.co.kr/view/AKR20261217180900057",
-      "pubDate": "Thu, 17 Dec 2026 19:10:47 +0900"
+      "title": "\"제발 사라지지 마\"…'아마스빈 되살리기 운동'에 매출 두배",
+      "link": "https://www.yna.co.kr/view/AKR20261217178800030",
+      "pubDate": "Fri, 18 Dec 2026 06:01:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
-      "link": "https://www.yna.co.kr/view/AKR20261217176100002",
-      "pubDate": "Thu, 17 Dec 2026 18:31:58 +0900"
+      "title": "작년 부동산서비스업 매출 212조원…사업체·종사자 모두 줄어",
+      "link": "https://www.yna.co.kr/view/AKR20261217155200003",
+      "pubDate": "Fri, 18 Dec 2026 06:00:12 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
-      "link": "https://www.yna.co.kr/view/AKR20261217175400002",
-      "pubDate": "Thu, 17 Dec 2026 18:07:20 +0900"
+      "title": "가덕신공항 관계기관 협력체계 개편…내년 본공사 착공 준비",
+      "link": "https://www.yna.co.kr/view/AKR20261217121200003",
+      "pubDate": "Fri, 18 Dec 2026 06:00:08 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한화에어로, 공정거래 자율준수 우수 등급 연속 획득",
-      "link": "https://www.yna.co.kr/view/AKR20261217173400003",
-      "pubDate": "Thu, 17 Dec 2026 18:03:44 +0900"
+      "title": "서울 중장년의 지역 상생 창업…제품·서비스 47건 개발",
+      "link": "https://www.yna.co.kr/view/AKR20261217169000004",
+      "pubDate": "Fri, 18 Dec 2026 06:00:07 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"임원 연봉동결\" 삼성, 13년만에 또 비상…'갤럭시 적자' 경고음 [테크로그]",
+      "link": "https://www.hankyung.com/article/202612176579g",
+      "pubDate": "Fri, 18 Dec 2026 06:00:06 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "가족 4명이 집에서 한우 먹어도 21만원? '진짜 무서운 건…' [프라이스&]",
+      "link": "https://www.hankyung.com/article/202612164837i",
+      "pubDate": "Fri, 18 Dec 2026 06:00:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261217165300011",
-      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0900"
+      "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
+      "link": "https://www.yna.co.kr/view/AKR20261217176200002",
+      "pubDate": "Fri, 18 Dec 2026 06:00:03 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-      "link": "https://www.yna.co.kr/view/AKR20261217174400008",
-      "pubDate": "Thu, 17 Dec 2026 17:56:28 +0900"
+      "title": "여기어때서 엘포인트 사용·적립 가능해져…롯데멤버스와 제휴",
+      "link": "https://www.yna.co.kr/view/AKR20261217161500030",
+      "pubDate": "Fri, 18 Dec 2026 06:00:01 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217172100002",
-      "pubDate": "Thu, 17 Dec 2026 17:47:08 +0900"
+      "source": "한국경제",
+      "title": "최윤범 고려아연 회장 페루행…핵심 광물 공급망 논의",
+      "link": "https://www.hankyung.com/article/202612176805i",
+      "pubDate": "Fri, 18 Dec 2026 04:37:02 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "한중러몽 경제협력 강화…광역두만개발계획 사무국 독립 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261217161900002",
-      "pubDate": "Thu, 17 Dec 2026 17:30:01 +0900"
+      "source": "한국경제",
+      "title": "글로벌 큰손들, 190조원 산타랠리 되살리나…나스닥 2.9% 급등",
+      "link": "https://www.hankyung.com/article/202612187539i",
+      "pubDate": "Fri, 18 Dec 2026 00:47:48 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "보이스피싱 피해 때 카드사 한 곳에 신고…모든 카드 정지 가능",
-      "link": "https://www.yna.co.kr/view/AKR20261217168700002",
-      "pubDate": "Thu, 17 Dec 2026 17:28:15 +0900"
+      "source": "한국경제",
+      "title": "트럼프의 엔비디아 구출작전…마이크론 실적 앞두고 월가 긴장[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612187536i",
+      "pubDate": "Fri, 18 Dec 2026 00:28:53 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "양구군, 지방세정 종합 평가 2년 연속 장려상 받아",
-      "link": "https://www.yna.co.kr/view/AKR20261217167400062",
-      "pubDate": "Thu, 17 Dec 2026 17:19:53 +0900"
+      "source": "한국경제",
+      "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+      "link": "https://www.hankyung.com/article/202612177515i",
+      "pubDate": "Thu, 17 Dec 2026 23:24:46 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "한은 \"세종 이전에 최소 9천600억원…본점 신축에만 8년 이상\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217163400002",
-      "pubDate": "Thu, 17 Dec 2026 17:16:41 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금",
-      "link": "https://www.yna.co.kr/view/AKR20261217164600002",
-      "pubDate": "Thu, 17 Dec 2026 17:15:42 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "KB자산운용 대표에 이현경 미래에셋운용 부사장",
-      "link": "https://www.yna.co.kr/view/AKR20261217165900002",
-      "pubDate": "Thu, 17 Dec 2026 17:14:13 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261217145451002",
-      "pubDate": "Thu, 17 Dec 2026 17:13:54 +0900"
+      "source": "한국경제",
+      "title": "美이어 유럽도 금리인상…영란은행은 '깜짝 동결'",
+      "link": "https://www.hankyung.com/article/202612177508i",
+      "pubDate": "Thu, 17 Dec 2026 23:13:09 +0900"
     }
   ]
 }
