@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:20:59.186Z",
+  "updatedAt": "2026-12-18T14:15:16.294Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.66,
-      "changePercent": -0.309,
+      "price": 81.05,
+      "changePercent": 0.173,
       "previousClose": 77.52,
       "currency": "USD",
       "history": [
@@ -65,7 +65,7 @@
         76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        80.66000366210938
+        81.05000305175781
       ],
       "ok": true
     },
@@ -73,8 +73,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3690.8,
-      "changePercent": -1.173,
+      "price": 3654.3,
+      "changePercent": -2.15,
       "previousClose": 3689.6,
       "currency": "USD",
       "history": [
@@ -82,7 +82,7 @@
         3738.10009765625,
         3638.800048828125,
         3734.60009765625,
-        3690.800048828125
+        3654.300048828125
       ],
       "ok": true
     },
@@ -90,8 +90,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.903,
-      "changePercent": -0.134,
+      "price": 106.274,
+      "changePercent": 0.216,
       "previousClose": 105.92,
       "currency": "USD",
       "history": [
@@ -99,7 +99,7 @@
         105.72000122070312,
         106.62000274658203,
         106.05000305175781,
-        105.90299987792969
+        106.27400207519531
       ],
       "ok": true
     },
@@ -107,16 +107,16 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 20.38,
-      "changePercent": -14.262,
-      "previousClose": 23.25,
+      "price": 20.46,
+      "changePercent": 0.392,
+      "previousClose": 24.61,
       "currency": "USD",
       "history": [
-        23.25,
         24.610000610351562,
         25.399999618530273,
         23.770000457763672,
-        20.3799991607666
+        20.3799991607666,
+        20.459999084472656
       ],
       "ok": true
     }
@@ -124,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "고양시, 백송마을 특별정비구역 지정 고시",
-      "link": "https://www.yna.co.kr/view/AKR20261218133600060",
-      "pubDate": "Fri, 18 Dec 2026 16:12:38 +0900"
+      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218176200002",
+      "pubDate": "Fri, 18 Dec 2026 22:10:25 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218124951008",
-      "pubDate": "Fri, 18 Dec 2026 16:09:40 +0900"
+      "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
+      "link": "https://www.yna.co.kr/view/AKR20261218173400051",
+      "pubDate": "Fri, 18 Dec 2026 20:25:53 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원",
-      "link": "https://www.yna.co.kr/view/AKR20261218132100002",
-      "pubDate": "Fri, 18 Dec 2026 16:06:54 +0900"
+      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218171000008",
+      "pubDate": "Fri, 18 Dec 2026 19:54:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "태왕 이어 대동마저 회생절차 신청…대구 경제계 위기감 고조",
-      "link": "https://www.yna.co.kr/view/AKR20261218128800053",
-      "pubDate": "Fri, 18 Dec 2026 16:04:58 +0900"
+      "title": "[인사] 우리금융그룹",
+      "link": "https://www.yna.co.kr/view/AKR20261218169800002",
+      "pubDate": "Fri, 18 Dec 2026 19:45:46 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218074951008",
-      "pubDate": "Fri, 18 Dec 2026 16:00:43 +0900"
+      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218164200008",
+      "pubDate": "Fri, 18 Dec 2026 19:38:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "양주시, 고용노동부 산재 예방 지방정부 우수기관 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261218130100060",
-      "pubDate": "Fri, 18 Dec 2026 15:57:30 +0900"
+      "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218164800008",
+      "pubDate": "Fri, 18 Dec 2026 19:38:18 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "화성시 예산 6조 돌파…울산시 넘고 증가분만 세종시 웃돌아",
-      "link": "https://www.yna.co.kr/view/AKR20261218118300061",
-      "pubDate": "Fri, 18 Dec 2026 15:54:37 +0900"
+      "title": "DI동일, 100억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261218162800008",
+      "pubDate": "Fri, 18 Dec 2026 19:38:08 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218044051008",
-      "pubDate": "Fri, 18 Dec 2026 15:53:03 +0900"
+      "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261218150751063",
+      "pubDate": "Fri, 18 Dec 2026 18:32:42 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[특징주] 페루 잠수함 건조·한미정상회담 기대…조선주, 강세 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218045951008",
-      "pubDate": "Fri, 18 Dec 2026 15:46:36 +0900"
+      "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
+      "link": "https://www.yna.co.kr/view/AKR20261218162200004",
+      "pubDate": "Fri, 18 Dec 2026 18:21:08 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "SK네트웍스 \"에프에스케이엘앤에스 주식 1천280억원에 취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218125800008",
-      "pubDate": "Fri, 18 Dec 2026 15:41:38 +0900"
+      "title": "아이텍, 900억원 주주배정 유상증자 결정",
+      "link": "https://www.yna.co.kr/view/AKR20261218158300008",
+      "pubDate": "Fri, 18 Dec 2026 18:05:42 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승",
-      "link": "https://www.yna.co.kr/view/AKR20261218124900008",
-      "pubDate": "Fri, 18 Dec 2026 15:37:08 +0900"
+      "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261218159400002",
+      "pubDate": "Fri, 18 Dec 2026 18:02:41 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "외국환시세(12월18일·15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261218124500002",
-      "pubDate": "Fri, 18 Dec 2026 15:35:36 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261218152300011",
+      "pubDate": "Fri, 18 Dec 2026 18:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[외환] 원/달러 환율 6.7원 내린 1,338.1원(15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261218123500002",
-      "pubDate": "Fri, 18 Dec 2026 15:32:51 +0900"
+      "title": "분단으로 끊긴 금강산 순례길 복원…강원 고성군·민추본 맞손",
+      "link": "https://www.yna.co.kr/view/AKR20261218158500062",
+      "pubDate": "Fri, 18 Dec 2026 17:54:56 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "'부동산시장 아직 불안' 판단에 정부는 토허구역 연장 카드",
-      "link": "https://www.yna.co.kr/view/AKR20261218122000003",
-      "pubDate": "Fri, 18 Dec 2026 15:32:02 +0900"
+      "title": "효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수",
+      "link": "https://www.yna.co.kr/view/AKR20261218156100003",
+      "pubDate": "Fri, 18 Dec 2026 17:38:52 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261218077400003",
-      "pubDate": "Fri, 18 Dec 2026 15:30:00 +0900"
+      "title": "美 UC버클리 동아시아도서관, 한국 특별자료에 '김구 문고' 명명",
+      "link": "https://www.yna.co.kr/view/AKR20261218152700030",
+      "pubDate": "Fri, 18 Dec 2026 17:38:43 +0900"
     }
   ]
 }
