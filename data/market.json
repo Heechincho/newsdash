@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:44:23.869Z",
+  "updatedAt": "2026-12-19T07:02:43.558Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.05,
-      "changePercent": 0.173,
+      "price": 80.69,
+      "changePercent": -0.272,
       "previousClose": 77.52,
       "currency": "USD",
       "history": [
@@ -65,7 +65,7 @@
         76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        81.05000305175781
+        81.25
       ],
       "ok": true
     },
@@ -73,8 +73,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3675.1,
-      "changePercent": -1.593,
+      "price": 3677.9,
+      "changePercent": -1.518,
       "previousClose": 3689.6,
       "currency": "USD",
       "history": [
@@ -82,7 +82,7 @@
         3738.10009765625,
         3638.800048828125,
         3734.60009765625,
-        3675.10009765625
+        3677.89990234375
       ],
       "ok": true
     },
@@ -91,7 +91,7 @@
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
       "price": 106.441,
-      "changePercent": 0.373,
+      "changePercent": 0.14,
       "previousClose": 105.92,
       "currency": "USD",
       "history": [
@@ -99,7 +99,7 @@
         105.72000122070312,
         106.62000274658203,
         106.05000305175781,
-        106.44100189208984
+        106.29000091552734
       ],
       "ok": true
     },
@@ -122,6 +122,42 @@
     }
   ],
   "news": [
+    {
+      "source": "한국경제",
+      "title": "아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인]",
+      "link": "https://www.hankyung.com/article/202612189133i",
+      "pubDate": "Sat, 19 Dec 2026 15:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219044600002",
+      "pubDate": "Sat, 19 Dec 2026 14:45:30 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
+      "link": "https://www.hankyung.com/article/202612188988g",
+      "pubDate": "Sat, 19 Dec 2026 13:00:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
+      "link": "https://www.yna.co.kr/view/AKR20261218173800002",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612164610i",
+      "pubDate": "Sat, 19 Dec 2026 12:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상",
+      "link": "https://www.yna.co.kr/view/AKR20261219031400002",
+      "pubDate": "Sat, 19 Dec 2026 10:50:54 +0900"
+    },
     {
       "source": "연합뉴스",
       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
@@ -175,42 +211,6 @@
       "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
       "link": "https://www.yna.co.kr/view/AKR20261218074300052",
       "pubDate": "Sat, 19 Dec 2026 07:55:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령",
-      "link": "https://www.yna.co.kr/view/AKR20261218123100051",
-      "pubDate": "Sat, 19 Dec 2026 07:44:57 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "부산교육청, 학원·개인과외서 성범죄자 취업제한 위반 2건 적발",
-      "link": "https://www.yna.co.kr/view/AKR20261218080100051",
-      "pubDate": "Sat, 19 Dec 2026 07:30:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"중국 바이오의약품 시장, 2029년까지 연평균 16.1% 급성장\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218158700017",
-      "pubDate": "Sat, 19 Dec 2026 07:30:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승",
-      "link": "https://www.yna.co.kr/view/AKR20261219014800009",
-      "pubDate": "Sat, 19 Dec 2026 07:13:52 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
-      "link": "https://www.yna.co.kr/view/AKR20261218085900008",
-      "pubDate": "Sat, 19 Dec 2026 07:00:07 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
-      "link": "https://www.hankyung.com/article/2026121894491",
-      "pubDate": "Sat, 19 Dec 2026 07:00:05 +0900"
     }
   ]
 }
