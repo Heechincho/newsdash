@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:02:43.558Z",
+  "updatedAt": "2026-12-19T13:10:46.475Z",
   "instruments": [
     {
       "key": "sp500",
@@ -124,7 +124,55 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인]",
+      "title": "\"승객에게 정수리까지 보여줬다\"…파라타항공의 새로운 실험",
+      "link": "https://www.hankyung.com/article/202612177496g",
+      "pubDate": "Sat, 19 Dec 2026 21:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "마트서 3만원어치 장 봤더니…새로 생긴 '뜻밖의 혜택' [류은혁의 유통기한]",
+      "link": "https://www.hankyung.com/article/202612189040i",
+      "pubDate": "Sat, 19 Dec 2026 20:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "한국서 236억어치 팔았다…독일서 건너온 신발의 정체 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612164824i",
+      "pubDate": "Sat, 19 Dec 2026 18:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[부고] 오미영(한국주택금융공사 전 부실장)씨 부친상",
+      "link": "https://www.yna.co.kr/view/AKR20261219054600002",
+      "pubDate": "Sat, 19 Dec 2026 17:39:36 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219050600002",
+      "pubDate": "Sat, 19 Dec 2026 16:28:44 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261219049900053",
+      "pubDate": "Sat, 19 Dec 2026 16:18:11 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
+      "link": "https://www.hankyung.com/article/202612114433i",
+      "pubDate": "Sat, 19 Dec 2026 16:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
+      "link": "https://www.hankyung.com/article/202612114789i",
+      "pubDate": "Sat, 19 Dec 2026 16:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "아디다스 신발 사러 갔다가 '깜짝'…강남 매장에 무슨 일이 [강윤지의 유통 체크인]",
       "link": "https://www.hankyung.com/article/202612189133i",
       "pubDate": "Sat, 19 Dec 2026 15:00:02 +0900"
     },
@@ -163,54 +211,6 @@
       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
       "link": "https://www.yna.co.kr/view/AKR20261219029800011",
       "pubDate": "Sat, 19 Dec 2026 10:30:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
-      "link": "https://www.yna.co.kr/view/AKR20261219029700530",
-      "pubDate": "Sat, 19 Dec 2026 10:23:50 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-      "link": "https://www.yna.co.kr/view/AKR20261218177800002",
-      "pubDate": "Sat, 19 Dec 2026 09:31:55 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
-      "link": "https://www.yna.co.kr/view/AKR20261218028300051",
-      "pubDate": "Sat, 19 Dec 2026 09:00:07 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218114600004",
-      "pubDate": "Sat, 19 Dec 2026 09:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218171800002",
-      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218173600002",
-      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "자동 거래는 규제 제외... 디파이 어디까지 허용되나[디지털자산법 대해부·끝]",
-      "link": "https://www.hankyung.com/article/202612164232i",
-      "pubDate": "Sat, 19 Dec 2026 08:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
-      "link": "https://www.yna.co.kr/view/AKR20261218074300052",
-      "pubDate": "Sat, 19 Dec 2026 07:55:00 +0900"
     }
   ]
 }
