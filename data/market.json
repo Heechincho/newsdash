@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:43:27.906Z",
+  "updatedAt": "2026-12-19T01:44:23.869Z",
   "instruments": [
     {
       "key": "sp500",
@@ -124,6 +124,66 @@
   "news": [
     {
       "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261219029800011",
+      "pubDate": "Sat, 19 Dec 2026 10:30:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "link": "https://www.yna.co.kr/view/AKR20261219029700530",
+      "pubDate": "Sat, 19 Dec 2026 10:23:50 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+      "link": "https://www.yna.co.kr/view/AKR20261218177800002",
+      "pubDate": "Sat, 19 Dec 2026 09:31:55 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
+      "link": "https://www.yna.co.kr/view/AKR20261218028300051",
+      "pubDate": "Sat, 19 Dec 2026 09:00:07 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218114600004",
+      "pubDate": "Sat, 19 Dec 2026 09:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218171800002",
+      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218173600002",
+      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "자동 거래는 규제 제외... 디파이 어디까지 허용되나[디지털자산법 대해부·끝]",
+      "link": "https://www.hankyung.com/article/202612164232i",
+      "pubDate": "Sat, 19 Dec 2026 08:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
+      "link": "https://www.yna.co.kr/view/AKR20261218074300052",
+      "pubDate": "Sat, 19 Dec 2026 07:55:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령",
+      "link": "https://www.yna.co.kr/view/AKR20261218123100051",
+      "pubDate": "Sat, 19 Dec 2026 07:44:57 +0900"
+    },
+    {
+      "source": "연합뉴스",
       "title": "부산교육청, 학원·개인과외서 성범죄자 취업제한 위반 2건 적발",
       "link": "https://www.yna.co.kr/view/AKR20261218080100051",
       "pubDate": "Sat, 19 Dec 2026 07:30:01 +0900"
@@ -151,66 +211,6 @@
       "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
       "link": "https://www.hankyung.com/article/2026121894491",
       "pubDate": "Sat, 19 Dec 2026 07:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[금주핫템] 쌍용C&B '코디 겨울에디션'·파타고니아 '스노우 컬렉션'",
-      "link": "https://www.yna.co.kr/view/AKR20261218142800030",
-      "pubDate": "Sat, 19 Dec 2026 07:00:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"12월 지나면 늦는다\"…주식으로 번 돈 지키는 절세법 [고정삼의 절세GPT]",
-      "link": "https://www.hankyung.com/article/2026121892196",
-      "pubDate": "Sat, 19 Dec 2026 07:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신상잇슈] 동원F&B '페이스 브이 이지샷'·해태 '오예스 빅위시케이크'",
-      "link": "https://www.yna.co.kr/view/AKR20261218087000030",
-      "pubDate": "Sat, 19 Dec 2026 07:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'",
-      "link": "https://www.yna.co.kr/view/AKR20261218156400030",
-      "pubDate": "Sat, 19 Dec 2026 06:31:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "한겨울에도 아이스크림 케이크 인기…1만원대 제품 조기 완판",
-      "link": "https://www.yna.co.kr/view/AKR20261218123000030",
-      "pubDate": "Sat, 19 Dec 2026 06:30:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
-      "link": "https://www.yna.co.kr/view/AKR20261218152500003",
-      "pubDate": "Sat, 19 Dec 2026 06:01:00 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"푹 쉬고 싶어서 10억 썼다\"…30대 청년이 목욕탕 차린 이유 [권용훈의 직업불만족(族)]",
-      "link": "https://www.hankyung.com/article/202612040702i",
-      "pubDate": "Sat, 19 Dec 2026 06:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-      "link": "https://www.yna.co.kr/view/AKR20261218153700003",
-      "pubDate": "Sat, 19 Dec 2026 06:00:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
-      "link": "https://www.yna.co.kr/view/AKR20261219005200001",
-      "pubDate": "Sat, 19 Dec 2026 05:47:32 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202612199821i",
-      "pubDate": "Sat, 19 Dec 2026 01:33:21 +0900"
     }
   ]
 }
