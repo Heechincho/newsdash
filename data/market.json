@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:51:17.305Z",
+  "updatedAt": "2026-12-20T19:07:48.289Z",
   "instruments": [
     {
       "key": "sp500",
@@ -120,6 +120,18 @@
   ],
   "news": [
     {
+      "source": "한국경제",
+      "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
+      "link": "https://www.hankyung.com/article/2026122014467",
+      "pubDate": "Sun, 20 Dec 2026 21:23:14 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
+      "link": "https://www.hankyung.com/article/202612201437i",
+      "pubDate": "Sun, 20 Dec 2026 20:55:22 +0900"
+    },
+    {
       "source": "연합뉴스",
       "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
       "link": "https://www.yna.co.kr/view/AKR20261220053000002",
@@ -138,76 +150,64 @@
       "pubDate": "Sun, 20 Dec 2026 18:53:33 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220045900063",
-      "pubDate": "Sun, 20 Dec 2026 17:54:52 +0900"
+      "source": "한국경제",
+      "title": "비대면진료 횟수 제한 풀고, 연 1회 '한달치 처방' 허용",
+      "link": "https://www.hankyung.com/article/2026122012341",
+      "pubDate": "Sun, 20 Dec 2026 18:30:12 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220043200001",
-      "pubDate": "Sun, 20 Dec 2026 17:26:28 +0900"
+      "source": "한국경제",
+      "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
+      "link": "https://www.hankyung.com/article/2026122012981",
+      "pubDate": "Sun, 20 Dec 2026 18:28:25 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "韓총리 \"초광역특구법, 상생의 원칙 아래 논의 속도 내겠다\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220042600001",
-      "pubDate": "Sun, 20 Dec 2026 17:19:04 +0900"
+      "source": "한국경제",
+      "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
+      "link": "https://www.hankyung.com/article/2026122012991",
+      "pubDate": "Sun, 20 Dec 2026 18:27:47 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
-      "link": "https://www.yna.co.kr/view/AKR20261220042700003",
-      "pubDate": "Sun, 20 Dec 2026 17:04:13 +0900"
+      "source": "한국경제",
+      "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
+      "link": "https://www.hankyung.com/article/2026122013001",
+      "pubDate": "Sun, 20 Dec 2026 18:27:39 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "link": "https://www.yna.co.kr/view/AKR20261220033100011",
-      "pubDate": "Sun, 20 Dec 2026 15:00:00 +0900"
+      "source": "한국경제",
+      "title": "기업 60% \"회사채 발행 어려워졌다\"",
+      "link": "https://www.hankyung.com/article/2026122012971",
+      "pubDate": "Sun, 20 Dec 2026 18:27:23 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "화천군, 장병 지역화폐 혜택 확대…월 최대 30만원 적립",
-      "link": "https://www.yna.co.kr/view/AKR20261220032100062",
-      "pubDate": "Sun, 20 Dec 2026 14:15:07 +0900"
+      "source": "한국경제",
+      "title": "美, 쿠바 정권교체 연일 압박…카리브해 해병대 투입 초읽기",
+      "link": "https://www.hankyung.com/article/2026122013131",
+      "pubDate": "Sun, 20 Dec 2026 18:20:39 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "대전시민이 뽑은 10대 뉴스 1위는 '온통대전' 재개",
-      "link": "https://www.yna.co.kr/view/AKR20261220028600063",
-      "pubDate": "Sun, 20 Dec 2026 12:48:45 +0900"
+      "source": "한국경제",
+      "title": "엔비디아·MS·애플 이어 메타…LG '빅테크 동맹' 확대",
+      "link": "https://www.hankyung.com/article/2026122013201",
+      "pubDate": "Sun, 20 Dec 2026 18:20:18 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "'지방 이전 반대' 기업은행 노조, 내일 파업 결의대회 취소",
-      "link": "https://www.yna.co.kr/view/AKR20261220027400002",
-      "pubDate": "Sun, 20 Dec 2026 12:21:25 +0900"
+      "source": "한국경제",
+      "title": "글로벌 D램 시장 규모 내년 첫 1조달러 돌파하나",
+      "link": "https://www.hankyung.com/article/2026122013171",
+      "pubDate": "Sun, 20 Dec 2026 18:20:11 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "사다리차 비용 대리점에 떠넘긴 일룸…공정위 시정명령",
-      "link": "https://www.yna.co.kr/view/AKR20261218176400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:11 +0900"
+      "source": "한국경제",
+      "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
+      "link": "https://www.hankyung.com/article/2026122013181",
+      "pubDate": "Sun, 20 Dec 2026 18:19:59 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
-      "link": "https://www.yna.co.kr/view/AKR20261219037400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "개인회생·파산 부채증명서 한 번에 발급…수수료 5천원",
-      "link": "https://www.yna.co.kr/view/AKR20261219037600002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "고인 자동납부 내역 한눈에…금융회사 한 곳서 조회",
-      "link": "https://www.yna.co.kr/view/AKR20261219040400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
+      "source": "한국경제",
+      "title": "GPU 금융, 여전히 대기업 신용 의존",
+      "link": "https://www.hankyung.com/article/2026122013161",
+      "pubDate": "Sun, 20 Dec 2026 18:19:44 +0900"
     }
   ]
 }
