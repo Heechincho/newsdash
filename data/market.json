@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:37:47.196Z",
+  "updatedAt": "2026-12-20T14:51:17.305Z",
   "instruments": [
     {
       "key": "sp500",
@@ -121,6 +121,30 @@
   "news": [
     {
       "source": "연합뉴스",
+      "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
+      "link": "https://www.yna.co.kr/view/AKR20261220053000002",
+      "pubDate": "Sun, 20 Dec 2026 20:15:54 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261220020051001",
+      "pubDate": "Sun, 20 Dec 2026 19:25:48 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
+      "link": "https://www.yna.co.kr/view/AKR20261220048300002",
+      "pubDate": "Sun, 20 Dec 2026 18:53:33 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220045900063",
+      "pubDate": "Sun, 20 Dec 2026 17:54:52 +0900"
+    },
+    {
+      "source": "연합뉴스",
       "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
       "link": "https://www.yna.co.kr/view/AKR20261220043200001",
       "pubDate": "Sun, 20 Dec 2026 17:26:28 +0900"
@@ -136,18 +160,6 @@
       "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
       "link": "https://www.yna.co.kr/view/AKR20261220042700003",
       "pubDate": "Sun, 20 Dec 2026 17:04:13 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[단독]가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
-      "link": "https://www.hankyung.com/article/202612201143i",
-      "pubDate": "Sun, 20 Dec 2026 16:55:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "용산 전자상가까지 뻗친 美수출통제망…中 AI칩 우회수출 막는다",
-      "link": "https://www.hankyung.com/article/202612201090i",
-      "pubDate": "Sun, 20 Dec 2026 16:31:42 +0900"
     },
     {
       "source": "연합뉴스",
@@ -195,18 +207,6 @@
       "source": "연합뉴스",
       "title": "고인 자동납부 내역 한눈에…금융회사 한 곳서 조회",
       "link": "https://www.yna.co.kr/view/AKR20261219040400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261219051900002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"차선 잘 안 보이는데\" 걱정…운전대도 없는 차에 탔더니 [영상]",
-      "link": "https://www.hankyung.com/article/202612189372g",
       "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
     }
   ]
