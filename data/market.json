@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:21:08.624Z",
+  "updatedAt": "2026-12-20T08:37:47.196Z",
   "instruments": [
     {
       "key": "sp500",
@@ -58,14 +58,13 @@
       "symbol": "CL=F",
       "price": 80.69,
       "changePercent": -0.272,
-      "previousClose": 77.52,
+      "previousClose": 76.08,
       "currency": "USD",
       "history": [
-        77.5199966430664,
         76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        81.25
+        80.69000244140625
       ],
       "ok": true
     },
@@ -75,10 +74,9 @@
       "symbol": "GC=F",
       "price": 3677.9,
       "changePercent": -1.518,
-      "previousClose": 3689.6,
+      "previousClose": 3738.1,
       "currency": "USD",
       "history": [
-        3689.60009765625,
         3738.10009765625,
         3638.800048828125,
         3734.60009765625,
@@ -92,10 +90,9 @@
       "symbol": "DX-Y.NYB",
       "price": 106.441,
       "changePercent": 0.14,
-      "previousClose": 105.92,
+      "previousClose": 105.72,
       "currency": "USD",
       "history": [
-        105.91999816894531,
         105.72000122070312,
         106.62000274658203,
         106.05000305175781,
@@ -124,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "서울시, 신속통합기획 5년 노하우 매뉴얼로 정리…온라인 공개",
-      "link": "https://www.yna.co.kr/view/AKR20261220013000004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:06 +0900"
+      "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220043200001",
+      "pubDate": "Sun, 20 Dec 2026 17:26:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울 야장 소음·민원 AI로 잡는다…청년들 야간경제 해법 제안",
-      "link": "https://www.yna.co.kr/view/AKR20261220016500004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:05 +0900"
+      "title": "韓총리 \"초광역특구법, 상생의 원칙 아래 논의 속도 내겠다\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220042600001",
+      "pubDate": "Sun, 20 Dec 2026 17:19:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "용산전자상가에 400대 공영주차장 조성…설계안 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261220017200004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "서울시, 프리랜서 권익보호지침 개정…계약·저작·정산법 담아",
-      "link": "https://www.yna.co.kr/view/AKR20261220018400004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "장위13-1·2구역 5천971세대 탈바꿈…을지로엔 49층 복합공간",
-      "link": "https://www.yna.co.kr/view/AKR20261220020300004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "SK넥실리스, 유럽 동박 특허침해 소송 승소…핵심기술 권리인정",
-      "link": "https://www.yna.co.kr/view/AKR20261220022900003",
-      "pubDate": "Sun, 20 Dec 2026 11:11:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "'해양수도권 육성' 1천억원 펀드 출범…해운업·부산 기업 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261218121100051",
-      "pubDate": "Sun, 20 Dec 2026 11:00:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "육상폐기물 해양배출 감축 10년…해저 오염물질 큰 폭 감소",
-      "link": "https://www.yna.co.kr/view/AKR20261218141200051",
-      "pubDate": "Sun, 20 Dec 2026 11:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "작년 농산물 소비자 가격 1천원 중 유통비가 478원 차지",
-      "link": "https://www.yna.co.kr/view/AKR20261219028900030",
-      "pubDate": "Sun, 20 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "동물병원 진료비 표준영수증 도입 추진…펫보험 청구 간소화",
-      "link": "https://www.yna.co.kr/view/AKR20261219040300030",
-      "pubDate": "Sun, 20 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "인천 제물포역 도심복합사업 착공…3천497가구 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261220007900003",
-      "pubDate": "Sun, 20 Dec 2026 11:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "올해 최우수 관리 공동주택에 전남광주 용산모아엘가에듀파크",
-      "link": "https://www.yna.co.kr/view/AKR20261220018800003",
-      "pubDate": "Sun, 20 Dec 2026 11:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220020000001",
-      "pubDate": "Sun, 20 Dec 2026 10:36:44 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261220017300011",
-      "pubDate": "Sun, 20 Dec 2026 10:30:00 +0900"
+      "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261220042700003",
+      "pubDate": "Sun, 20 Dec 2026 17:04:13 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"한국 스벅에서만 판대\"…사흘 만에 15만잔 불티",
-      "link": "https://www.hankyung.com/article/202612200822i",
-      "pubDate": "Sun, 20 Dec 2026 10:25:58 +0900"
+      "title": "[단독]가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
+      "link": "https://www.hankyung.com/article/202612201143i",
+      "pubDate": "Sun, 20 Dec 2026 16:55:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "용산 전자상가까지 뻗친 美수출통제망…中 AI칩 우회수출 막는다",
+      "link": "https://www.hankyung.com/article/202612201090i",
+      "pubDate": "Sun, 20 Dec 2026 16:31:42 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20261220033100011",
+      "pubDate": "Sun, 20 Dec 2026 15:00:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "화천군, 장병 지역화폐 혜택 확대…월 최대 30만원 적립",
+      "link": "https://www.yna.co.kr/view/AKR20261220032100062",
+      "pubDate": "Sun, 20 Dec 2026 14:15:07 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "대전시민이 뽑은 10대 뉴스 1위는 '온통대전' 재개",
+      "link": "https://www.yna.co.kr/view/AKR20261220028600063",
+      "pubDate": "Sun, 20 Dec 2026 12:48:45 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "'지방 이전 반대' 기업은행 노조, 내일 파업 결의대회 취소",
+      "link": "https://www.yna.co.kr/view/AKR20261220027400002",
+      "pubDate": "Sun, 20 Dec 2026 12:21:25 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "사다리차 비용 대리점에 떠넘긴 일룸…공정위 시정명령",
+      "link": "https://www.yna.co.kr/view/AKR20261218176400002",
+      "pubDate": "Sun, 20 Dec 2026 12:00:11 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+      "link": "https://www.yna.co.kr/view/AKR20261219037400002",
+      "pubDate": "Sun, 20 Dec 2026 12:00:06 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "개인회생·파산 부채증명서 한 번에 발급…수수료 5천원",
+      "link": "https://www.yna.co.kr/view/AKR20261219037600002",
+      "pubDate": "Sun, 20 Dec 2026 12:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "고인 자동납부 내역 한눈에…금융회사 한 곳서 조회",
+      "link": "https://www.yna.co.kr/view/AKR20261219040400002",
+      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219051900002",
+      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"차선 잘 안 보이는데\" 걱정…운전대도 없는 차에 탔더니 [영상]",
+      "link": "https://www.hankyung.com/article/202612189372g",
+      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
     }
   ]
 }
