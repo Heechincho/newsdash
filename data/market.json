@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:20:27.805Z",
+  "updatedAt": "2026-12-21T01:29:05.285Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.69,
-      "changePercent": -0.272,
+      "price": 81.22,
+      "changePercent": 0.657,
       "previousClose": 76.08,
       "currency": "USD",
       "history": [
         76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        80.69000244140625
+        81.25,
+        81.22000122070312
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3677.9,
-      "changePercent": -1.518,
+      "price": 3691.1,
+      "changePercent": 0.359,
       "previousClose": 3738.1,
       "currency": "USD",
       "history": [
         3738.10009765625,
         3638.800048828125,
         3734.60009765625,
-        3677.89990234375
+        3677.89990234375,
+        3691.10009765625
       ],
       "ok": true
     },
@@ -88,8 +90,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.441,
-      "changePercent": 0.14,
+      "price": 106.27,
+      "changePercent": -0.021,
       "previousClose": 105.72,
       "currency": "USD",
       "history": [
@@ -97,7 +99,7 @@
         106.62000274658203,
         106.05000305175781,
         106.29000091552734,
-        106.44100189208984
+        106.2699966430664
       ],
       "ok": true
     },
@@ -122,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "GMO 완전 표시제 열흘 앞으로…식품업계는 '분주'",
-      "link": "https://www.yna.co.kr/view/AKR20261218109600017",
-      "pubDate": "Mon, 21 Dec 2026 07:01:01 +0900"
+      "title": "한국상장회사협의회, 창립 53주년 맞아 새 CI 공개",
+      "link": "https://www.yna.co.kr/view/AKR20261221051100008",
+      "pubDate": "Mon, 21 Dec 2026 10:21:19 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "도로 건너 주차장도 사옥 부속토지…호텔신라 세금 3천만원 취소",
-      "link": "https://www.yna.co.kr/view/AKR20261218126600004",
-      "pubDate": "Mon, 21 Dec 2026 07:00:05 +0900"
+      "title": "강릉 포남주공1단지, 최고 23층 771세대로 재건축",
+      "link": "https://www.yna.co.kr/view/AKR20261221049300062",
+      "pubDate": "Mon, 21 Dec 2026 10:18:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
-      "link": "https://www.yna.co.kr/view/AKR20261220046900002",
-      "pubDate": "Mon, 21 Dec 2026 06:36:01 +0900"
+      "title": "[경제스냅] KB국민은행, 한려해상공원에 잘피 성체 이식…'3호 바다숲'",
+      "link": "https://www.yna.co.kr/view/AKR20261221049700002",
+      "pubDate": "Mon, 21 Dec 2026 10:17:12 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "젠틀몬스터 AI안경 써보니…'통역' 편리·'도보 길안내' 제한",
-      "link": "https://www.yna.co.kr/view/AKR20261220042000030",
-      "pubDate": "Mon, 21 Dec 2026 06:33:00 +0900"
+      "title": "[경제스냅] NH농협은행, 20년 연속 '콜센터 서비스 KS인증' 획득",
+      "link": "https://www.yna.co.kr/view/AKR20261221048900002",
+      "pubDate": "Mon, 21 Dec 2026 10:16:17 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "'무상원조 통합' 시험대 오른 3년 차 K-ODA…코이카에 쏠리는 눈",
-      "link": "https://www.yna.co.kr/view/AKR20261220041800371",
-      "pubDate": "Mon, 21 Dec 2026 06:30:01 +0900"
+      "title": "삼성운용 ETF, 내년 분배금 지급 하루 당겨…\"지급기준일 T+1\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221048300008",
+      "pubDate": "Mon, 21 Dec 2026 10:09:58 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
-      "link": "https://www.yna.co.kr/view/AKR20261219056900002",
-      "pubDate": "Mon, 21 Dec 2026 06:13:01 +0900"
+      "title": "[게시판] 삼환기업, 건설현장 한파 대비 대표이사 현장점검",
+      "link": "https://www.yna.co.kr/view/AKR20261221048100003",
+      "pubDate": "Mon, 21 Dec 2026 10:07:45 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "'우수 대부업자' 중복담보 의혹…캐피탈업계도 실태 파악",
-      "link": "https://www.yna.co.kr/view/AKR20261220047400002",
-      "pubDate": "Mon, 21 Dec 2026 06:13:00 +0900"
+      "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+      "link": "https://www.yna.co.kr/view/AKR20261221047900008",
+      "pubDate": "Mon, 21 Dec 2026 10:07:16 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "5대 은행 정기예금 70%가 기업 돈…반도체 호황에 달라진 판도",
-      "link": "https://www.yna.co.kr/view/AKR20261220051300002",
-      "pubDate": "Mon, 21 Dec 2026 06:05:01 +0900"
+      "title": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
+      "link": "https://www.yna.co.kr/view/AKR20261221045900008",
+      "pubDate": "Mon, 21 Dec 2026 10:04:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "공공부문 기간제근로자 절반은 60세 이상…단기계약·반복갱신도",
-      "link": "https://www.yna.co.kr/view/AKR20261220028000530",
-      "pubDate": "Mon, 21 Dec 2026 06:01:01 +0900"
+      "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261221029000017",
+      "pubDate": "Mon, 21 Dec 2026 10:00:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
-      "link": "https://www.yna.co.kr/view/AKR20261220035300003",
-      "pubDate": "Mon, 21 Dec 2026 06:01:00 +0900"
+      "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221041800004",
+      "pubDate": "Mon, 21 Dec 2026 09:58:58 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울시, 미리내집 823세대 공급…마곡·방배 등 87개 단지",
-      "link": "https://www.yna.co.kr/view/AKR20261220036000004",
-      "pubDate": "Mon, 21 Dec 2026 06:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"아이유가 입어도 안 사요\"…톱스타 등산복 광고 사라지는 이유 [강윤지의 유통체크인]",
-      "link": "https://www.hankyung.com/article/202612189002i",
-      "pubDate": "Mon, 21 Dec 2026 06:00:03 +0900"
+      "title": "소진공 \"올해 소상공인 기술개발 참여 412개사 매출 1천758억원\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221018700030",
+      "pubDate": "Mon, 21 Dec 2026 09:55:39 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울시, 건축안전 유공자 20명 표창…공사장·노후건물관리 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261220036400004",
-      "pubDate": "Mon, 21 Dec 2026 06:00:02 +0900"
+      "title": "한은 노조 \"이익금 출연은 독립성 위협\"…지방 이전 땐 파업투표",
+      "link": "https://www.yna.co.kr/view/AKR20261221038800002",
+      "pubDate": "Mon, 21 Dec 2026 09:54:22 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "옷·가전 안 산다…소매판매 28개월 만에 최대폭 감소",
-      "link": "https://www.yna.co.kr/view/AKR20261218177400002",
-      "pubDate": "Mon, 21 Dec 2026 05:51:00 +0900"
+      "title": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
+      "link": "https://www.yna.co.kr/view/AKR20261221040700008",
+      "pubDate": "Mon, 21 Dec 2026 09:53:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "신한베트남 또 2억원대 횡령…본점은 두 달 넘게 몰랐다",
-      "link": "https://www.yna.co.kr/view/AKR20261219024100002",
-      "pubDate": "Mon, 21 Dec 2026 05:50:00 +0900"
+      "title": "미래운용, 신한은행 퇴직연금 로보어드바이저 일임서비스 제공",
+      "link": "https://www.yna.co.kr/view/AKR20261221036800008",
+      "pubDate": "Mon, 21 Dec 2026 09:50:26 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "유진홈센터, 몽골에 건자재·전문공구 463종 첫 수출",
+      "link": "https://www.yna.co.kr/view/AKR20261221041000003",
+      "pubDate": "Mon, 21 Dec 2026 09:49:18 +0900"
     }
   ]
 }
