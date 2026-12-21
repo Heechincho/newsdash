@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T07:47:14.068Z",
+  "updatedAt": "2026-12-21T17:17:00.046Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7301.33,
-      "changePercent": 1.455,
-      "previousClose": 7066.17,
+      "price": 7317.42,
+      "changePercent": 0.22,
+      "previousClose": 6984.58,
       "currency": "USD",
       "history": [
-        6984.580078125,
         6893.4599609375,
         6974.080078125,
         7196.60009765625,
-        7301.330078125
+        7301.330078125,
+        7317.419921875
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24888.18,
-      "changePercent": 1.916,
-      "previousClose": 23587.96,
+      "price": 24885.393,
+      "changePercent": -0.011,
+      "previousClose": 23308.75,
       "currency": "USD",
       "history": [
-        23308.75,
         23106.4296875,
         23448.5,
         24420.1796875,
-        24888.1796875
+        24888.1796875,
+        24885.392578125
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49574.63,
-      "changePercent": 1.227,
-      "previousClose": 48993.88,
+      "price": 49664.73,
+      "changePercent": 0.182,
+      "previousClose": 48499.55,
       "currency": "USD",
       "history": [
-        48499.55078125,
         47713.51171875,
         47916.421875,
         48973.7890625,
-        49574.62890625
+        49574.62890625,
+        49664.73046875
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.64,
-      "changePercent": -0.062,
+      "price": 81.21,
+      "changePercent": 0.644,
       "previousClose": 78.34,
       "currency": "USD",
       "history": [
         78.33999633789062,
         81.51000213623047,
         81.25,
-        80.63999938964844
+        81.20999908447266
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3671.2,
-      "changePercent": -0.182,
+      "price": 3642.3,
+      "changePercent": -0.968,
       "previousClose": 3638.8,
       "currency": "USD",
       "history": [
         3638.800048828125,
         3734.60009765625,
         3677.89990234375,
-        3671.199951171875
+        3642.300048828125
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.318,
-      "changePercent": 0.024,
+      "price": 106.216,
+      "changePercent": -0.071,
       "previousClose": 106.62,
       "currency": "USD",
       "history": [
         106.62000274658203,
         106.05000305175781,
         106.29000091552734,
-        106.31800079345703
+        106.21600341796875
       ],
       "ok": true
     },
@@ -104,110 +104,110 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 17.39,
-      "changePercent": -14.671,
-      "previousClose": 24.61,
+      "price": 17.71,
+      "changePercent": 1.842,
+      "previousClose": 25.4,
       "currency": "USD",
       "history": [
-        24.610000610351562,
         25.399999618530273,
         23.770000457763672,
         20.3799991607666,
-        17.389999389648438
+        17.389999389648438,
+        17.709999084472656
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "국고채 금리 일제히 하락…3년물 연 3.528%",
-      "link": "https://www.yna.co.kr/view/AKR20261221139300008",
-      "pubDate": "Mon, 21 Dec 2026 16:41:02 +0900"
+      "source": "한국경제",
+      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612224026i",
+      "pubDate": "Tue, 22 Dec 2026 01:11:44 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
+      "link": "https://www.hankyung.com/article/202612214003i",
+      "pubDate": "Tue, 22 Dec 2026 00:07:31 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
+      "link": "https://www.hankyung.com/article/202612213983i",
+      "pubDate": "Mon, 21 Dec 2026 23:21:56 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+      "link": "https://www.hankyung.com/article/202612213929i",
+      "pubDate": "Mon, 21 Dec 2026 21:25:06 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
+      "link": "https://www.hankyung.com/article/202612212738g",
+      "pubDate": "Mon, 21 Dec 2026 21:00:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코어라인소프트, 13억500만원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261221138800008",
-      "pubDate": "Mon, 21 Dec 2026 16:40:22 +0900"
+      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221161300008",
+      "pubDate": "Mon, 21 Dec 2026 20:31:41 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "JW중외제약 GLP-1 신약 '보팡글루타이드', 국내 임상 3상 승인",
-      "link": "https://www.yna.co.kr/view/AKR20261221133400017",
-      "pubDate": "Mon, 21 Dec 2026 16:35:27 +0900"
+      "title": "비트맥스, 460억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261221160700008",
+      "pubDate": "Mon, 21 Dec 2026 20:31:27 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "카드론 두 달째 증가…연말 자금 수요에 42.9조원",
-      "link": "https://www.yna.co.kr/view/AKR20261221134600002",
-      "pubDate": "Mon, 21 Dec 2026 16:28:18 +0900"
+      "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261221160000008",
+      "pubDate": "Mon, 21 Dec 2026 20:30:49 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612213624i",
+      "pubDate": "Mon, 21 Dec 2026 20:00:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "우리은행, AI 에이전트 250여개 도입한다",
+      "link": "https://www.hankyung.com/article/2026122138131",
+      "pubDate": "Mon, 21 Dec 2026 19:35:43 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
+      "link": "https://www.hankyung.com/article/202612213804i",
+      "pubDate": "Mon, 21 Dec 2026 19:24:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "천안·아산·서산·당진 8.36㎢, 경제자유구역 됐다",
-      "link": "https://www.yna.co.kr/view/AKR20261221133200063",
-      "pubDate": "Mon, 21 Dec 2026 16:20:36 +0900"
+      "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
+      "link": "https://www.yna.co.kr/view/AKR20261221156000017",
+      "pubDate": "Mon, 21 Dec 2026 18:30:21 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
-      "link": "https://www.yna.co.kr/view/AKR20261221132800063",
-      "pubDate": "Mon, 21 Dec 2026 16:12:38 +0900"
+      "source": "한국경제",
+      "title": "LG화학, 보육원에 성탄 선물 전달",
+      "link": "https://www.hankyung.com/article/2026122136521",
+      "pubDate": "Mon, 21 Dec 2026 18:22:29 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
-      "link": "https://www.yna.co.kr/view/AKR20261221129100530",
-      "pubDate": "Mon, 21 Dec 2026 16:11:31 +0900"
+      "source": "한국경제",
+      "title": "이억원 '사람 살리는 금융' 캠페인 참여",
+      "link": "https://www.hankyung.com/article/2026122136531",
+      "pubDate": "Mon, 21 Dec 2026 18:21:53 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "\"쿠팡 와우멤버십·이츠 무료배달 결합, 끼워팔기 단정 어려워\"",
-      "link": "https://www.yna.co.kr/view/AKR20261221124000030",
-      "pubDate": "Mon, 21 Dec 2026 16:05:58 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 국세청",
-      "link": "https://www.yna.co.kr/view/AKR20261221130300002",
-      "pubDate": "Mon, 21 Dec 2026 16:05:33 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-      "link": "https://www.yna.co.kr/view/AKR20261221130000002",
-      "pubDate": "Mon, 21 Dec 2026 16:04:51 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "춘천시 공공형 배달앱 '땡겨요' 가입자 2년새 6배 증가",
-      "link": "https://www.yna.co.kr/view/AKR20261221129800062",
-      "pubDate": "Mon, 21 Dec 2026 16:01:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "올해 중소기업협동조합 대상에 한국주물공업협동조합",
-      "link": "https://www.yna.co.kr/view/AKR20261221085000030",
-      "pubDate": "Mon, 21 Dec 2026 16:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "새마을금고, 상시감시 악성앱 탐지 시스템 도입…상호금융 최초",
-      "link": "https://www.yna.co.kr/view/AKR20261221127000002",
-      "pubDate": "Mon, 21 Dec 2026 15:58:13 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[특징주] 일양약품, 항궤양제 '놀텍' 적응증 확대 가능성에 상한가(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261221060951008",
-      "pubDate": "Mon, 21 Dec 2026 15:58:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "IPARK현산, 5천600억원 숙대입구역세권 도시정비형 재개발 수주",
-      "link": "https://www.yna.co.kr/view/AKR20261221126200003",
-      "pubDate": "Mon, 21 Dec 2026 15:56:03 +0900"
+      "source": "한국경제",
+      "title": "고객에서 AI 동맹으로 달라진 신년 메시지",
+      "link": "https://www.hankyung.com/article/2026122136801",
+      "pubDate": "Mon, 21 Dec 2026 18:01:28 +0900"
     }
   ]
 }
