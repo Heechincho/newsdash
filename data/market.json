@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T17:17:00.046Z",
+  "updatedAt": "2026-12-21T23:40:26.210Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7317.42,
-      "changePercent": 0.22,
+      "price": 7349.16,
+      "changePercent": 0.655,
       "previousClose": 6984.58,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         6974.080078125,
         7196.60009765625,
         7301.330078125,
-        7317.419921875
+        7349.16015625
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24885.393,
-      "changePercent": -0.011,
+      "price": 25017.283,
+      "changePercent": 0.519,
       "previousClose": 23308.75,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         23448.5,
         24420.1796875,
         24888.1796875,
-        24885.392578125
+        25017.283203125
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49664.73,
-      "changePercent": 0.182,
+      "price": 49799.83,
+      "changePercent": 0.454,
       "previousClose": 48499.55,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         47916.421875,
         48973.7890625,
         49574.62890625,
-        49664.73046875
+        49799.828125
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.21,
-      "changePercent": 0.644,
+      "price": 81.75,
+      "changePercent": 0.098,
       "previousClose": 78.34,
       "currency": "USD",
       "history": [
         78.33999633789062,
         81.51000213623047,
         81.25,
-        81.20999908447266
+        81.75
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3642.3,
-      "changePercent": -0.968,
+      "price": 3643,
+      "changePercent": 0.195,
       "previousClose": 3638.8,
       "currency": "USD",
       "history": [
         3638.800048828125,
         3734.60009765625,
         3677.89990234375,
-        3642.300048828125
+        3643
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.216,
-      "changePercent": -0.071,
+      "price": 106.145,
+      "changePercent": -0.138,
       "previousClose": 106.62,
       "currency": "USD",
       "history": [
         106.62000274658203,
         106.05000305175781,
         106.29000091552734,
-        106.21600341796875
+        106.1449966430664
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 17.71,
-      "changePercent": 1.842,
+      "price": 17,
+      "changePercent": -2.243,
       "previousClose": 25.4,
       "currency": "USD",
       "history": [
@@ -113,101 +113,101 @@
         23.770000457763672,
         20.3799991607666,
         17.389999389648438,
-        17.709999084472656
+        17
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202612224026i",
-      "pubDate": "Tue, 22 Dec 2026 01:11:44 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
-      "link": "https://www.hankyung.com/article/202612214003i",
-      "pubDate": "Tue, 22 Dec 2026 00:07:31 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
-      "link": "https://www.hankyung.com/article/202612213983i",
-      "pubDate": "Mon, 21 Dec 2026 23:21:56 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
-      "link": "https://www.hankyung.com/article/202612213929i",
-      "pubDate": "Mon, 21 Dec 2026 21:25:06 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
-      "link": "https://www.hankyung.com/article/202612212738g",
-      "pubDate": "Mon, 21 Dec 2026 21:00:02 +0900"
+      "source": "연합뉴스",
+      "title": "한투증권, LG생활건강 목표가↓…\"4분기 실적 기대치 하회 전망\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222030600008",
+      "pubDate": "Tue, 22 Dec 2026 08:36:52 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261221161300008",
-      "pubDate": "Mon, 21 Dec 2026 20:31:41 +0900"
+      "title": "NH증권 \"대한조선, 유조선 호황에 고수익 지속…주주환원 확대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222029500008",
+      "pubDate": "Tue, 22 Dec 2026 08:33:06 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "비트맥스, 460억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261221160700008",
-      "pubDate": "Mon, 21 Dec 2026 20:31:27 +0900"
+      "title": "부산해양금융발전협의회, 해양금융 중심지 전략 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261222025600051",
+      "pubDate": "Tue, 22 Dec 2026 08:26:49 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
-      "link": "https://www.yna.co.kr/view/AKR20261221160000008",
-      "pubDate": "Mon, 21 Dec 2026 20:30:49 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612213624i",
-      "pubDate": "Mon, 21 Dec 2026 20:00:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "우리은행, AI 에이전트 250여개 도입한다",
-      "link": "https://www.hankyung.com/article/2026122138131",
-      "pubDate": "Mon, 21 Dec 2026 19:35:43 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
-      "link": "https://www.hankyung.com/article/202612213804i",
-      "pubDate": "Mon, 21 Dec 2026 19:24:05 +0900"
+      "title": "DS증권 \"미국발 LNG선 발주 본격화…내년부터 선가 상승 전망\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222026700008",
+      "pubDate": "Tue, 22 Dec 2026 08:25:42 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-      "link": "https://www.yna.co.kr/view/AKR20261221156000017",
-      "pubDate": "Mon, 21 Dec 2026 18:30:21 +0900"
+      "title": "부산이 키운 무역 인재, 지역 수출·해운·물류 현장서 활약",
+      "link": "https://www.yna.co.kr/view/AKR20261222025900051",
+      "pubDate": "Tue, 22 Dec 2026 08:22:19 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[마켓뷰] 美 대중 반도체 수출규제 강화…국내증시 영향은",
+      "link": "https://www.yna.co.kr/view/AKR20261222024300008",
+      "pubDate": "Tue, 22 Dec 2026 08:12:37 +0900"
     },
     {
       "source": "한국경제",
-      "title": "LG화학, 보육원에 성탄 선물 전달",
-      "link": "https://www.hankyung.com/article/2026122136521",
-      "pubDate": "Mon, 21 Dec 2026 18:22:29 +0900"
+      "title": "[밤 사이 해외 뉴스] 초보자가 몇 시간 만에…AI 해킹 91배 폭증",
+      "link": "https://www.hankyung.com/article/202612224209i",
+      "pubDate": "Tue, 22 Dec 2026 08:02:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "강원 등 4개 특별자치시도 \"국세·지방세 7대 3으로\"…공동 건의",
+      "link": "https://www.yna.co.kr/view/AKR20261221149100062",
+      "pubDate": "Tue, 22 Dec 2026 08:00:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "이억원 '사람 살리는 금융' 캠페인 참여",
-      "link": "https://www.hankyung.com/article/2026122136531",
-      "pubDate": "Mon, 21 Dec 2026 18:21:53 +0900"
+      "title": "설에 '한우' 선물하려고 했는데…벌써부터 걱정되는 이유",
+      "link": "https://www.hankyung.com/article/2026122241937",
+      "pubDate": "Tue, 22 Dec 2026 07:54:30 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "이화공영, 21억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261222019900008",
+      "pubDate": "Tue, 22 Dec 2026 07:41:45 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261222015800011",
+      "pubDate": "Tue, 22 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "한우 안심·등심 가격 1년 새 20% 넘게 상승…내년에도 비싸다",
+      "link": "https://www.yna.co.kr/view/AKR20261221140000030",
+      "pubDate": "Tue, 22 Dec 2026 07:01:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
+      "link": "https://www.yna.co.kr/view/AKR20261215112700898",
+      "pubDate": "Tue, 22 Dec 2026 07:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
+      "link": "https://www.yna.co.kr/view/AKR20261221130800017",
+      "pubDate": "Tue, 22 Dec 2026 07:00:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "고객에서 AI 동맹으로 달라진 신년 메시지",
-      "link": "https://www.hankyung.com/article/2026122136801",
-      "pubDate": "Mon, 21 Dec 2026 18:01:28 +0900"
+      "title": "이재용 회장도 샀다길래…'2억짜리 제네시스' 타보니 '깜짝' [신차털기]",
+      "link": "https://www.hankyung.com/article/202612213262g",
+      "pubDate": "Tue, 22 Dec 2026 07:00:01 +0900"
     }
   ]
 }
