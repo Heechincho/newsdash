@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-22T11:57:55.548Z",
+  "updatedAt": "2026-12-22T19:07:52.966Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7349.16,
-      "changePercent": 0.655,
-      "previousClose": 6984.58,
+      "price": 7312.7,
+      "changePercent": -0.496,
+      "previousClose": 6893.46,
       "currency": "USD",
       "history": [
-        6893.4599609375,
         6974.080078125,
         7196.60009765625,
         7301.330078125,
-        7349.16015625
+        7349.16015625,
+        7312.7001953125
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 25017.283,
-      "changePercent": 0.519,
-      "previousClose": 23308.75,
+      "price": 24732.322,
+      "changePercent": -1.139,
+      "previousClose": 23106.43,
       "currency": "USD",
       "history": [
-        23106.4296875,
         23448.5,
         24420.1796875,
         24888.1796875,
-        25017.279296875
+        25017.279296875,
+        24732.322265625
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49799.83,
-      "changePercent": 0.454,
-      "previousClose": 48499.55,
+      "price": 49732.95,
+      "changePercent": -0.134,
+      "previousClose": 47713.51,
       "currency": "USD",
       "history": [
-        47713.51171875,
         47916.421875,
         48973.7890625,
         49574.62890625,
-        49799.828125
+        49799.828125,
+        49732.94921875
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 82.83,
-      "changePercent": 1.42,
+      "price": 83.94,
+      "changePercent": 2.779,
       "previousClose": 81.51,
       "currency": "USD",
       "history": [
         81.51000213623047,
         81.25,
         81.94000244140625,
-        82.83000183105469
+        83.94000244140625
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3601.6,
-      "changePercent": -0.943,
+      "price": 3606,
+      "changePercent": -0.822,
       "previousClose": 3734.6,
       "currency": "USD",
       "history": [
         3734.60009765625,
         3677.89990234375,
         3635.89990234375,
-        3601.60009765625
+        3606
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.165,
-      "changePercent": 0.008,
+      "price": 106.119,
+      "changePercent": -0.035,
       "previousClose": 106.05,
       "currency": "USD",
       "history": [
         106.05000305175781,
         106.29000091552734,
         106.16000366210938,
-        106.16500091552734
+        106.11900329589844
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 17.75,
-      "changePercent": 4.412,
+      "price": 17.13,
+      "changePercent": 0.765,
       "previousClose": 23.77,
       "currency": "USD",
       "history": [
@@ -113,24 +113,12 @@
         20.3799991607666,
         17.389999389648438,
         17,
-        17.75
+        17.1299991607666
       ],
       "ok": true
     }
   ],
   "news": [
-    {
-      "source": "한국경제",
-      "title": "엔비디아 빈자리 노리는 인텔…中서 27조원 AI칩 주문 기대",
-      "link": "https://www.hankyung.com/article/202612226355i",
-      "pubDate": "Tue, 22 Dec 2026 19:46:45 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "딸기값 좀 내렸다던데…크리스마스 앞두고 가격 따져보니",
-      "link": "https://www.hankyung.com/article/2026122263747",
-      "pubDate": "Tue, 22 Dec 2026 19:43:22 +0900"
-    },
     {
       "source": "연합뉴스",
       "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
@@ -142,36 +130,6 @@
       "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
       "link": "https://www.yna.co.kr/view/AKR20261222176700030",
       "pubDate": "Tue, 22 Dec 2026 19:31:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"이럴 때 꼭 꺼내요\"…日 여학생들 '10년 전 아이폰' 찾는 이유",
-      "link": "https://www.hankyung.com/article/2026122263607",
-      "pubDate": "Tue, 22 Dec 2026 19:30:09 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "1분에 이자만 880만원 나가는데…한전의 '끝나지 않는 악몽'",
-      "link": "https://www.hankyung.com/article/202612226256H",
-      "pubDate": "Tue, 22 Dec 2026 19:30:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일 것\"",
-      "link": "https://www.hankyung.com/article/202612226347g",
-      "pubDate": "Tue, 22 Dec 2026 19:27:28 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
-      "link": "https://www.hankyung.com/article/202612225484g",
-      "pubDate": "Tue, 22 Dec 2026 19:16:24 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "AI가 자신보다 똑똑한 AI 만든다?…\"이르면 내년 여름 현실로\"",
-      "link": "https://www.hankyung.com/article/202612226352i",
-      "pubDate": "Tue, 22 Dec 2026 19:12:17 +0900"
     },
     {
       "source": "연합뉴스",
@@ -186,28 +144,70 @@
       "pubDate": "Tue, 22 Dec 2026 18:46:39 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "수천 번 철 녹이고 부러뜨리더니…한국서 탄생한 '꿈의 소재'",
-      "link": "https://www.hankyung.com/article/2026122261571",
-      "pubDate": "Tue, 22 Dec 2026 18:24:07 +0900"
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261222164700011",
+      "pubDate": "Tue, 22 Dec 2026 18:00:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "배달치킨도 열량·나트륨 표기해야",
-      "link": "https://www.hankyung.com/article/2026122261631",
-      "pubDate": "Tue, 22 Dec 2026 18:22:39 +0900"
+      "source": "연합뉴스",
+      "title": "4개 특별자치시도 \"광역행정통합에 준하는 재정 지원을\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261221149151062",
+      "pubDate": "Tue, 22 Dec 2026 17:59:36 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "11개국 547만대 생산…수출 전진기지로 진화",
-      "link": "https://www.hankyung.com/article/2026122261421",
-      "pubDate": "Tue, 22 Dec 2026 18:18:52 +0900"
+      "source": "연합뉴스",
+      "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222169100002",
+      "pubDate": "Tue, 22 Dec 2026 17:50:03 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "유럽·중남미 잠식한 중국차…현대차그룹, 美·인도서만 '관세장벽' 덕에 선방",
-      "link": "https://www.hankyung.com/article/2026122261451",
-      "pubDate": "Tue, 22 Dec 2026 18:18:13 +0900"
+      "source": "연합뉴스",
+      "title": "제이에스링크, 100억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261222169500008",
+      "pubDate": "Tue, 22 Dec 2026 17:40:27 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "춘천시 바이오 육성펀드 결성 3개월 만에 첫 투자 확약",
+      "link": "https://www.yna.co.kr/view/AKR20261222164500062",
+      "pubDate": "Tue, 22 Dec 2026 17:34:13 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261222137001003",
+      "pubDate": "Tue, 22 Dec 2026 17:25:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "여수시, 2027 세계대표자대회 수출상담회 참가 기업 모집",
+      "link": "https://www.yna.co.kr/view/AKR20261222159000054",
+      "pubDate": "Tue, 22 Dec 2026 17:08:34 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "여수상의 \"산업용 전기요금 kWh당 최대 15.4원 인하 환영\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222157900054",
+      "pubDate": "Tue, 22 Dec 2026 17:07:45 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[동정] 김종구 농식품부 차관, 가락시장 출하자 지원 확대 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261222123200030",
+      "pubDate": "Tue, 22 Dec 2026 17:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "KT&G, 차기 사장 선임 절차 착수…내년 2월 말 최종 후보 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261222157600030",
+      "pubDate": "Tue, 22 Dec 2026 16:51:51 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261222156051008",
+      "pubDate": "Tue, 22 Dec 2026 16:48:33 +0900"
     }
   ]
 }
