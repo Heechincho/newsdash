@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T19:07:52.966Z",
+  "updatedAt": "2026-12-22T23:49:00.822Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7312.7,
-      "changePercent": -0.496,
+      "price": 7318.07,
+      "changePercent": -0.423,
       "previousClose": 6893.46,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7196.60009765625,
         7301.330078125,
         7349.16015625,
-        7312.7001953125
+        7318.06982421875
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24732.322,
-      "changePercent": -1.139,
+      "price": 24745.98,
+      "changePercent": -1.084,
       "previousClose": 23106.43,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         24420.1796875,
         24888.1796875,
         25017.279296875,
-        24732.322265625
+        24745.98046875
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49732.95,
-      "changePercent": -0.134,
+      "price": 49781.23,
+      "changePercent": -0.037,
       "previousClose": 47713.51,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         48973.7890625,
         49574.62890625,
         49799.828125,
-        49732.94921875
+        49781.23046875
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 83.94,
-      "changePercent": 2.779,
+      "price": 84.38,
+      "changePercent": 0.047,
       "previousClose": 81.51,
       "currency": "USD",
       "history": [
         81.51000213623047,
         81.25,
         81.94000244140625,
-        83.94000244140625
+        84.37999725341797
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3606,
-      "changePercent": -0.822,
+      "price": 3618.7,
+      "changePercent": 0.316,
       "previousClose": 3734.6,
       "currency": "USD",
       "history": [
         3734.60009765625,
         3677.89990234375,
         3635.89990234375,
-        3606
+        3618.699951171875
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.119,
-      "changePercent": -0.035,
+      "price": 106.126,
+      "changePercent": -0.028,
       "previousClose": 106.05,
       "currency": "USD",
       "history": [
         106.05000305175781,
         106.29000091552734,
         106.16000366210938,
-        106.11900329589844
+        106.1259994506836
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 17.13,
-      "changePercent": 0.765,
+      "price": 17.35,
+      "changePercent": 2.059,
       "previousClose": 23.77,
       "currency": "USD",
       "history": [
@@ -113,7 +113,7 @@
         20.3799991607666,
         17.389999389648438,
         17,
-        17.1299991607666
+        17.350000381469727
       ],
       "ok": true
     }
@@ -121,93 +121,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
-      "link": "https://www.yna.co.kr/view/AKR20261222179000030",
-      "pubDate": "Tue, 22 Dec 2026 19:34:26 +0900"
+      "title": "유안타증권, LG 목표가↑…\"계열사 배당 늘어 주주환원 기대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223028400008",
+      "pubDate": "Wed, 23 Dec 2026 08:46:39 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
-      "link": "https://www.yna.co.kr/view/AKR20261222176700030",
-      "pubDate": "Tue, 22 Dec 2026 19:31:01 +0900"
+      "title": "하나증권 \"연말 배당락 이후 성장주 초과수익 기대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223028100008",
+      "pubDate": "Wed, 23 Dec 2026 08:44:46 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "제논, 코스닥 신규 상장…24일 거래 개시",
-      "link": "https://www.yna.co.kr/view/AKR20261222173700008",
-      "pubDate": "Tue, 22 Dec 2026 18:48:24 +0900"
+      "title": "노원구 상계한신1·2차 정비계획 재공람…최고 35층 1천140세대",
+      "link": "https://www.yna.co.kr/view/AKR20261223027100004",
+      "pubDate": "Wed, 23 Dec 2026 08:42:10 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[부고] 이재유(롯데손해보험 커뮤니케이션팀 수석)씨 장인상",
-      "link": "https://www.yna.co.kr/view/AKR20261222175800002",
-      "pubDate": "Tue, 22 Dec 2026 18:46:39 +0900"
+      "title": "네이버, 공정거래 평가 3연속 AA…\"플랫폼 업계 첫 사례\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223024400017",
+      "pubDate": "Wed, 23 Dec 2026 08:35:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261222164700011",
-      "pubDate": "Tue, 22 Dec 2026 18:00:00 +0900"
+      "title": "IBK증권, LG생활건강 기업분석 개시…\"중장기 수익성 개선 유효\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223025100008",
+      "pubDate": "Wed, 23 Dec 2026 08:26:45 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "4개 특별자치시도 \"광역행정통합에 준하는 재정 지원을\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261221149151062",
-      "pubDate": "Tue, 22 Dec 2026 17:59:36 +0900"
+      "title": "부산 경부선 구포∼가야차량기지 8.9㎞ 구간 철도 지하화 확정",
+      "link": "https://www.yna.co.kr/view/AKR20261223021100051",
+      "pubDate": "Wed, 23 Dec 2026 08:02:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222169100002",
-      "pubDate": "Tue, 22 Dec 2026 17:50:03 +0900"
+      "title": "[마켓뷰] 반도체 수출통제에 美산타랠리 급제동…코스피 향방은",
+      "link": "https://www.yna.co.kr/view/AKR20261223015800008",
+      "pubDate": "Wed, 23 Dec 2026 08:00:09 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "제이에스링크, 100억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261222169500008",
-      "pubDate": "Tue, 22 Dec 2026 17:40:27 +0900"
+      "title": "삼성바이오에피스, 삼중타깃 비만 유전자치료 기술 연구",
+      "link": "https://www.yna.co.kr/view/AKR20261222037000017",
+      "pubDate": "Wed, 23 Dec 2026 08:00:03 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "춘천시 바이오 육성펀드 결성 3개월 만에 첫 투자 확약",
-      "link": "https://www.yna.co.kr/view/AKR20261222164500062",
-      "pubDate": "Tue, 22 Dec 2026 17:34:13 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261223016200011",
+      "pubDate": "Wed, 23 Dec 2026 07:30:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261222137001003",
-      "pubDate": "Tue, 22 Dec 2026 17:25:05 +0900"
+      "title": "서초구, 일본 스기나미구와 우호도시협정 35주년 기념식",
+      "link": "https://www.yna.co.kr/view/AKR20261223015500004",
+      "pubDate": "Wed, 23 Dec 2026 07:22:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "여수시, 2027 세계대표자대회 수출상담회 참가 기업 모집",
-      "link": "https://www.yna.co.kr/view/AKR20261222159000054",
-      "pubDate": "Tue, 22 Dec 2026 17:08:34 +0900"
+      "title": "[2027전망] '65세까지 일하는 시대' 오나…정년연장 입법 분수령",
+      "link": "https://www.yna.co.kr/view/AKR20261221130100530",
+      "pubDate": "Wed, 23 Dec 2026 07:11:16 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "여수상의 \"산업용 전기요금 kWh당 최대 15.4원 인하 환영\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222157900054",
-      "pubDate": "Tue, 22 Dec 2026 17:07:45 +0900"
+      "title": "[2027전망] 4%대 성장 바라보는 한국 경제…민생 회복이 관건",
+      "link": "https://www.yna.co.kr/view/AKR20261221135100002",
+      "pubDate": "Wed, 23 Dec 2026 07:11:11 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[동정] 김종구 농식품부 차관, 가락시장 출하자 지원 확대 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261222123200030",
-      "pubDate": "Tue, 22 Dec 2026 17:00:02 +0900"
+      "title": "[글로컬] '만보기로 100원씩 모아…한달 식비 3만원'",
+      "link": "https://www.yna.co.kr/view/AKR20261222174400546",
+      "pubDate": "Wed, 23 Dec 2026 07:07:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "KT&G, 차기 사장 선임 절차 착수…내년 2월 말 최종 후보 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261222157600030",
-      "pubDate": "Tue, 22 Dec 2026 16:51:51 +0900"
+      "title": "[곽민수칼럼] ②기록하는 인간, 기록되는 문명…신성문자와 서기관",
+      "link": "https://www.yna.co.kr/view/AKR20261215145300898",
+      "pubDate": "Wed, 23 Dec 2026 07:01:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261222156051008",
-      "pubDate": "Tue, 22 Dec 2026 16:48:33 +0900"
+      "title": "코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'",
+      "link": "https://www.yna.co.kr/view/AKR20261222166100371",
+      "pubDate": "Wed, 23 Dec 2026 07:00:02 +0900"
     }
   ]
 }
