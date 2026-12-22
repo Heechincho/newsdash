@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:40:26.210Z",
+  "updatedAt": "2026-12-22T04:22:44.858Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.75,
-      "changePercent": 0.098,
+      "price": 81.35,
+      "changePercent": -0.392,
       "previousClose": 78.34,
       "currency": "USD",
       "history": [
         78.33999633789062,
         81.51000213623047,
         81.25,
-        81.75
+        81.94000244140625,
+        81.3499984741211
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3643,
-      "changePercent": 0.195,
+      "price": 3618.8,
+      "changePercent": -0.47,
       "previousClose": 3638.8,
       "currency": "USD",
       "history": [
         3638.800048828125,
         3734.60009765625,
         3677.89990234375,
-        3643
+        3635.89990234375,
+        3618.800048828125
       ],
       "ok": true
     },
@@ -88,15 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.145,
-      "changePercent": -0.138,
+      "price": 106.255,
+      "changePercent": 0.093,
       "previousClose": 106.62,
       "currency": "USD",
       "history": [
         106.62000274658203,
         106.05000305175781,
         106.29000091552734,
-        106.1449966430664
+        106.16000366210938,
+        106.25499725341797
       ],
       "ok": true
     },
@@ -121,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "한투증권, LG생활건강 목표가↓…\"4분기 실적 기대치 하회 전망\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222030600008",
-      "pubDate": "Tue, 22 Dec 2026 08:36:52 +0900"
+      "title": "광고 제작 맡기고 계약서는 뒤늦게…HS애드 등 5곳 제재",
+      "link": "https://www.yna.co.kr/view/AKR20261222097300002",
+      "pubDate": "Tue, 22 Dec 2026 13:16:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "NH증권 \"대한조선, 유조선 호황에 고수익 지속…주주환원 확대\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222029500008",
-      "pubDate": "Tue, 22 Dec 2026 08:33:06 +0900"
+      "title": "산업은행, '생산적 금융' 성과 담은 백서 발간",
+      "link": "https://www.yna.co.kr/view/AKR20261222099800002",
+      "pubDate": "Tue, 22 Dec 2026 13:14:18 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "부산해양금융발전협의회, 해양금융 중심지 전략 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261222025600051",
-      "pubDate": "Tue, 22 Dec 2026 08:26:49 +0900"
+      "title": "[경제스냅] 신복위, 창원지법과 취약채무자 신속면책 협약 체결",
+      "link": "https://www.yna.co.kr/view/AKR20261222100800002",
+      "pubDate": "Tue, 22 Dec 2026 13:14:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "DS증권 \"미국발 LNG선 발주 본격화…내년부터 선가 상승 전망\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222026700008",
-      "pubDate": "Tue, 22 Dec 2026 08:25:42 +0900"
+      "title": "인천 연수구, 롯데바이오로직스와 지역 청년기업 탐방",
+      "link": "https://www.yna.co.kr/view/AKR20261222101300065",
+      "pubDate": "Tue, 22 Dec 2026 13:14:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "부산이 키운 무역 인재, 지역 수출·해운·물류 현장서 활약",
-      "link": "https://www.yna.co.kr/view/AKR20261222025900051",
-      "pubDate": "Tue, 22 Dec 2026 08:22:19 +0900"
+      "title": "[경제스냅] 신협·진안군, 상생 업무협약 체결…진안홍삼 육성",
+      "link": "https://www.yna.co.kr/view/AKR20261222098500002",
+      "pubDate": "Tue, 22 Dec 2026 13:13:21 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[마켓뷰] 美 대중 반도체 수출규제 강화…국내증시 영향은",
-      "link": "https://www.yna.co.kr/view/AKR20261222024300008",
-      "pubDate": "Tue, 22 Dec 2026 08:12:37 +0900"
+      "title": "함양 통영대전고속도서 화물차 추돌 후 화재…운전자 1명 숨져",
+      "link": "https://www.yna.co.kr/view/AKR20261222101600052",
+      "pubDate": "Tue, 22 Dec 2026 13:12:30 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[인사] 신협중앙회",
+      "link": "https://www.yna.co.kr/view/AKR20261222097700002",
+      "pubDate": "Tue, 22 Dec 2026 13:12:27 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "중구 \"약수역 도심공공주택 복합사업 속도…2030년 착공\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222098200004",
+      "pubDate": "Tue, 22 Dec 2026 12:29:32 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "李대통령 \"못 갚는 한두명까지 악착같이 추심, 일종의 부당이득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222097500001",
+      "pubDate": "Tue, 22 Dec 2026 12:17:18 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[밤 사이 해외 뉴스] 초보자가 몇 시간 만에…AI 해킹 91배 폭증",
-      "link": "https://www.hankyung.com/article/202612224209i",
-      "pubDate": "Tue, 22 Dec 2026 08:02:04 +0900"
+      "title": "'듄스데이' 900만명 몰려도 하락한 극장주…AMC는 얼마 남기나 [오기자의 미주ㅊㅊ]",
+      "link": "https://www.hankyung.com/article/202612225106i",
+      "pubDate": "Tue, 22 Dec 2026 12:12:28 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "강원 등 4개 특별자치시도 \"국세·지방세 7대 3으로\"…공동 건의",
-      "link": "https://www.yna.co.kr/view/AKR20261221149100062",
-      "pubDate": "Tue, 22 Dec 2026 08:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "설에 '한우' 선물하려고 했는데…벌써부터 걱정되는 이유",
-      "link": "https://www.hankyung.com/article/2026122241937",
-      "pubDate": "Tue, 22 Dec 2026 07:54:30 +0900"
+      "title": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
+      "link": "https://www.yna.co.kr/view/AKR20261222093600030",
+      "pubDate": "Tue, 22 Dec 2026 12:01:27 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "이화공영, 21억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261222019900008",
-      "pubDate": "Tue, 22 Dec 2026 07:41:45 +0900"
+      "title": "온라인쇼핑·직구 활성화에 작년 운수업 매출 260조원 돌파",
+      "link": "https://www.yna.co.kr/view/AKR20261222062100002",
+      "pubDate": "Tue, 22 Dec 2026 12:00:16 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261222015800011",
-      "pubDate": "Tue, 22 Dec 2026 07:30:00 +0900"
+      "title": "\"중소기업 R&D 세제지원, 필요한 기업 위해 접근성 높여야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222058100003",
+      "pubDate": "Tue, 22 Dec 2026 12:00:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한우 안심·등심 가격 1년 새 20% 넘게 상승…내년에도 비싸다",
-      "link": "https://www.yna.co.kr/view/AKR20261221140000030",
-      "pubDate": "Tue, 22 Dec 2026 07:01:01 +0900"
+      "title": "북한 경제 3년 연속 3%대 성장…남북 GDP 격차 57배",
+      "link": "https://www.yna.co.kr/view/AKR20261222066900002",
+      "pubDate": "Tue, 22 Dec 2026 12:00:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
-      "link": "https://www.yna.co.kr/view/AKR20261215112700898",
-      "pubDate": "Tue, 22 Dec 2026 07:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
-      "link": "https://www.yna.co.kr/view/AKR20261221130800017",
-      "pubDate": "Tue, 22 Dec 2026 07:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "이재용 회장도 샀다길래…'2억짜리 제네시스' 타보니 '깜짝' [신차털기]",
-      "link": "https://www.hankyung.com/article/202612213262g",
-      "pubDate": "Tue, 22 Dec 2026 07:00:01 +0900"
+      "title": "내년 IFRS18 시행…1분기부터 신·구 기준 영업손익 차이 공시",
+      "link": "https://www.yna.co.kr/view/AKR20261222069500002",
+      "pubDate": "Tue, 22 Dec 2026 12:00:13 +0900"
     }
   ]
 }
