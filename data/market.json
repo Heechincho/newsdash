@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:22:44.858Z",
+  "updatedAt": "2026-12-22T11:57:55.548Z",
   "instruments": [
     {
       "key": "sp500",
@@ -31,7 +31,7 @@
         23448.5,
         24420.1796875,
         24888.1796875,
-        25017.283203125
+        25017.279296875
       ],
       "ok": true
     },
@@ -56,16 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.35,
-      "changePercent": -0.392,
-      "previousClose": 78.34,
+      "price": 82.83,
+      "changePercent": 1.42,
+      "previousClose": 81.51,
       "currency": "USD",
       "history": [
-        78.33999633789062,
         81.51000213623047,
         81.25,
         81.94000244140625,
-        81.3499984741211
+        82.83000183105469
       ],
       "ok": true
     },
@@ -73,16 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3618.8,
-      "changePercent": -0.47,
-      "previousClose": 3638.8,
+      "price": 3601.6,
+      "changePercent": -0.943,
+      "previousClose": 3734.6,
       "currency": "USD",
       "history": [
-        3638.800048828125,
         3734.60009765625,
         3677.89990234375,
         3635.89990234375,
-        3618.800048828125
+        3601.60009765625
       ],
       "ok": true
     },
@@ -90,16 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.255,
-      "changePercent": 0.093,
-      "previousClose": 106.62,
+      "price": 106.165,
+      "changePercent": 0.008,
+      "previousClose": 106.05,
       "currency": "USD",
       "history": [
-        106.62000274658203,
         106.05000305175781,
         106.29000091552734,
         106.16000366210938,
-        106.25499725341797
+        106.16500091552734
       ],
       "ok": true
     },
@@ -107,110 +104,110 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 17,
-      "changePercent": -2.243,
-      "previousClose": 25.4,
+      "price": 17.75,
+      "changePercent": 4.412,
+      "previousClose": 23.77,
       "currency": "USD",
       "history": [
-        25.399999618530273,
         23.770000457763672,
         20.3799991607666,
         17.389999389648438,
-        17
+        17,
+        17.75
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "광고 제작 맡기고 계약서는 뒤늦게…HS애드 등 5곳 제재",
-      "link": "https://www.yna.co.kr/view/AKR20261222097300002",
-      "pubDate": "Tue, 22 Dec 2026 13:16:14 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "산업은행, '생산적 금융' 성과 담은 백서 발간",
-      "link": "https://www.yna.co.kr/view/AKR20261222099800002",
-      "pubDate": "Tue, 22 Dec 2026 13:14:18 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[경제스냅] 신복위, 창원지법과 취약채무자 신속면책 협약 체결",
-      "link": "https://www.yna.co.kr/view/AKR20261222100800002",
-      "pubDate": "Tue, 22 Dec 2026 13:14:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "인천 연수구, 롯데바이오로직스와 지역 청년기업 탐방",
-      "link": "https://www.yna.co.kr/view/AKR20261222101300065",
-      "pubDate": "Tue, 22 Dec 2026 13:14:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[경제스냅] 신협·진안군, 상생 업무협약 체결…진안홍삼 육성",
-      "link": "https://www.yna.co.kr/view/AKR20261222098500002",
-      "pubDate": "Tue, 22 Dec 2026 13:13:21 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "함양 통영대전고속도서 화물차 추돌 후 화재…운전자 1명 숨져",
-      "link": "https://www.yna.co.kr/view/AKR20261222101600052",
-      "pubDate": "Tue, 22 Dec 2026 13:12:30 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 신협중앙회",
-      "link": "https://www.yna.co.kr/view/AKR20261222097700002",
-      "pubDate": "Tue, 22 Dec 2026 13:12:27 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "중구 \"약수역 도심공공주택 복합사업 속도…2030년 착공\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222098200004",
-      "pubDate": "Tue, 22 Dec 2026 12:29:32 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "李대통령 \"못 갚는 한두명까지 악착같이 추심, 일종의 부당이득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222097500001",
-      "pubDate": "Tue, 22 Dec 2026 12:17:18 +0900"
+      "source": "한국경제",
+      "title": "엔비디아 빈자리 노리는 인텔…中서 27조원 AI칩 주문 기대",
+      "link": "https://www.hankyung.com/article/202612226355i",
+      "pubDate": "Tue, 22 Dec 2026 19:46:45 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'듄스데이' 900만명 몰려도 하락한 극장주…AMC는 얼마 남기나 [오기자의 미주ㅊㅊ]",
-      "link": "https://www.hankyung.com/article/202612225106i",
-      "pubDate": "Tue, 22 Dec 2026 12:12:28 +0900"
+      "title": "딸기값 좀 내렸다던데…크리스마스 앞두고 가격 따져보니",
+      "link": "https://www.hankyung.com/article/2026122263747",
+      "pubDate": "Tue, 22 Dec 2026 19:43:22 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
-      "link": "https://www.yna.co.kr/view/AKR20261222093600030",
-      "pubDate": "Tue, 22 Dec 2026 12:01:27 +0900"
+      "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+      "link": "https://www.yna.co.kr/view/AKR20261222179000030",
+      "pubDate": "Tue, 22 Dec 2026 19:34:26 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "온라인쇼핑·직구 활성화에 작년 운수업 매출 260조원 돌파",
-      "link": "https://www.yna.co.kr/view/AKR20261222062100002",
-      "pubDate": "Tue, 22 Dec 2026 12:00:16 +0900"
+      "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
+      "link": "https://www.yna.co.kr/view/AKR20261222176700030",
+      "pubDate": "Tue, 22 Dec 2026 19:31:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"이럴 때 꼭 꺼내요\"…日 여학생들 '10년 전 아이폰' 찾는 이유",
+      "link": "https://www.hankyung.com/article/2026122263607",
+      "pubDate": "Tue, 22 Dec 2026 19:30:09 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "1분에 이자만 880만원 나가는데…한전의 '끝나지 않는 악몽'",
+      "link": "https://www.hankyung.com/article/202612226256H",
+      "pubDate": "Tue, 22 Dec 2026 19:30:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일 것\"",
+      "link": "https://www.hankyung.com/article/202612226347g",
+      "pubDate": "Tue, 22 Dec 2026 19:27:28 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
+      "link": "https://www.hankyung.com/article/202612225484g",
+      "pubDate": "Tue, 22 Dec 2026 19:16:24 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "AI가 자신보다 똑똑한 AI 만든다?…\"이르면 내년 여름 현실로\"",
+      "link": "https://www.hankyung.com/article/202612226352i",
+      "pubDate": "Tue, 22 Dec 2026 19:12:17 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"중소기업 R&D 세제지원, 필요한 기업 위해 접근성 높여야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222058100003",
-      "pubDate": "Tue, 22 Dec 2026 12:00:14 +0900"
+      "title": "제논, 코스닥 신규 상장…24일 거래 개시",
+      "link": "https://www.yna.co.kr/view/AKR20261222173700008",
+      "pubDate": "Tue, 22 Dec 2026 18:48:24 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "북한 경제 3년 연속 3%대 성장…남북 GDP 격차 57배",
-      "link": "https://www.yna.co.kr/view/AKR20261222066900002",
-      "pubDate": "Tue, 22 Dec 2026 12:00:14 +0900"
+      "title": "[부고] 이재유(롯데손해보험 커뮤니케이션팀 수석)씨 장인상",
+      "link": "https://www.yna.co.kr/view/AKR20261222175800002",
+      "pubDate": "Tue, 22 Dec 2026 18:46:39 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "내년 IFRS18 시행…1분기부터 신·구 기준 영업손익 차이 공시",
-      "link": "https://www.yna.co.kr/view/AKR20261222069500002",
-      "pubDate": "Tue, 22 Dec 2026 12:00:13 +0900"
+      "source": "한국경제",
+      "title": "수천 번 철 녹이고 부러뜨리더니…한국서 탄생한 '꿈의 소재'",
+      "link": "https://www.hankyung.com/article/2026122261571",
+      "pubDate": "Tue, 22 Dec 2026 18:24:07 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "배달치킨도 열량·나트륨 표기해야",
+      "link": "https://www.hankyung.com/article/2026122261631",
+      "pubDate": "Tue, 22 Dec 2026 18:22:39 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "11개국 547만대 생산…수출 전진기지로 진화",
+      "link": "https://www.hankyung.com/article/2026122261421",
+      "pubDate": "Tue, 22 Dec 2026 18:18:52 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "유럽·중남미 잠식한 중국차…현대차그룹, 美·인도서만 '관세장벽' 덕에 선방",
+      "link": "https://www.hankyung.com/article/2026122261451",
+      "pubDate": "Tue, 22 Dec 2026 18:18:13 +0900"
     }
   ]
 }
