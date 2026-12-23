@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T17:50:30.154Z",
+  "updatedAt": "2026-12-23T22:40:32.071Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7349.07,
-      "changePercent": 0.424,
+      "price": 7378.44,
+      "changePercent": 0.825,
       "previousClose": 6974.08,
       "currency": "USD",
       "history": [
         7196.60009765625,
         7301.330078125,
         7349.16015625,
-        7349.06982421875
+        7378.43994140625
       ],
       "ok": true
     },
@@ -21,15 +21,15 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24908.889,
-      "changePercent": 0.658,
+      "price": 25028.963,
+      "changePercent": 1.144,
       "previousClose": 23448.5,
       "currency": "USD",
       "history": [
         24420.1796875,
         24888.1796875,
         25017.279296875,
-        24908.888671875
+        25028.962890625
       ],
       "ok": true
     },
@@ -37,15 +37,15 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49948.8,
-      "changePercent": 0.337,
+      "price": 50106.46,
+      "changePercent": 0.653,
       "previousClose": 47916.42,
       "currency": "USD",
       "history": [
         48973.7890625,
         49574.62890625,
         49799.828125,
-        49948.80078125
+        50106.4609375
       ],
       "ok": true
     },
@@ -53,15 +53,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.26,
-      "changePercent": -3.652,
+      "price": 81.18,
+      "changePercent": -3.747,
       "previousClose": 81.25,
       "currency": "USD",
       "history": [
         81.25,
         81.94000244140625,
         84.33999633789062,
-        81.26000213623047
+        81.18000030517578
       ],
       "ok": true
     },
@@ -69,15 +69,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3620,
-      "changePercent": 0.352,
+      "price": 3641.4,
+      "changePercent": 0.945,
       "previousClose": 3677.9,
       "currency": "USD",
       "history": [
         3677.89990234375,
         3635.89990234375,
         3607.300048828125,
-        3620
+        3641.39990234375
       ],
       "ok": true
     },
@@ -85,14 +85,14 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.337,
-      "changePercent": 0.215,
+      "price": 106.336,
+      "changePercent": 0.214,
       "previousClose": 106.29,
       "currency": "USD",
       "history": [
         106.29000091552734,
         106.16000366210938,
-        106.33699798583984
+        106.33599853515625
       ],
       "ok": true
     },
@@ -100,109 +100,109 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 16.26,
-      "changePercent": -6.286,
+      "price": 15.68,
+      "changePercent": -9.625,
       "previousClose": 20.38,
       "currency": "USD",
       "history": [
         20.3799991607666,
         17.389999389648438,
         17,
-        16.260000228881836
+        15.680000305175781
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "피치 \"韓 재정흑자 일시적\"",
-      "link": "https://www.hankyung.com/article/2026122391871",
-      "pubDate": "Thu, 24 Dec 2026 02:10:39 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "美의 '中수출통제법' 韓에 불똥 튀나",
-      "link": "https://www.hankyung.com/article/2026122391881",
-      "pubDate": "Thu, 24 Dec 2026 02:10:16 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "농협금융 차기 회장에 이세훈 금감원 부원장",
-      "link": "https://www.hankyung.com/article/2026122391831",
-      "pubDate": "Thu, 24 Dec 2026 01:21:24 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "공정위, 쿠팡 '조사방해' 제재 착수",
-      "link": "https://www.hankyung.com/article/2026122391791",
-      "pubDate": "Thu, 24 Dec 2026 00:42:19 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "트럼프의 새벽 2시 경고[박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202612249250i",
-      "pubDate": "Thu, 24 Dec 2026 00:25:43 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "닛산, 도요타와 엔진 제휴 논의…日 자동차 업계 재편될까",
-      "link": "https://www.hankyung.com/article/202612239239i",
-      "pubDate": "Wed, 23 Dec 2026 23:59:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'",
-      "link": "https://www.hankyung.com/article/202612239223i",
-      "pubDate": "Wed, 23 Dec 2026 23:46:17 +0900"
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261224012700011",
+      "pubDate": "Thu, 24 Dec 2026 07:30:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "공정위, 쿠팡 '조사방해' 제재 착수…USB 자료 미제출 혐의",
-      "link": "https://www.yna.co.kr/view/AKR20261223186200002",
-      "pubDate": "Wed, 23 Dec 2026 23:43:57 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "기름값 떨어져도 안잡히는 美물가…AI발 인플레 경고 늘어",
-      "link": "https://www.hankyung.com/article/202612239203i",
-      "pubDate": "Wed, 23 Dec 2026 23:20:18 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "美 11월 근원 PCE 3.4% 상승…추가 금리 인상 가능성 여전",
-      "link": "https://www.hankyung.com/article/202612239198i",
-      "pubDate": "Wed, 23 Dec 2026 22:55:23 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[속보] 11월 美 PCE 월간 0.1%, 연율로 3.8%↑…예상 웃돌아",
-      "link": "https://www.hankyung.com/article/202612239181i",
-      "pubDate": "Wed, 23 Dec 2026 22:38:31 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "금리 세 번 올려도 추락한 엔화…내년 전망 \"145엔VS170엔\" 극과극",
-      "link": "https://www.hankyung.com/article/202612239162i",
-      "pubDate": "Wed, 23 Dec 2026 22:14:25 +0900"
+      "title": "[우분투칼럼] 빼앗긴 영혼을 제자리로…한국과 아프리카 문화유산 환수의 길",
+      "link": "https://www.yna.co.kr/view/AKR20261216135200898",
+      "pubDate": "Thu, 24 Dec 2026 07:00:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한은 직원 1천여명, 청와대 야간 행진…세종 이전 반대(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261223173351002",
-      "pubDate": "Wed, 23 Dec 2026 21:52:32 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "피치, 한국 국가신용등급 'AA-' 유지…등급 전망 '안정적'",
-      "link": "https://www.hankyung.com/article/202612239110i",
-      "pubDate": "Wed, 23 Dec 2026 20:52:51 +0900"
+      "title": "서울·성남 거쳐 부산 가는 코이카…무상원조 정체성 시험대",
+      "link": "https://www.yna.co.kr/view/AKR20261224003100371",
+      "pubDate": "Thu, 24 Dec 2026 07:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261223177051008",
-      "pubDate": "Wed, 23 Dec 2026 20:52:48 +0900"
+      "title": "[팩트체크] \"무료샘플\" 믿었다가 수십만원…개봉하면 무조건 돈내야한다?",
+      "link": "https://www.yna.co.kr/view/AKR20261223160200518",
+      "pubDate": "Thu, 24 Dec 2026 06:30:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "작년 '매출 0원' 사업자 35만7천명…1년 새 4만6천명 늘어",
+      "link": "https://www.yna.co.kr/view/AKR20261223161000002",
+      "pubDate": "Thu, 24 Dec 2026 06:13:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "해수부, 내년 운항결손금 지원 대상 15개 항로 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261223113700051",
+      "pubDate": "Thu, 24 Dec 2026 06:00:10 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "국힘 박성훈, '보험 불완전판매 방지' 법안 발의",
+      "link": "https://www.yna.co.kr/view/AKR20261223121300001",
+      "pubDate": "Thu, 24 Dec 2026 06:00:10 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "3분기 건설공사 계약액 77조원…민간 반도체·주택사업 증가세",
+      "link": "https://www.yna.co.kr/view/AKR20261223156000003",
+      "pubDate": "Thu, 24 Dec 2026 06:00:05 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'마지막'이라던 상속 공탁금…97번 빌려 간 보험설계사 [판결문 속의 세상]",
+      "link": "https://www.hankyung.com/article/202612201185i",
+      "pubDate": "Thu, 24 Dec 2026 06:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락",
+      "link": "https://www.yna.co.kr/view/AKR20261223156900002",
+      "pubDate": "Thu, 24 Dec 2026 06:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"갤레기 써요?\" 놀림받았는데…20대 '아이폰 감성' 벽 깼다 [뒤집힌 폰심①]",
+      "link": "https://www.hankyung.com/article/202612238249g",
+      "pubDate": "Thu, 24 Dec 2026 06:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "외국인 덕에 '돈벼락' 맞더니…'땅은 안 사요' 놀라운 반전",
+      "link": "https://www.hankyung.com/article/2026122386911",
+      "pubDate": "Thu, 24 Dec 2026 06:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"잠깐 시간 좀 주세요\"…한국 온 외국인 VIP들 '뜻밖의 요청' [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612239180i",
+      "pubDate": "Thu, 24 Dec 2026 06:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"월세 내느니 차라리 내 집 산다\"…중국인들이 몰려든 韓 동네는 [차이나 워치]",
+      "link": "https://www.hankyung.com/article/202612239122i",
+      "pubDate": "Thu, 24 Dec 2026 05:59:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
+      "link": "https://www.yna.co.kr/view/AKR20261224006000072",
+      "pubDate": "Thu, 24 Dec 2026 05:42:32 +0900"
     }
   ]
 }
