@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-24T10:00:07.149Z",
+  "updatedAt": "2026-12-24T17:11:06.038Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7378.44,
-      "changePercent": 0.825,
-      "previousClose": 6974.08,
+      "price": 7434.19,
+      "changePercent": 0.756,
+      "previousClose": 7196.6,
       "currency": "USD",
       "history": [
-        7196.60009765625,
         7301.330078125,
         7349.16015625,
         7318.06982421875,
-        7378.43994140625
+        7378.43994140625,
+        7434.18994140625
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 25028.963,
-      "changePercent": 1.144,
-      "previousClose": 23448.5,
+      "price": 25226.543,
+      "changePercent": 0.789,
+      "previousClose": 24420.18,
       "currency": "USD",
       "history": [
-        24420.1796875,
         24888.1796875,
         25017.279296875,
         24745.98046875,
-        25028.9609375
+        25028.9609375,
+        25226.54296875
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50106.46,
-      "changePercent": 0.653,
-      "previousClose": 47916.42,
+      "price": 50537.69,
+      "changePercent": 0.861,
+      "previousClose": 48973.79,
       "currency": "USD",
       "history": [
-        48973.7890625,
         49574.62890625,
         49799.828125,
         49781.23046875,
-        50106.4609375
+        50106.4609375,
+        50537.69140625
       ],
       "ok": true
     },
@@ -56,16 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.9,
-      "changePercent": -0.48,
-      "previousClose": 81.25,
+      "price": 80.88,
+      "changePercent": -0.504,
+      "previousClose": 81.94,
       "currency": "USD",
       "history": [
-        81.25,
         81.94000244140625,
         84.33999633789062,
         81.29000091552734,
-        80.9000015258789
+        80.87999725341797
       ],
       "ok": true
     },
@@ -73,16 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3668.7,
-      "changePercent": 1.385,
-      "previousClose": 3677.9,
+      "price": 3647.8,
+      "changePercent": 0.807,
+      "previousClose": 3635.9,
       "currency": "USD",
       "history": [
-        3677.89990234375,
         3635.89990234375,
         3607.300048828125,
         3618.60009765625,
-        3668.699951171875
+        3647.800048828125
       ],
       "ok": true
     },
@@ -90,16 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.321,
-      "changePercent": -0.041,
-      "previousClose": 106.29,
+      "price": 106.053,
+      "changePercent": -0.293,
+      "previousClose": 106.16,
       "currency": "USD",
       "history": [
-        106.29000091552734,
         106.16000366210938,
         106.11000061035156,
         106.37000274658203,
-        106.32099914550781
+        106.0530014038086
       ],
       "ok": true
     },
@@ -107,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.64,
-      "changePercent": -0.255,
+      "price": 14.92,
+      "changePercent": -4.847,
       "previousClose": 17.39,
       "currency": "USD",
       "history": [
@@ -116,7 +113,7 @@
         17,
         17.350000381469727,
         15.680000305175781,
-        15.640000343322754
+        14.920000076293945
       ],
       "ok": true
     }
@@ -124,63 +121,45 @@
   "news": [
     {
       "source": "연합뉴스",
+      "title": "[인사] 우리금융그룹",
+      "link": "https://www.yna.co.kr/view/AKR20261224172000002",
+      "pubDate": "Thu, 24 Dec 2026 21:03:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224170600530",
+      "pubDate": "Thu, 24 Dec 2026 20:44:22 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "link": "https://www.yna.co.kr/view/AKR20261224170700002",
+      "pubDate": "Thu, 24 Dec 2026 20:15:55 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224142951002",
+      "pubDate": "Thu, 24 Dec 2026 19:40:35 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261224081152002",
+      "pubDate": "Thu, 24 Dec 2026 19:29:21 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224115251003",
+      "pubDate": "Thu, 24 Dec 2026 19:15:56 +0900"
+    },
+    {
+      "source": "연합뉴스",
       "title": "[인사] KB국민카드·KB신용정보",
       "link": "https://www.yna.co.kr/view/AKR20261224162100002",
       "pubDate": "Thu, 24 Dec 2026 18:25:54 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"별일 없지?\" 대신 기프티콘…\"고생했다\" 아낌없이 셀프 선물",
-      "link": "https://www.hankyung.com/article/2026122413321",
-      "pubDate": "Thu, 24 Dec 2026 18:23:05 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "20대 \"다음폰은 갤럭시\"…선호도서 아이폰 추월",
-      "link": "https://www.hankyung.com/article/2026122414281",
-      "pubDate": "Thu, 24 Dec 2026 18:13:58 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "SK하이닉스, 강남 호텔 부지 샀다",
-      "link": "https://www.hankyung.com/article/2026122414291",
-      "pubDate": "Thu, 24 Dec 2026 18:13:23 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "사조, '참치캔 맞수' 동원에 M&A 성적 참패",
-      "link": "https://www.hankyung.com/article/2026122414261",
-      "pubDate": "Thu, 24 Dec 2026 18:13:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
-      "link": "https://www.hankyung.com/article/2026122414241",
-      "pubDate": "Thu, 24 Dec 2026 18:12:26 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "HD한국조선 \"올해 수주 242억弗…목표 초과 달성\"",
-      "link": "https://www.hankyung.com/article/2026122414231",
-      "pubDate": "Thu, 24 Dec 2026 18:12:08 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "골드만삭스, 티맵모빌리티 인수 본계약 체결",
-      "link": "https://www.hankyung.com/article/2026122414251",
-      "pubDate": "Thu, 24 Dec 2026 18:11:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"1000만원 갚기도 버거워\"…개인사업자 연체율 '역대 최고'",
-      "link": "https://www.hankyung.com/article/2026122414211",
-      "pubDate": "Thu, 24 Dec 2026 18:01:27 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "3분기 정유사 '최고가격 손실보전' 1兆 확정",
-      "link": "https://www.hankyung.com/article/2026122414301",
-      "pubDate": "Thu, 24 Dec 2026 18:00:02 +0900"
     },
     {
       "source": "연합뉴스",
@@ -189,28 +168,46 @@
       "pubDate": "Thu, 24 Dec 2026 18:00:01 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "배달앱 이용자 10명 중 7명 \"배달비에 주문 포기·변경 경험\"",
-      "link": "https://www.hankyung.com/article/202612241432i",
-      "pubDate": "Thu, 24 Dec 2026 17:59:32 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "앱 접속하자 의원·의사 목록 한눈에…진료 1분, 약국 처방까지 1시간",
-      "link": "https://www.hankyung.com/article/2026122413481",
-      "pubDate": "Thu, 24 Dec 2026 17:58:25 +0900"
-    },
-    {
       "source": "연합뉴스",
       "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
       "link": "https://www.yna.co.kr/view/AKR20261224158600064",
       "pubDate": "Thu, 24 Dec 2026 17:54:02 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "韓 과학기술 이끌 17人…'국가과학자' 14년 만 부활",
-      "link": "https://www.hankyung.com/article/2026122413961",
-      "pubDate": "Thu, 24 Dec 2026 17:51:37 +0900"
+      "source": "연합뉴스",
+      "title": "[인사] KB금융지주·KB국민은행",
+      "link": "https://www.yna.co.kr/view/AKR20261224152100002",
+      "pubDate": "Thu, 24 Dec 2026 17:29:39 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
+      "link": "https://www.yna.co.kr/view/AKR20261224153100002",
+      "pubDate": "Thu, 24 Dec 2026 17:29:28 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
+      "link": "https://www.yna.co.kr/view/AKR20261224150300003",
+      "pubDate": "Thu, 24 Dec 2026 17:17:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[인사] KB캐피탈",
+      "link": "https://www.yna.co.kr/view/AKR20261224151700002",
+      "pubDate": "Thu, 24 Dec 2026 17:16:13 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261224150100002",
+      "pubDate": "Thu, 24 Dec 2026 17:16:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[게시판] 한경협 최고경영자과정 총동문회장에 백명식 금성피엠 회장",
+      "link": "https://www.yna.co.kr/view/AKR20261224136200003",
+      "pubDate": "Thu, 24 Dec 2026 17:13:37 +0900"
     }
   ]
 }
