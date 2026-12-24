@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T17:11:06.038Z",
+  "updatedAt": "2026-12-24T22:02:34.318Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7434.19,
-      "changePercent": 0.756,
+      "price": 7430.93,
+      "changePercent": 0.711,
       "previousClose": 7196.6,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7349.16015625,
         7318.06982421875,
         7378.43994140625,
-        7434.18994140625
+        7430.93017578125
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 25226.543,
-      "changePercent": 0.789,
+      "price": 25187.15,
+      "changePercent": 0.632,
       "previousClose": 24420.18,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         25017.279296875,
         24745.98046875,
         25028.9609375,
-        25226.54296875
+        25187.150390625
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50537.69,
-      "changePercent": 0.861,
+      "price": 50539.15,
+      "changePercent": 0.864,
       "previousClose": 48973.79,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         49799.828125,
         49781.23046875,
         50106.4609375,
-        50537.69140625
+        50539.1484375
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.88,
-      "changePercent": -0.504,
+      "price": 80.93,
+      "changePercent": -0.443,
       "previousClose": 81.94,
       "currency": "USD",
       "history": [
         81.94000244140625,
         84.33999633789062,
         81.29000091552734,
-        80.87999725341797
+        80.93000030517578
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3647.8,
-      "changePercent": 0.807,
+      "price": 3646.7,
+      "changePercent": 0.777,
       "previousClose": 3635.9,
       "currency": "USD",
       "history": [
         3635.89990234375,
         3607.300048828125,
         3618.60009765625,
-        3647.800048828125
+        3646.699951171875
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.053,
-      "changePercent": -0.293,
+      "price": 106.064,
+      "changePercent": -0.283,
       "previousClose": 106.16,
       "currency": "USD",
       "history": [
         106.16000366210938,
         106.11000061035156,
         106.37000274658203,
-        106.0530014038086
+        106.06400299072266
       ],
       "ok": true
     },
@@ -104,8 +104,8 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 14.92,
-      "changePercent": -4.847,
+      "price": 14.82,
+      "changePercent": -5.485,
       "previousClose": 17.39,
       "currency": "USD",
       "history": [
@@ -113,7 +113,7 @@
         17,
         17.350000381469727,
         15.680000305175781,
-        14.920000076293945
+        14.819999694824219
       ],
       "ok": true
     }
@@ -121,9 +121,57 @@
   "news": [
     {
       "source": "연합뉴스",
+      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+      "link": "https://www.yna.co.kr/view/AKR20261224149600030",
+      "pubDate": "Fri, 25 Dec 2026 06:20:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+      "link": "https://www.yna.co.kr/view/AKR20261223142600055",
+      "pubDate": "Fri, 25 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+      "link": "https://www.yna.co.kr/view/AKR20261224133300003",
+      "pubDate": "Fri, 25 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는[월가 백브리핑]",
+      "link": "https://www.hankyung.com/article/202612251691i",
+      "pubDate": "Fri, 25 Dec 2026 05:41:42 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+      "link": "https://www.yna.co.kr/view/AKR20261225006100072",
+      "pubDate": "Fri, 25 Dec 2026 05:32:07 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'케데헌'으로 돈 버는 법 알아낸 넷플릭스…디즈니식 돈벌이 나섰다",
+      "link": "https://www.hankyung.com/article/202612241630i",
+      "pubDate": "Thu, 24 Dec 2026 22:45:18 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"월 100만원도 못 번다\"…사장님 4명 중 3명 눈물",
+      "link": "https://www.hankyung.com/article/2026122416297",
+      "pubDate": "Thu, 24 Dec 2026 22:35:46 +0900"
+    },
+    {
+      "source": "연합뉴스",
       "title": "[인사] 우리금융그룹",
       "link": "https://www.yna.co.kr/view/AKR20261224172000002",
       "pubDate": "Thu, 24 Dec 2026 21:03:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능",
+      "link": "https://www.hankyung.com/article/202612241570i",
+      "pubDate": "Thu, 24 Dec 2026 20:55:28 +0900"
     },
     {
       "source": "연합뉴스",
@@ -136,6 +184,12 @@
       "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
       "link": "https://www.yna.co.kr/view/AKR20261224170700002",
       "pubDate": "Thu, 24 Dec 2026 20:15:55 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "몇 달 걸리던 해킹이 단 3시간에…AI가 키운 사이버범죄 공포",
+      "link": "https://www.hankyung.com/article/202612241528i",
+      "pubDate": "Thu, 24 Dec 2026 19:51:41 +0900"
     },
     {
       "source": "연합뉴스",
@@ -154,60 +208,6 @@
       "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261224115251003",
       "pubDate": "Thu, 24 Dec 2026 19:15:56 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] KB국민카드·KB신용정보",
-      "link": "https://www.yna.co.kr/view/AKR20261224162100002",
-      "pubDate": "Thu, 24 Dec 2026 18:25:54 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261224150600011",
-      "pubDate": "Thu, 24 Dec 2026 18:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
-      "link": "https://www.yna.co.kr/view/AKR20261224158600064",
-      "pubDate": "Thu, 24 Dec 2026 17:54:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] KB금융지주·KB국민은행",
-      "link": "https://www.yna.co.kr/view/AKR20261224152100002",
-      "pubDate": "Thu, 24 Dec 2026 17:29:39 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-      "link": "https://www.yna.co.kr/view/AKR20261224153100002",
-      "pubDate": "Thu, 24 Dec 2026 17:29:28 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
-      "link": "https://www.yna.co.kr/view/AKR20261224150300003",
-      "pubDate": "Thu, 24 Dec 2026 17:17:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] KB캐피탈",
-      "link": "https://www.yna.co.kr/view/AKR20261224151700002",
-      "pubDate": "Thu, 24 Dec 2026 17:16:13 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261224150100002",
-      "pubDate": "Thu, 24 Dec 2026 17:16:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[게시판] 한경협 최고경영자과정 총동문회장에 백명식 금성피엠 회장",
-      "link": "https://www.yna.co.kr/view/AKR20261224136200003",
-      "pubDate": "Thu, 24 Dec 2026 17:13:37 +0900"
     }
   ]
 }
