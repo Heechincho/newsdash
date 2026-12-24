@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:40:32.071Z",
+  "updatedAt": "2026-12-24T02:56:23.981Z",
   "instruments": [
     {
       "key": "sp500",
@@ -13,6 +13,7 @@
         7196.60009765625,
         7301.330078125,
         7349.16015625,
+        7318.06982421875,
         7378.43994140625
       ],
       "ok": true
@@ -29,6 +30,7 @@
         24420.1796875,
         24888.1796875,
         25017.279296875,
+        24745.98046875,
         25028.962890625
       ],
       "ok": true
@@ -45,6 +47,7 @@
         48973.7890625,
         49574.62890625,
         49799.828125,
+        49781.23046875,
         50106.4609375
       ],
       "ok": true
@@ -53,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.18,
-      "changePercent": -3.747,
+      "price": 81.15,
+      "changePercent": -0.172,
       "previousClose": 81.25,
       "currency": "USD",
       "history": [
         81.25,
         81.94000244140625,
         84.33999633789062,
-        81.18000030517578
+        81.29000091552734,
+        81.1500015258789
       ],
       "ok": true
     },
@@ -69,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3641.4,
-      "changePercent": 0.945,
+      "price": 3641.3,
+      "changePercent": 0.627,
       "previousClose": 3677.9,
       "currency": "USD",
       "history": [
         3677.89990234375,
         3635.89990234375,
         3607.300048828125,
-        3641.39990234375
+        3618.60009765625,
+        3641.300048828125
       ],
       "ok": true
     },
@@ -85,14 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.336,
-      "changePercent": 0.214,
+      "price": 106.245,
+      "changePercent": -0.113,
       "previousClose": 106.29,
       "currency": "USD",
       "history": [
         106.29000091552734,
         106.16000366210938,
-        106.33599853515625
+        106.11000061035156,
+        106.37000274658203,
+        106.24500274658203
       ],
       "ok": true
     },
@@ -108,6 +115,7 @@
         20.3799991607666,
         17.389999389648438,
         17,
+        17.350000381469727,
         15.680000305175781
       ],
       "ok": true
@@ -116,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261224012700011",
-      "pubDate": "Thu, 24 Dec 2026 07:30:00 +0900"
+      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
+      "link": "https://www.yna.co.kr/view/AKR20261224077600008",
+      "pubDate": "Thu, 24 Dec 2026 11:47:34 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[우분투칼럼] 빼앗긴 영혼을 제자리로…한국과 아프리카 문화유산 환수의 길",
-      "link": "https://www.yna.co.kr/view/AKR20261216135200898",
-      "pubDate": "Thu, 24 Dec 2026 07:00:04 +0900"
+      "title": "토스뱅크 결식아동 식사지원 캠페인에 10만명 참여",
+      "link": "https://www.yna.co.kr/view/AKR20261224071700371",
+      "pubDate": "Thu, 24 Dec 2026 11:39:20 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울·성남 거쳐 부산 가는 코이카…무상원조 정체성 시험대",
-      "link": "https://www.yna.co.kr/view/AKR20261224003100371",
-      "pubDate": "Thu, 24 Dec 2026 07:00:01 +0900"
+      "title": "[동포의 창] 고려인글로벌네트워크·코나아이, 동포 금융·생활 편의 협력",
+      "link": "https://www.yna.co.kr/view/AKR20261224075100371",
+      "pubDate": "Thu, 24 Dec 2026 11:37:40 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[팩트체크] \"무료샘플\" 믿었다가 수십만원…개봉하면 무조건 돈내야한다?",
-      "link": "https://www.yna.co.kr/view/AKR20261223160200518",
-      "pubDate": "Thu, 24 Dec 2026 06:30:01 +0900"
+      "title": "강원 고유가 피해지원금 집행 우수…특교세 13억5천만원",
+      "link": "https://www.yna.co.kr/view/AKR20261224076000062",
+      "pubDate": "Thu, 24 Dec 2026 11:33:59 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "작년 '매출 0원' 사업자 35만7천명…1년 새 4만6천명 늘어",
-      "link": "https://www.yna.co.kr/view/AKR20261223161000002",
-      "pubDate": "Thu, 24 Dec 2026 06:13:00 +0900"
+      "title": "[인사] 농협중앙회·NH농협은행 전남광주본부",
+      "link": "https://www.yna.co.kr/view/AKR20261224071500054",
+      "pubDate": "Thu, 24 Dec 2026 11:31:07 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "해수부, 내년 운항결손금 지원 대상 15개 항로 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261223113700051",
-      "pubDate": "Thu, 24 Dec 2026 06:00:10 +0900"
+      "title": "[경제스냅] 토스뱅크 \"K-패스 체크카드, 출시 10개월만에 고객 100만명\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224075600002",
+      "pubDate": "Thu, 24 Dec 2026 11:30:17 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "국힘 박성훈, '보험 불완전판매 방지' 법안 발의",
-      "link": "https://www.yna.co.kr/view/AKR20261223121300001",
-      "pubDate": "Thu, 24 Dec 2026 06:00:10 +0900"
+      "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224070551002",
+      "pubDate": "Thu, 24 Dec 2026 11:30:06 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "3분기 건설공사 계약액 77조원…민간 반도체·주택사업 증가세",
-      "link": "https://www.yna.co.kr/view/AKR20261223156000003",
-      "pubDate": "Thu, 24 Dec 2026 06:00:05 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'마지막'이라던 상속 공탁금…97번 빌려 간 보험설계사 [판결문 속의 세상]",
-      "link": "https://www.hankyung.com/article/202612201185i",
-      "pubDate": "Thu, 24 Dec 2026 06:00:05 +0900"
+      "title": "여수시, 율촌지구 내년 도시개발구역 지정…2천740세대 조성",
+      "link": "https://www.yna.co.kr/view/AKR20261224071400054",
+      "pubDate": "Thu, 24 Dec 2026 11:28:43 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락",
-      "link": "https://www.yna.co.kr/view/AKR20261223156900002",
-      "pubDate": "Thu, 24 Dec 2026 06:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"갤레기 써요?\" 놀림받았는데…20대 '아이폰 감성' 벽 깼다 [뒤집힌 폰심①]",
-      "link": "https://www.hankyung.com/article/202612238249g",
-      "pubDate": "Thu, 24 Dec 2026 06:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "외국인 덕에 '돈벼락' 맞더니…'땅은 안 사요' 놀라운 반전",
-      "link": "https://www.hankyung.com/article/2026122386911",
-      "pubDate": "Thu, 24 Dec 2026 06:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"잠깐 시간 좀 주세요\"…한국 온 외국인 VIP들 '뜻밖의 요청' [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612239180i",
-      "pubDate": "Thu, 24 Dec 2026 06:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"월세 내느니 차라리 내 집 산다\"…중국인들이 몰려든 韓 동네는 [차이나 워치]",
-      "link": "https://www.hankyung.com/article/202612239122i",
-      "pubDate": "Thu, 24 Dec 2026 05:59:01 +0900"
+      "title": "창원시, 일자리 창출·고용안정 기여 3개사 선정…인센티브 제공",
+      "link": "https://www.yna.co.kr/view/AKR20261224073800052",
+      "pubDate": "Thu, 24 Dec 2026 11:25:50 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
-      "link": "https://www.yna.co.kr/view/AKR20261224006000072",
-      "pubDate": "Thu, 24 Dec 2026 05:42:32 +0900"
+      "title": "GS건설, 자이 서체 '자이산스_결' 공개…\"건축·삶의 결 형상화\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224070300003",
+      "pubDate": "Thu, 24 Dec 2026 11:24:24 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "오산시, 내년 상반기 공공일자리 사업 참여자 123명 모집",
+      "link": "https://www.yna.co.kr/view/AKR20261224072100061",
+      "pubDate": "Thu, 24 Dec 2026 11:24:15 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
+      "link": "https://www.yna.co.kr/view/AKR20261224071200003",
+      "pubDate": "Thu, 24 Dec 2026 11:23:37 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "고양시 특별정비구역 물량 1기 신도시 중 최다 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261224070200060",
+      "pubDate": "Thu, 24 Dec 2026 11:22:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "IBK기업은행, 포용금융 최고책임자에 유일광 전무",
+      "link": "https://www.yna.co.kr/view/AKR20261224073000002",
+      "pubDate": "Thu, 24 Dec 2026 11:19:57 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+      "link": "https://www.yna.co.kr/view/AKR20261224070500002",
+      "pubDate": "Thu, 24 Dec 2026 11:11:20 +0900"
     }
   ]
 }
