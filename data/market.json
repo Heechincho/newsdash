@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:56:23.981Z",
+  "updatedAt": "2026-12-24T10:00:07.149Z",
   "instruments": [
     {
       "key": "sp500",
@@ -31,7 +31,7 @@
         24888.1796875,
         25017.279296875,
         24745.98046875,
-        25028.962890625
+        25028.9609375
       ],
       "ok": true
     },
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.15,
-      "changePercent": -0.172,
+      "price": 80.9,
+      "changePercent": -0.48,
       "previousClose": 81.25,
       "currency": "USD",
       "history": [
@@ -65,7 +65,7 @@
         81.94000244140625,
         84.33999633789062,
         81.29000091552734,
-        81.1500015258789
+        80.9000015258789
       ],
       "ok": true
     },
@@ -73,8 +73,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3641.3,
-      "changePercent": 0.627,
+      "price": 3668.7,
+      "changePercent": 1.385,
       "previousClose": 3677.9,
       "currency": "USD",
       "history": [
@@ -82,7 +82,7 @@
         3635.89990234375,
         3607.300048828125,
         3618.60009765625,
-        3641.300048828125
+        3668.699951171875
       ],
       "ok": true
     },
@@ -90,8 +90,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.245,
-      "changePercent": -0.113,
+      "price": 106.321,
+      "changePercent": -0.041,
       "previousClose": 106.29,
       "currency": "USD",
       "history": [
@@ -99,7 +99,7 @@
         106.16000366210938,
         106.11000061035156,
         106.37000274658203,
-        106.24500274658203
+        106.32099914550781
       ],
       "ok": true
     },
@@ -107,16 +107,16 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.68,
-      "changePercent": -9.625,
-      "previousClose": 20.38,
+      "price": 15.64,
+      "changePercent": -0.255,
+      "previousClose": 17.39,
       "currency": "USD",
       "history": [
-        20.3799991607666,
         17.389999389648438,
         17,
         17.350000381469727,
-        15.680000305175781
+        15.680000305175781,
+        15.640000343322754
       ],
       "ok": true
     }
@@ -124,93 +124,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
-      "link": "https://www.yna.co.kr/view/AKR20261224077600008",
-      "pubDate": "Thu, 24 Dec 2026 11:47:34 +0900"
+      "title": "[인사] KB국민카드·KB신용정보",
+      "link": "https://www.yna.co.kr/view/AKR20261224162100002",
+      "pubDate": "Thu, 24 Dec 2026 18:25:54 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"별일 없지?\" 대신 기프티콘…\"고생했다\" 아낌없이 셀프 선물",
+      "link": "https://www.hankyung.com/article/2026122413321",
+      "pubDate": "Thu, 24 Dec 2026 18:23:05 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "20대 \"다음폰은 갤럭시\"…선호도서 아이폰 추월",
+      "link": "https://www.hankyung.com/article/2026122414281",
+      "pubDate": "Thu, 24 Dec 2026 18:13:58 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "SK하이닉스, 강남 호텔 부지 샀다",
+      "link": "https://www.hankyung.com/article/2026122414291",
+      "pubDate": "Thu, 24 Dec 2026 18:13:23 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "사조, '참치캔 맞수' 동원에 M&A 성적 참패",
+      "link": "https://www.hankyung.com/article/2026122414261",
+      "pubDate": "Thu, 24 Dec 2026 18:13:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
+      "link": "https://www.hankyung.com/article/2026122414241",
+      "pubDate": "Thu, 24 Dec 2026 18:12:26 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "HD한국조선 \"올해 수주 242억弗…목표 초과 달성\"",
+      "link": "https://www.hankyung.com/article/2026122414231",
+      "pubDate": "Thu, 24 Dec 2026 18:12:08 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "골드만삭스, 티맵모빌리티 인수 본계약 체결",
+      "link": "https://www.hankyung.com/article/2026122414251",
+      "pubDate": "Thu, 24 Dec 2026 18:11:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"1000만원 갚기도 버거워\"…개인사업자 연체율 '역대 최고'",
+      "link": "https://www.hankyung.com/article/2026122414211",
+      "pubDate": "Thu, 24 Dec 2026 18:01:27 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "3분기 정유사 '최고가격 손실보전' 1兆 확정",
+      "link": "https://www.hankyung.com/article/2026122414301",
+      "pubDate": "Thu, 24 Dec 2026 18:00:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "토스뱅크 결식아동 식사지원 캠페인에 10만명 참여",
-      "link": "https://www.yna.co.kr/view/AKR20261224071700371",
-      "pubDate": "Thu, 24 Dec 2026 11:39:20 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261224150600011",
+      "pubDate": "Thu, 24 Dec 2026 18:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "배달앱 이용자 10명 중 7명 \"배달비에 주문 포기·변경 경험\"",
+      "link": "https://www.hankyung.com/article/202612241432i",
+      "pubDate": "Thu, 24 Dec 2026 17:59:32 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "앱 접속하자 의원·의사 목록 한눈에…진료 1분, 약국 처방까지 1시간",
+      "link": "https://www.hankyung.com/article/2026122413481",
+      "pubDate": "Thu, 24 Dec 2026 17:58:25 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[동포의 창] 고려인글로벌네트워크·코나아이, 동포 금융·생활 편의 협력",
-      "link": "https://www.yna.co.kr/view/AKR20261224075100371",
-      "pubDate": "Thu, 24 Dec 2026 11:37:40 +0900"
+      "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
+      "link": "https://www.yna.co.kr/view/AKR20261224158600064",
+      "pubDate": "Thu, 24 Dec 2026 17:54:02 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "강원 고유가 피해지원금 집행 우수…특교세 13억5천만원",
-      "link": "https://www.yna.co.kr/view/AKR20261224076000062",
-      "pubDate": "Thu, 24 Dec 2026 11:33:59 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 농협중앙회·NH농협은행 전남광주본부",
-      "link": "https://www.yna.co.kr/view/AKR20261224071500054",
-      "pubDate": "Thu, 24 Dec 2026 11:31:07 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[경제스냅] 토스뱅크 \"K-패스 체크카드, 출시 10개월만에 고객 100만명\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224075600002",
-      "pubDate": "Thu, 24 Dec 2026 11:30:17 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224070551002",
-      "pubDate": "Thu, 24 Dec 2026 11:30:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "여수시, 율촌지구 내년 도시개발구역 지정…2천740세대 조성",
-      "link": "https://www.yna.co.kr/view/AKR20261224071400054",
-      "pubDate": "Thu, 24 Dec 2026 11:28:43 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "창원시, 일자리 창출·고용안정 기여 3개사 선정…인센티브 제공",
-      "link": "https://www.yna.co.kr/view/AKR20261224073800052",
-      "pubDate": "Thu, 24 Dec 2026 11:25:50 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "GS건설, 자이 서체 '자이산스_결' 공개…\"건축·삶의 결 형상화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224070300003",
-      "pubDate": "Thu, 24 Dec 2026 11:24:24 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "오산시, 내년 상반기 공공일자리 사업 참여자 123명 모집",
-      "link": "https://www.yna.co.kr/view/AKR20261224072100061",
-      "pubDate": "Thu, 24 Dec 2026 11:24:15 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
-      "link": "https://www.yna.co.kr/view/AKR20261224071200003",
-      "pubDate": "Thu, 24 Dec 2026 11:23:37 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "고양시 특별정비구역 물량 1기 신도시 중 최다 확보",
-      "link": "https://www.yna.co.kr/view/AKR20261224070200060",
-      "pubDate": "Thu, 24 Dec 2026 11:22:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "IBK기업은행, 포용금융 최고책임자에 유일광 전무",
-      "link": "https://www.yna.co.kr/view/AKR20261224073000002",
-      "pubDate": "Thu, 24 Dec 2026 11:19:57 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
-      "link": "https://www.yna.co.kr/view/AKR20261224070500002",
-      "pubDate": "Thu, 24 Dec 2026 11:11:20 +0900"
+      "source": "한국경제",
+      "title": "韓 과학기술 이끌 17人…'국가과학자' 14년 만 부활",
+      "link": "https://www.hankyung.com/article/2026122413961",
+      "pubDate": "Thu, 24 Dec 2026 17:51:37 +0900"
     }
   ]
 }
