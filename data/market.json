@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:46:08.313Z",
+  "updatedAt": "2026-12-25T21:40:27.620Z",
   "instruments": [
     {
       "key": "sp500",
@@ -119,94 +119,94 @@
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "유연석도 조심히 접는다?…20대 '아이폰 사랑' 돌변한 이유 [뒤집힌 폰심②]",
-      "link": "https://www.hankyung.com/article/202612240658g",
-      "pubDate": "Fri, 25 Dec 2026 21:38:13 +0900"
+      "source": "연합뉴스",
+      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224147700017",
+      "pubDate": "Sat, 26 Dec 2026 06:00:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "5년 전 3만원이면 샀는데…크리스마스 케이크값에 '깜짝'",
-      "link": "https://www.hankyung.com/article/2026122525987",
-      "pubDate": "Fri, 25 Dec 2026 21:17:41 +0900"
+      "source": "연합뉴스",
+      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+      "link": "https://www.yna.co.kr/view/AKR20261225047800001",
+      "pubDate": "Fri, 25 Dec 2026 17:01:33 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "[포토] 신한은행, ﻿유기동물 사랑 나눔 행사",
-      "link": "https://www.hankyung.com/article/2026122523661",
-      "pubDate": "Fri, 25 Dec 2026 18:13:25 +0900"
+      "source": "연합뉴스",
+      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "link": "https://www.yna.co.kr/view/AKR20261225043000002",
+      "pubDate": "Fri, 25 Dec 2026 15:44:45 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "中, 기업 해외 송금 빗장 푼다…月 20만달러까지 허용",
-      "link": "https://www.hankyung.com/article/2026122524381",
-      "pubDate": "Fri, 25 Dec 2026 18:06:27 +0900"
+      "source": "연합뉴스",
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261225038052002",
+      "pubDate": "Fri, 25 Dec 2026 15:24:52 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
-      "link": "https://www.hankyung.com/article/2026122523861",
-      "pubDate": "Fri, 25 Dec 2026 18:05:17 +0900"
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20261225037900011",
+      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "한전KPS 신임 사장에 허상국",
-      "link": "https://www.hankyung.com/article/2026122523831",
-      "pubDate": "Fri, 25 Dec 2026 18:05:10 +0900"
+      "source": "연합뉴스",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+      "link": "https://www.yna.co.kr/view/AKR20261225038051002",
+      "pubDate": "Fri, 25 Dec 2026 14:54:05 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
-      "link": "https://www.hankyung.com/article/2026122523841",
-      "pubDate": "Fri, 25 Dec 2026 18:05:00 +0900"
+      "source": "연합뉴스",
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+      "link": "https://www.yna.co.kr/view/AKR20261225038000002",
+      "pubDate": "Fri, 25 Dec 2026 14:43:20 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "이어폰·워치 주춤…스마트링 판매 뛰었다",
-      "link": "https://www.hankyung.com/article/2026122523851",
-      "pubDate": "Fri, 25 Dec 2026 18:04:44 +0900"
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261225023200011",
+      "pubDate": "Fri, 25 Dec 2026 10:30:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "마이클 버리, 브로드컴 매수…\"엔비디아 시대 저물 것\"",
-      "link": "https://www.hankyung.com/article/2026122523911",
-      "pubDate": "Fri, 25 Dec 2026 18:04:15 +0900"
+      "source": "연합뉴스",
+      "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+      "link": "https://www.yna.co.kr/view/AKR20261223125300051",
+      "pubDate": "Fri, 25 Dec 2026 09:00:04 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "혼다, 이달말 한국서 차량 판매 종료",
-      "link": "https://www.hankyung.com/article/2026122523921",
-      "pubDate": "Fri, 25 Dec 2026 18:03:39 +0900"
+      "source": "연합뉴스",
+      "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+      "link": "https://www.yna.co.kr/view/AKR20261224171300002",
+      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "이상고온 美·유럽 겨울옷 할인 앞당겨",
-      "link": "https://www.hankyung.com/article/2026122523091",
-      "pubDate": "Fri, 25 Dec 2026 18:02:56 +0900"
+      "source": "연합뉴스",
+      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+      "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+      "pubDate": "Fri, 25 Dec 2026 08:59:42 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"제발 없어지지 마세요\"…요즘 1020 몰려든 '추억의 가게'",
-      "link": "https://www.hankyung.com/article/2026122523121",
-      "pubDate": "Fri, 25 Dec 2026 18:02:21 +0900"
+      "source": "연합뉴스",
+      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+      "link": "https://www.yna.co.kr/view/AKR20261224157700002",
+      "pubDate": "Fri, 25 Dec 2026 08:05:45 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"우리 남편 빌려드릴게요\"…당근에 올라온 글의 정체 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612252458i",
-      "pubDate": "Fri, 25 Dec 2026 18:00:01 +0900"
+      "source": "연합뉴스",
+      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261224174600002",
+      "pubDate": "Fri, 25 Dec 2026 08:00:01 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
-      "link": "https://www.hankyung.com/article/2026122523891",
-      "pubDate": "Fri, 25 Dec 2026 17:59:49 +0900"
+      "source": "연합뉴스",
+      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+      "link": "https://www.yna.co.kr/view/AKR20261224158800008",
+      "pubDate": "Fri, 25 Dec 2026 07:05:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "빚내서 월급 주던 청년…'랍스터 큰손'으로 우뚝",
-      "link": "https://www.hankyung.com/article/2026122523701",
-      "pubDate": "Fri, 25 Dec 2026 17:47:54 +0900"
+      "source": "연합뉴스",
+      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+      "link": "https://www.yna.co.kr/view/AKR20261224132900030",
+      "pubDate": "Fri, 25 Dec 2026 07:00:03 +0900"
     }
   ]
 }
