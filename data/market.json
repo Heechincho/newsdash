@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:19:51.256Z",
+  "updatedAt": "2026-12-26T15:00:25.985Z",
   "instruments": [
     {
       "key": "sp500",
@@ -120,7 +120,43 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "\"추위에 떨며 볼 필요 있나요\"…새해 해돋이도 '호캉스'가 대세",
+      "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
+      "link": "https://www.hankyung.com/article/202612251904i",
+      "pubDate": "Sat, 26 Dec 2026 22:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+      "link": "https://www.hankyung.com/article/202612241656i",
+      "pubDate": "Sat, 26 Dec 2026 20:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+      "link": "https://www.hankyung.com/article/202612236634g",
+      "pubDate": "Sat, 26 Dec 2026 18:49:35 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+      "link": "https://www.hankyung.com/article/202612241208i",
+      "pubDate": "Sat, 26 Dec 2026 18:00:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612262914i",
+      "pubDate": "Sat, 26 Dec 2026 18:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+      "link": "https://www.yna.co.kr/view/AKR20261226044200002",
+      "pubDate": "Sat, 26 Dec 2026 17:46:30 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
       "link": "https://www.hankyung.com/article/202612240704g",
       "pubDate": "Sat, 26 Dec 2026 16:00:02 +0900"
     },
@@ -171,42 +207,6 @@
       "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
       "link": "https://www.hankyung.com/article/202612241589i",
       "pubDate": "Sat, 26 Dec 2026 12:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
-      "link": "https://www.yna.co.kr/view/AKR20261224156400030",
-      "pubDate": "Sat, 26 Dec 2026 11:18:25 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
-      "link": "https://www.yna.co.kr/view/AKR20261225062800030",
-      "pubDate": "Sat, 26 Dec 2026 11:08:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261226023700011",
-      "pubDate": "Sat, 26 Dec 2026 10:34:50 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "똑같이 3000만원 맡겨도 이자 4만원 차이…새해 달라질 이것",
-      "link": "https://www.hankyung.com/article/202612241516i",
-      "pubDate": "Sat, 26 Dec 2026 10:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "체감 영하 20도에 보일러 풀가동?…난방비 줄이는 '꿀팁'",
-      "link": "https://www.hankyung.com/article/2026122629377",
-      "pubDate": "Sat, 26 Dec 2026 09:50:27 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"결혼자금 날리고 빚만 1억\"…29세 예비신부 울린 '빚투'",
-      "link": "https://www.hankyung.com/article/2026122629237",
-      "pubDate": "Sat, 26 Dec 2026 09:31:56 +0900"
     }
   ]
 }
