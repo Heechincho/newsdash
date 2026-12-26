@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:40:27.620Z",
+  "updatedAt": "2026-12-26T01:50:57.994Z",
   "instruments": [
     {
       "key": "sp500",
@@ -120,93 +120,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224147700017",
-      "pubDate": "Sat, 26 Dec 2026 06:00:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
-      "link": "https://www.yna.co.kr/view/AKR20261225047800001",
-      "pubDate": "Fri, 25 Dec 2026 17:01:33 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261225043000002",
-      "pubDate": "Fri, 25 Dec 2026 15:44:45 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261225038052002",
-      "pubDate": "Fri, 25 Dec 2026 15:24:52 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "link": "https://www.yna.co.kr/view/AKR20261225037900011",
-      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
-      "link": "https://www.yna.co.kr/view/AKR20261225038051002",
-      "pubDate": "Fri, 25 Dec 2026 14:54:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-      "link": "https://www.yna.co.kr/view/AKR20261225038000002",
-      "pubDate": "Fri, 25 Dec 2026 14:43:20 +0900"
-    },
-    {
-      "source": "연합뉴스",
       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261225023200011",
-      "pubDate": "Fri, 25 Dec 2026 10:30:00 +0900"
+      "link": "https://www.yna.co.kr/view/AKR20261226023700011",
+      "pubDate": "Sat, 26 Dec 2026 10:34:50 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
-      "link": "https://www.yna.co.kr/view/AKR20261223125300051",
-      "pubDate": "Fri, 25 Dec 2026 09:00:04 +0900"
+      "title": "안산 대부도 공립형 국제학교, 행정절차 지연으로 개교 2년 연기",
+      "link": "https://www.yna.co.kr/view/AKR20261224121800061",
+      "pubDate": "Sat, 26 Dec 2026 09:09:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
-      "link": "https://www.yna.co.kr/view/AKR20261224171300002",
-      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0900"
+      "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261225000500002",
+      "pubDate": "Sat, 26 Dec 2026 09:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-      "link": "https://www.yna.co.kr/view/AKR20261225016900009",
-      "pubDate": "Fri, 25 Dec 2026 08:59:42 +0900"
+      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+      "link": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "pubDate": "Sat, 26 Dec 2026 08:54:16 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
-      "link": "https://www.yna.co.kr/view/AKR20261224157700002",
-      "pubDate": "Fri, 25 Dec 2026 08:05:45 +0900"
+      "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+      "link": "https://www.yna.co.kr/view/AKR20261224115800052",
+      "pubDate": "Sat, 26 Dec 2026 08:13:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261224174600002",
-      "pubDate": "Fri, 25 Dec 2026 08:00:01 +0900"
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "link": "https://www.yna.co.kr/view/AKR20261225041800003",
+      "pubDate": "Sat, 26 Dec 2026 08:05:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-      "link": "https://www.yna.co.kr/view/AKR20261224158800008",
-      "pubDate": "Fri, 25 Dec 2026 07:05:00 +0900"
+      "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
+      "link": "https://www.yna.co.kr/view/AKR20261224028200051",
+      "pubDate": "Sat, 26 Dec 2026 08:00:20 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-      "link": "https://www.yna.co.kr/view/AKR20261224132900030",
-      "pubDate": "Fri, 25 Dec 2026 07:00:03 +0900"
+      "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
+      "link": "https://www.yna.co.kr/view/AKR20261224109200030",
+      "pubDate": "Sat, 26 Dec 2026 07:19:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
+      "link": "https://www.yna.co.kr/view/AKR20261225032800008",
+      "pubDate": "Sat, 26 Dec 2026 07:10:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+      "link": "https://www.yna.co.kr/view/AKR20261224137000003",
+      "pubDate": "Sat, 26 Dec 2026 07:05:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
+      "link": "https://www.yna.co.kr/view/AKR20261224171500003",
+      "pubDate": "Sat, 26 Dec 2026 07:01:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+      "link": "https://www.yna.co.kr/view/AKR20261225017700008",
+      "pubDate": "Sat, 26 Dec 2026 07:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
+      "link": "https://www.yna.co.kr/view/AKR20261224078200030",
+      "pubDate": "Sat, 26 Dec 2026 07:00:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
+      "link": "https://www.yna.co.kr/view/AKR20261224048700030",
+      "pubDate": "Sat, 26 Dec 2026 07:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
+      "link": "https://www.yna.co.kr/view/AKR20261225023400030",
+      "pubDate": "Sat, 26 Dec 2026 07:00:00 +0900"
     }
   ]
 }
