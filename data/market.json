@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:23:50.678Z",
+  "updatedAt": "2026-12-26T22:56:46.835Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.93,
-      "changePercent": -0.443,
+      "price": 80.63,
+      "changePercent": -0.371,
       "previousClose": 81.94,
       "currency": "USD",
       "history": [
@@ -88,8 +88,8 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.064,
-      "changePercent": -0.283,
+      "price": 106.124,
+      "changePercent": 0.057,
       "previousClose": 106.16,
       "currency": "USD",
       "history": [
@@ -119,94 +119,94 @@
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
-      "link": "https://www.hankyung.com/article/202612251904i",
-      "pubDate": "Sat, 26 Dec 2026 22:00:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
-      "link": "https://www.hankyung.com/article/202612241656i",
-      "pubDate": "Sat, 26 Dec 2026 20:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-      "link": "https://www.hankyung.com/article/202612236634g",
-      "pubDate": "Sat, 26 Dec 2026 18:49:35 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
-      "link": "https://www.hankyung.com/article/202612241208i",
-      "pubDate": "Sat, 26 Dec 2026 18:00:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612262914i",
-      "pubDate": "Sat, 26 Dec 2026 18:00:03 +0900"
+      "source": "연합뉴스",
+      "title": "미식축구장만한 공항 라운지…美항공사들 '큰손' 고객 유치 경쟁",
+      "link": "https://www.yna.co.kr/view/AKR20261227006800072",
+      "pubDate": "Sun, 27 Dec 2026 07:28:45 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
-      "link": "https://www.yna.co.kr/view/AKR20261226044200002",
-      "pubDate": "Sat, 26 Dec 2026 17:46:30 +0900"
+      "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224045100065",
+      "pubDate": "Sun, 27 Dec 2026 07:17:00 +0900"
     },
     {
       "source": "한국경제",
-      "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
-      "link": "https://www.hankyung.com/article/202612240704g",
-      "pubDate": "Sat, 26 Dec 2026 16:00:02 +0900"
+      "title": "밥은 110g, 고기는 120g…'한 끼만큼' 줄이는 식품업계",
+      "link": "https://www.hankyung.com/article/2026122734697",
+      "pubDate": "Sun, 27 Dec 2026 07:15:40 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
-      "link": "https://www.yna.co.kr/view/AKR20261226035700001",
-      "pubDate": "Sat, 26 Dec 2026 14:49:11 +0900"
+      "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
+      "link": "https://www.yna.co.kr/view/AKR20261225062500030",
+      "pubDate": "Sun, 27 Dec 2026 07:15:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-      "link": "https://www.hankyung.com/article/202612262983i",
-      "pubDate": "Sat, 26 Dec 2026 14:38:01 +0900"
+      "source": "연합뉴스",
+      "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
+      "link": "https://www.yna.co.kr/view/AKR20261226044300002",
+      "pubDate": "Sun, 27 Dec 2026 07:13:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "증여세 10%로 끝?… 가업승계 막차, 상속 때 다시 계산 [대륙아주의 세무전략]",
-      "link": "https://www.hankyung.com/article/202612251909i",
-      "pubDate": "Sat, 26 Dec 2026 14:00:06 +0900"
+      "source": "연합뉴스",
+      "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
+      "link": "https://www.yna.co.kr/view/AKR20261225024800030",
+      "pubDate": "Sun, 27 Dec 2026 07:11:10 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "퇴직금 중간정산 했다면 '퇴직소득 세액정산' 챙기세요",
-      "link": "https://www.hankyung.com/article/202612240104i",
-      "pubDate": "Sat, 26 Dec 2026 14:00:04 +0900"
+      "source": "연합뉴스",
+      "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224033600055",
+      "pubDate": "Sun, 27 Dec 2026 07:10:34 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "비싼 돈 주고 모셨는데 번번이…'찐팬' 찾아 나선 기업들 [김소연의 얼굴전략]",
-      "link": "https://www.hankyung.com/article/202612240829g",
-      "pubDate": "Sat, 26 Dec 2026 13:00:01 +0900"
+      "source": "연합뉴스",
+      "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224157500062",
+      "pubDate": "Sun, 27 Dec 2026 07:10:29 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
-      "link": "https://www.hankyung.com/article/2026122630507",
-      "pubDate": "Sat, 26 Dec 2026 12:41:16 +0900"
+      "source": "연합뉴스",
+      "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224111400063",
+      "pubDate": "Sun, 27 Dec 2026 07:10:24 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
-      "link": "https://www.hankyung.com/article/202612262693i",
-      "pubDate": "Sat, 26 Dec 2026 12:00:05 +0900"
+      "source": "연합뉴스",
+      "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216025100065",
+      "pubDate": "Sun, 27 Dec 2026 07:10:19 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612241589i",
-      "pubDate": "Sat, 26 Dec 2026 12:00:03 +0900"
+      "source": "연합뉴스",
+      "title": "[신년인터뷰] ④ 추경호 \"경제 살리고 일자리 늘리고…신공항·통합도 진전 모색\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223156700053",
+      "pubDate": "Sun, 27 Dec 2026 07:10:17 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[신년인터뷰] ② 민형배 전남광주시장 \"반도체 산단, 호남차별 없앨 기회\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224114100054",
+      "pubDate": "Sun, 27 Dec 2026 07:10:13 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "아메리카노 다음은 누룽지·흑임자…카페도 K푸드 '열풍'",
+      "link": "https://www.yna.co.kr/view/AKR20261225064200030",
+      "pubDate": "Sun, 27 Dec 2026 07:05:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
+      "link": "https://www.yna.co.kr/view/AKR20261225024700008",
+      "pubDate": "Sun, 27 Dec 2026 07:02:10 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+      "link": "https://www.yna.co.kr/view/AKR20261225005800008",
+      "pubDate": "Sun, 27 Dec 2026 07:02:02 +0900"
     }
   ]
 }
