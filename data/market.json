@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:50:57.994Z",
+  "updatedAt": "2026-12-26T08:19:51.256Z",
   "instruments": [
     {
       "key": "sp500",
@@ -119,94 +119,94 @@
   ],
   "news": [
     {
+      "source": "한국경제",
+      "title": "\"추위에 떨며 볼 필요 있나요\"…새해 해돋이도 '호캉스'가 대세",
+      "link": "https://www.hankyung.com/article/202612240704g",
+      "pubDate": "Sat, 26 Dec 2026 16:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261226035700001",
+      "pubDate": "Sat, 26 Dec 2026 14:49:11 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+      "link": "https://www.hankyung.com/article/202612262983i",
+      "pubDate": "Sat, 26 Dec 2026 14:38:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "증여세 10%로 끝?… 가업승계 막차, 상속 때 다시 계산 [대륙아주의 세무전략]",
+      "link": "https://www.hankyung.com/article/202612251909i",
+      "pubDate": "Sat, 26 Dec 2026 14:00:06 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "퇴직금 중간정산 했다면 '퇴직소득 세액정산' 챙기세요",
+      "link": "https://www.hankyung.com/article/202612240104i",
+      "pubDate": "Sat, 26 Dec 2026 14:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "비싼 돈 주고 모셨는데 번번이…'찐팬' 찾아 나선 기업들 [김소연의 얼굴전략]",
+      "link": "https://www.hankyung.com/article/202612240829g",
+      "pubDate": "Sat, 26 Dec 2026 13:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
+      "link": "https://www.hankyung.com/article/2026122630507",
+      "pubDate": "Sat, 26 Dec 2026 12:41:16 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
+      "link": "https://www.hankyung.com/article/202612262693i",
+      "pubDate": "Sat, 26 Dec 2026 12:00:05 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612241589i",
+      "pubDate": "Sat, 26 Dec 2026 12:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
+      "link": "https://www.yna.co.kr/view/AKR20261224156400030",
+      "pubDate": "Sat, 26 Dec 2026 11:18:25 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261225062800030",
+      "pubDate": "Sat, 26 Dec 2026 11:08:01 +0900"
+    },
+    {
       "source": "연합뉴스",
       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
       "link": "https://www.yna.co.kr/view/AKR20261226023700011",
       "pubDate": "Sat, 26 Dec 2026 10:34:50 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "안산 대부도 공립형 국제학교, 행정절차 지연으로 개교 2년 연기",
-      "link": "https://www.yna.co.kr/view/AKR20261224121800061",
-      "pubDate": "Sat, 26 Dec 2026 09:09:00 +0900"
+      "source": "한국경제",
+      "title": "똑같이 3000만원 맡겨도 이자 4만원 차이…새해 달라질 이것",
+      "link": "https://www.hankyung.com/article/202612241516i",
+      "pubDate": "Sat, 26 Dec 2026 10:00:02 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
-      "link": "https://www.yna.co.kr/view/AKR20261225000500002",
-      "pubDate": "Sat, 26 Dec 2026 09:00:01 +0900"
+      "source": "한국경제",
+      "title": "체감 영하 20도에 보일러 풀가동?…난방비 줄이는 '꿀팁'",
+      "link": "https://www.hankyung.com/article/2026122629377",
+      "pubDate": "Sat, 26 Dec 2026 09:50:27 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
-      "link": "https://www.yna.co.kr/view/AKR20261226016600002",
-      "pubDate": "Sat, 26 Dec 2026 08:54:16 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
-      "link": "https://www.yna.co.kr/view/AKR20261224115800052",
-      "pubDate": "Sat, 26 Dec 2026 08:13:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-      "link": "https://www.yna.co.kr/view/AKR20261225041800003",
-      "pubDate": "Sat, 26 Dec 2026 08:05:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
-      "link": "https://www.yna.co.kr/view/AKR20261224028200051",
-      "pubDate": "Sat, 26 Dec 2026 08:00:20 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
-      "link": "https://www.yna.co.kr/view/AKR20261224109200030",
-      "pubDate": "Sat, 26 Dec 2026 07:19:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-      "link": "https://www.yna.co.kr/view/AKR20261225032800008",
-      "pubDate": "Sat, 26 Dec 2026 07:10:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261224137000003",
-      "pubDate": "Sat, 26 Dec 2026 07:05:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
-      "link": "https://www.yna.co.kr/view/AKR20261224171500003",
-      "pubDate": "Sat, 26 Dec 2026 07:01:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
-      "link": "https://www.yna.co.kr/view/AKR20261225017700008",
-      "pubDate": "Sat, 26 Dec 2026 07:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
-      "link": "https://www.yna.co.kr/view/AKR20261224078200030",
-      "pubDate": "Sat, 26 Dec 2026 07:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
-      "link": "https://www.yna.co.kr/view/AKR20261224048700030",
-      "pubDate": "Sat, 26 Dec 2026 07:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
-      "link": "https://www.yna.co.kr/view/AKR20261225023400030",
-      "pubDate": "Sat, 26 Dec 2026 07:00:00 +0900"
+      "source": "한국경제",
+      "title": "\"결혼자금 날리고 빚만 1억\"…29세 예비신부 울린 '빚투'",
+      "link": "https://www.hankyung.com/article/2026122629237",
+      "pubDate": "Sat, 26 Dec 2026 09:31:56 +0900"
     }
   ]
 }
