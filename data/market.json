@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:15:40.588Z",
+  "updatedAt": "2026-12-27T16:21:20.987Z",
   "instruments": [
     {
       "key": "sp500",
@@ -40,7 +40,7 @@
       "label": "다우존스",
       "symbol": "^DJI",
       "price": 50539.15,
-      "changePercent": 0.864,
+      "changePercent": 0.863,
       "previousClose": 48973.79,
       "currency": "USD",
       "history": [
@@ -120,7 +120,49 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "환란 후 환골탈태…1만달러 밑돌던 GNI '5만弗 클럽' 보인다",
+      "title": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당",
+      "link": "https://www.hankyung.com/article/202612274412g",
+      "pubDate": "Sun, 27 Dec 2026 22:55:34 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261227061700002",
+      "pubDate": "Sun, 27 Dec 2026 21:36:50 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "연비 5등급이라 기대 안 했는데…1억대 벤츠 직접 몰아보니 [신차털기]",
+      "link": "https://www.hankyung.com/article/202612239146g",
+      "pubDate": "Sun, 27 Dec 2026 21:00:16 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+      "link": "https://www.hankyung.com/article/2026122742861",
+      "pubDate": "Sun, 27 Dec 2026 20:35:54 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+      "pubDate": "Sun, 27 Dec 2026 19:03:13 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "해외에선 못 먹어 난리인데…한국선 7000곳 줄폐업",
+      "link": "https://www.hankyung.com/article/2026122742877",
+      "pubDate": "Sun, 27 Dec 2026 18:55:45 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "6개월 새 '12조' 늘었다…LH 덮친 '370조 빚 폭탄' 공포",
+      "link": "https://www.hankyung.com/article/202612241027H",
+      "pubDate": "Sun, 27 Dec 2026 18:27:08 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "나라 살리자고 돌반지까지 모았는데…30년 만에 벌어진 기적",
       "link": "https://www.hankyung.com/article/2026122741631",
       "pubDate": "Sun, 27 Dec 2026 17:43:05 +0900"
     },
@@ -144,13 +186,13 @@
     },
     {
       "source": "한국경제",
-      "title": "일본 대신 한국으로 몰려오더니…10년 만에 뒤바뀐 운명",
+      "title": "'유커 귀환'에 뷰티·의료 특수…카드 소비액도 180% 늘었다",
       "link": "https://www.hankyung.com/article/2026122740851",
       "pubDate": "Sun, 27 Dec 2026 17:36:27 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"퇴근 후 양꼬치 먹으러가요\"…한국인, 상하이 가장 많이 찾았다",
+      "title": "\"퇴근 후 주말 원정쇼핑\"…한국인, 상하이 가장 많이 찾았다",
       "link": "https://www.hankyung.com/article/2026122740831",
       "pubDate": "Sun, 27 Dec 2026 17:34:43 +0900"
     },
@@ -165,48 +207,6 @@
       "title": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
       "link": "https://www.hankyung.com/article/2026122740871",
       "pubDate": "Sun, 27 Dec 2026 17:31:23 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "대한항공, 통합 원년 국내외 브랜드 순위 상승",
-      "link": "https://www.hankyung.com/article/2026122740901",
-      "pubDate": "Sun, 27 Dec 2026 17:29:35 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
-      "link": "https://www.hankyung.com/article/2026122740891",
-      "pubDate": "Sun, 27 Dec 2026 17:29:30 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "LG, B2B 전용 AI홈 '씽큐 프로' 국내 출시",
-      "link": "https://www.hankyung.com/article/2026122740881",
-      "pubDate": "Sun, 27 Dec 2026 17:29:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
-      "link": "https://www.hankyung.com/article/2026122740921",
-      "pubDate": "Sun, 27 Dec 2026 17:28:45 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "연말 보너스, 연금저축·IRP 넣고 '절세 막차' 타볼까",
-      "link": "https://www.hankyung.com/article/2026122741271",
-      "pubDate": "Sun, 27 Dec 2026 17:28:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "금융소득 2000만원 초과땐 최고 45% 누진세 주의해야",
-      "link": "https://www.hankyung.com/article/2026122741251",
-      "pubDate": "Sun, 27 Dec 2026 17:24:51 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "12월·연간 수출입 발표…'수출 빅4' 달성 유력",
-      "link": "https://www.hankyung.com/article/2026122741321",
-      "pubDate": "Sun, 27 Dec 2026 17:24:12 +0900"
     }
   ]
 }
