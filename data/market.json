@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:56:46.835Z",
+  "updatedAt": "2026-12-27T02:23:16.642Z",
   "instruments": [
     {
       "key": "sp500",
@@ -120,93 +120,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "미식축구장만한 공항 라운지…美항공사들 '큰손' 고객 유치 경쟁",
-      "link": "https://www.yna.co.kr/view/AKR20261227006800072",
-      "pubDate": "Sun, 27 Dec 2026 07:28:45 +0900"
+      "title": "충남 홍성서 첫 '농촌특화지구 주민협정' 인가…주민 운영·관리",
+      "link": "https://www.yna.co.kr/view/AKR20261226024400030",
+      "pubDate": "Sun, 27 Dec 2026 11:00:06 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224045100065",
-      "pubDate": "Sun, 27 Dec 2026 07:17:00 +0900"
+      "title": "[게시판] 해수부, 2026년 해사 안전 우수사업자·리더 시상식",
+      "link": "https://www.yna.co.kr/view/AKR20261227015100051",
+      "pubDate": "Sun, 27 Dec 2026 11:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "바다 안개 영상 실시간 제공…해수부, '해로드' 앱 개선",
+      "link": "https://www.yna.co.kr/view/AKR20261227015200051",
+      "pubDate": "Sun, 27 Dec 2026 11:00:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "국립해양조사원, 재난·재해 '초고성능 컴퓨팅 전문센터' 지정",
+      "link": "https://www.yna.co.kr/view/AKR20261227015400051",
+      "pubDate": "Sun, 27 Dec 2026 11:00:04 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "올해 건축 행정 우수 지자체에 대구·경남 등 19곳",
+      "link": "https://www.yna.co.kr/view/AKR20261227020700003",
+      "pubDate": "Sun, 27 Dec 2026 11:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
+      "link": "https://www.yna.co.kr/view/AKR20261227017500003",
+      "pubDate": "Sun, 27 Dec 2026 11:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "전남광주 시민이 뽑은 최고 정책 호남 반도체 클러스터",
+      "link": "https://www.yna.co.kr/view/AKR20261227023000054",
+      "pubDate": "Sun, 27 Dec 2026 10:44:14 +0900"
     },
     {
       "source": "한국경제",
-      "title": "밥은 110g, 고기는 120g…'한 끼만큼' 줄이는 식품업계",
-      "link": "https://www.hankyung.com/article/2026122734697",
-      "pubDate": "Sun, 27 Dec 2026 07:15:40 +0900"
+      "title": "생닭 1000원인데…치킨은 왜 2만원 넘을까 [정희원의 한입물가]",
+      "link": "https://www.hankyung.com/article/202612273620i",
+      "pubDate": "Sun, 27 Dec 2026 10:38:30 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
-      "link": "https://www.yna.co.kr/view/AKR20261225062500030",
-      "pubDate": "Sun, 27 Dec 2026 07:15:00 +0900"
+      "title": "대구시, 지산·범물 등 노후 택지지구 18곳 정비 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261227021800053",
+      "pubDate": "Sun, 27 Dec 2026 10:30:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
-      "link": "https://www.yna.co.kr/view/AKR20261226044300002",
-      "pubDate": "Sun, 27 Dec 2026 07:13:00 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261227020800011",
+      "pubDate": "Sun, 27 Dec 2026 10:30:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"35년간 3000만명 탔다\"…서울대공원 리프트, 추억 속으로",
+      "link": "https://www.hankyung.com/article/2026122736857",
+      "pubDate": "Sun, 27 Dec 2026 10:24:12 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'알바생 시점' 15분 영상에 열광…매출 급증한 '이 프랜차이즈'",
+      "link": "https://www.hankyung.com/article/202612273696i",
+      "pubDate": "Sun, 27 Dec 2026 10:23:58 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
+      "link": "https://www.hankyung.com/article/202612273664i",
+      "pubDate": "Sun, 27 Dec 2026 10:20:53 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
-      "link": "https://www.yna.co.kr/view/AKR20261225024800030",
-      "pubDate": "Sun, 27 Dec 2026 07:11:10 +0900"
+      "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
+      "link": "https://www.yna.co.kr/view/AKR20261227021200055",
+      "pubDate": "Sun, 27 Dec 2026 10:19:19 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224033600055",
-      "pubDate": "Sun, 27 Dec 2026 07:10:34 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224157500062",
-      "pubDate": "Sun, 27 Dec 2026 07:10:29 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224111400063",
-      "pubDate": "Sun, 27 Dec 2026 07:10:24 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216025100065",
-      "pubDate": "Sun, 27 Dec 2026 07:10:19 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신년인터뷰] ④ 추경호 \"경제 살리고 일자리 늘리고…신공항·통합도 진전 모색\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223156700053",
-      "pubDate": "Sun, 27 Dec 2026 07:10:17 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신년인터뷰] ② 민형배 전남광주시장 \"반도체 산단, 호남차별 없앨 기회\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224114100054",
-      "pubDate": "Sun, 27 Dec 2026 07:10:13 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "아메리카노 다음은 누룽지·흑임자…카페도 K푸드 '열풍'",
-      "link": "https://www.yna.co.kr/view/AKR20261225064200030",
-      "pubDate": "Sun, 27 Dec 2026 07:05:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
-      "link": "https://www.yna.co.kr/view/AKR20261225024700008",
-      "pubDate": "Sun, 27 Dec 2026 07:02:10 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
-      "link": "https://www.yna.co.kr/view/AKR20261225005800008",
-      "pubDate": "Sun, 27 Dec 2026 07:02:02 +0900"
+      "source": "한국경제",
+      "title": "영하권 추위에 히터 매출 42% 뛰었다…난방가전 '불티'",
+      "link": "https://www.hankyung.com/article/202612273701i",
+      "pubDate": "Sun, 27 Dec 2026 10:17:19 +0900"
     }
   ]
 }
