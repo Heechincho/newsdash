@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:23:16.642Z",
+  "updatedAt": "2026-12-27T09:15:40.588Z",
   "instruments": [
     {
       "key": "sp500",
@@ -64,7 +64,7 @@
         81.94000244140625,
         84.33999633789062,
         81.29000091552734,
-        80.93000030517578
+        80.62999725341797
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3646.7,
-      "changePercent": 0.777,
+      "price": 3651.5,
+      "changePercent": 0.132,
       "previousClose": 3635.9,
       "currency": "USD",
       "history": [
         3635.89990234375,
         3607.300048828125,
         3618.60009765625,
-        3646.699951171875
+        3651.5
       ],
       "ok": true
     },
@@ -119,94 +119,94 @@
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "충남 홍성서 첫 '농촌특화지구 주민협정' 인가…주민 운영·관리",
-      "link": "https://www.yna.co.kr/view/AKR20261226024400030",
-      "pubDate": "Sun, 27 Dec 2026 11:00:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[게시판] 해수부, 2026년 해사 안전 우수사업자·리더 시상식",
-      "link": "https://www.yna.co.kr/view/AKR20261227015100051",
-      "pubDate": "Sun, 27 Dec 2026 11:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "바다 안개 영상 실시간 제공…해수부, '해로드' 앱 개선",
-      "link": "https://www.yna.co.kr/view/AKR20261227015200051",
-      "pubDate": "Sun, 27 Dec 2026 11:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "국립해양조사원, 재난·재해 '초고성능 컴퓨팅 전문센터' 지정",
-      "link": "https://www.yna.co.kr/view/AKR20261227015400051",
-      "pubDate": "Sun, 27 Dec 2026 11:00:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "올해 건축 행정 우수 지자체에 대구·경남 등 19곳",
-      "link": "https://www.yna.co.kr/view/AKR20261227020700003",
-      "pubDate": "Sun, 27 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261227017500003",
-      "pubDate": "Sun, 27 Dec 2026 11:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "전남광주 시민이 뽑은 최고 정책 호남 반도체 클러스터",
-      "link": "https://www.yna.co.kr/view/AKR20261227023000054",
-      "pubDate": "Sun, 27 Dec 2026 10:44:14 +0900"
+      "source": "한국경제",
+      "title": "환란 후 환골탈태…1만달러 밑돌던 GNI '5만弗 클럽' 보인다",
+      "link": "https://www.hankyung.com/article/2026122741631",
+      "pubDate": "Sun, 27 Dec 2026 17:43:05 +0900"
     },
     {
       "source": "한국경제",
-      "title": "생닭 1000원인데…치킨은 왜 2만원 넘을까 [정희원의 한입물가]",
-      "link": "https://www.hankyung.com/article/202612273620i",
-      "pubDate": "Sun, 27 Dec 2026 10:38:30 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "대구시, 지산·범물 등 노후 택지지구 18곳 정비 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261227021800053",
-      "pubDate": "Sun, 27 Dec 2026 10:30:04 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261227020800011",
-      "pubDate": "Sun, 27 Dec 2026 10:30:01 +0900"
+      "title": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"",
+      "link": "https://www.hankyung.com/article/2026122741921",
+      "pubDate": "Sun, 27 Dec 2026 17:39:53 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"35년간 3000만명 탔다\"…서울대공원 리프트, 추억 속으로",
-      "link": "https://www.hankyung.com/article/2026122736857",
-      "pubDate": "Sun, 27 Dec 2026 10:24:12 +0900"
+      "title": "'30년 묶인' 상속세…\"집 한 채만 있어도 과세\"",
+      "link": "https://www.hankyung.com/article/2026122741221",
+      "pubDate": "Sun, 27 Dec 2026 17:37:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'알바생 시점' 15분 영상에 열광…매출 급증한 '이 프랜차이즈'",
-      "link": "https://www.hankyung.com/article/202612273696i",
-      "pubDate": "Sun, 27 Dec 2026 10:23:58 +0900"
+      "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
+      "link": "https://www.hankyung.com/article/2026122741211",
+      "pubDate": "Sun, 27 Dec 2026 17:36:45 +0900"
     },
     {
       "source": "한국경제",
-      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
-      "link": "https://www.hankyung.com/article/202612273664i",
-      "pubDate": "Sun, 27 Dec 2026 10:20:53 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
-      "link": "https://www.yna.co.kr/view/AKR20261227021200055",
-      "pubDate": "Sun, 27 Dec 2026 10:19:19 +0900"
+      "title": "일본 대신 한국으로 몰려오더니…10년 만에 뒤바뀐 운명",
+      "link": "https://www.hankyung.com/article/2026122740851",
+      "pubDate": "Sun, 27 Dec 2026 17:36:27 +0900"
     },
     {
       "source": "한국경제",
-      "title": "영하권 추위에 히터 매출 42% 뛰었다…난방가전 '불티'",
-      "link": "https://www.hankyung.com/article/202612273701i",
-      "pubDate": "Sun, 27 Dec 2026 10:17:19 +0900"
+      "title": "\"퇴근 후 양꼬치 먹으러가요\"…한국인, 상하이 가장 많이 찾았다",
+      "link": "https://www.hankyung.com/article/2026122740831",
+      "pubDate": "Sun, 27 Dec 2026 17:34:43 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "중국산 공포 덮친 한국 '희소식'…中, 11년만에 결단 내렸다",
+      "link": "https://www.hankyung.com/article/2026122740911",
+      "pubDate": "Sun, 27 Dec 2026 17:31:57 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
+      "link": "https://www.hankyung.com/article/2026122740871",
+      "pubDate": "Sun, 27 Dec 2026 17:31:23 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "대한항공, 통합 원년 국내외 브랜드 순위 상승",
+      "link": "https://www.hankyung.com/article/2026122740901",
+      "pubDate": "Sun, 27 Dec 2026 17:29:35 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
+      "link": "https://www.hankyung.com/article/2026122740891",
+      "pubDate": "Sun, 27 Dec 2026 17:29:30 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "LG, B2B 전용 AI홈 '씽큐 프로' 국내 출시",
+      "link": "https://www.hankyung.com/article/2026122740881",
+      "pubDate": "Sun, 27 Dec 2026 17:29:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
+      "link": "https://www.hankyung.com/article/2026122740921",
+      "pubDate": "Sun, 27 Dec 2026 17:28:45 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "연말 보너스, 연금저축·IRP 넣고 '절세 막차' 타볼까",
+      "link": "https://www.hankyung.com/article/2026122741271",
+      "pubDate": "Sun, 27 Dec 2026 17:28:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "금융소득 2000만원 초과땐 최고 45% 누진세 주의해야",
+      "link": "https://www.hankyung.com/article/2026122741251",
+      "pubDate": "Sun, 27 Dec 2026 17:24:51 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "12월·연간 수출입 발표…'수출 빅4' 달성 유력",
+      "link": "https://www.hankyung.com/article/2026122741321",
+      "pubDate": "Sun, 27 Dec 2026 17:24:12 +0900"
     }
   ]
 }
