@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:44:41.886Z",
+  "updatedAt": "2026-12-28T07:29:48.956Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,16 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.25,
-      "changePercent": -0.84,
-      "previousClose": 81.94,
+      "price": 81.01,
+      "changePercent": 0.099,
+      "previousClose": 84.34,
       "currency": "USD",
       "history": [
-        81.94000244140625,
         84.33999633789062,
         81.29000091552734,
         80.93000030517578,
-        80.25
+        81.01000213623047
       ],
       "ok": true
     },
@@ -73,16 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3632.5,
-      "changePercent": -0.389,
-      "previousClose": 3635.9,
+      "price": 3611.8,
+      "changePercent": -0.957,
+      "previousClose": 3607.3,
       "currency": "USD",
       "history": [
-        3635.89990234375,
         3607.300048828125,
         3618.60009765625,
         3646.699951171875,
-        3632.5
+        3611.800048828125
       ],
       "ok": true
     },
@@ -90,16 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.129,
-      "changePercent": 0.061,
-      "previousClose": 106.16,
+      "price": 106.341,
+      "changePercent": 0.261,
+      "previousClose": 106.11,
       "currency": "USD",
       "history": [
-        106.16000366210938,
         106.11000061035156,
         106.37000274658203,
         106.05999755859375,
-        106.12899780273438
+        106.34100341796875
       ],
       "ok": true
     },
@@ -123,93 +120,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "바이낸스, 올해 이용자 보상에 7천748억원 보호기금 사용",
-      "link": "https://www.yna.co.kr/view/AKR20261228042100002",
-      "pubDate": "Mon, 28 Dec 2026 09:40:14 +0900"
+      "title": "수수료 돌려준다며 해외 코인거래소 가입 유도…9곳 수사의뢰(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228116651002",
+      "pubDate": "Mon, 28 Dec 2026 16:20:46 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "원주시, 고유가피해지원금 집행 평가 최고등급…1억5천만원 확보",
-      "link": "https://www.yna.co.kr/view/AKR20261228041100062",
-      "pubDate": "Mon, 28 Dec 2026 09:37:34 +0900"
+      "title": "원/달러 환율 1.7원 상승…장중 1,340원선 근접",
+      "link": "https://www.yna.co.kr/view/AKR20261228125600002",
+      "pubDate": "Mon, 28 Dec 2026 16:16:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "삼성바이오, 내년 JP모건 헬스케어 참가…11년 연속",
-      "link": "https://www.yna.co.kr/view/AKR20261228028100017",
-      "pubDate": "Mon, 28 Dec 2026 09:37:15 +0900"
+      "title": "나주시, 인공태양 중심 국가 핵융합 산업거점 조성 박차",
+      "link": "https://www.yna.co.kr/view/AKR20261228124200054",
+      "pubDate": "Mon, 28 Dec 2026 16:11:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "부산 12월 소비자심리지수 소폭 반등…금리전망 큰 폭 상승",
-      "link": "https://www.yna.co.kr/view/AKR20261228039700051",
-      "pubDate": "Mon, 28 Dec 2026 09:33:36 +0900"
+      "title": "[곡성소식] 공공형 외국인 계절근로자 90명 선발",
+      "link": "https://www.yna.co.kr/view/AKR20261228124100054",
+      "pubDate": "Mon, 28 Dec 2026 16:08:44 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "감자칩부터 김치까지…식품업계, 'K-매운맛'으로 국내외 공략",
-      "link": "https://www.yna.co.kr/view/AKR20261228026900030",
-      "pubDate": "Mon, 28 Dec 2026 09:33:14 +0900"
+      "title": "IPARK현대산업개발, 용산 강변강서아파트 공공재건축 수주",
+      "link": "https://www.yna.co.kr/view/AKR20261228123400003",
+      "pubDate": "Mon, 28 Dec 2026 16:05:08 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "평택 창고 선반 붕괴 2명 사망…노동부·경찰, 본사 등 압수수색",
-      "link": "https://www.yna.co.kr/view/AKR20261228038900530",
-      "pubDate": "Mon, 28 Dec 2026 09:31:57 +0900"
+      "title": "조국혁신당 경남도당 \"BNK금융지주 경남·부산은행 합병 반대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261228119200052",
+      "pubDate": "Mon, 28 Dec 2026 15:57:29 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "강동구, 고덕역 일대 개발규제 완화…대규모 복합개발 유도",
-      "link": "https://www.yna.co.kr/view/AKR20261228037400004",
-      "pubDate": "Mon, 28 Dec 2026 09:31:34 +0900"
+      "title": "[경제스냅] 우리금융캐피탈, AI 차량 추천 에이전트 출시",
+      "link": "https://www.yna.co.kr/view/AKR20261228122100002",
+      "pubDate": "Mon, 28 Dec 2026 15:50:23 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[특징주] 연일 오르던 현대차그룹주, 실적우려속 동반 약세",
-      "link": "https://www.yna.co.kr/view/AKR20261228040300008",
-      "pubDate": "Mon, 28 Dec 2026 09:31:18 +0900"
+      "title": "[특징주] 삼전닉스, 미중 반도체 전운에 2∼3%대 급락마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228034151008",
+      "pubDate": "Mon, 28 Dec 2026 15:49:49 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "방문턱 없애고 안전손잡이…울주 농어촌 장애인주택 맞춤형 개선",
-      "link": "https://www.yna.co.kr/view/AKR20261228038400057",
-      "pubDate": "Mon, 28 Dec 2026 09:30:55 +0900"
+      "title": "[특징주] 상폐 앞둔 범양건영, 정리매매 첫날 96.7% 하락마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228063051008",
+      "pubDate": "Mon, 28 Dec 2026 15:46:33 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "세금 안 내고 명품·호화생활…체납자 가택수색해 3억원 확보",
-      "link": "https://www.yna.co.kr/view/AKR20261228036300002",
-      "pubDate": "Mon, 28 Dec 2026 09:28:03 +0900"
+      "title": "박홍근 \"조희대 탄핵 타이밍 아쉬워…與갈등, 주도권 문제도\"",
+      "link": "https://www.yna.co.kr/view/AKR20261228119400002",
+      "pubDate": "Mon, 28 Dec 2026 15:46:23 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[특징주] 美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세",
-      "link": "https://www.yna.co.kr/view/AKR20261228036200008",
-      "pubDate": "Mon, 28 Dec 2026 09:26:42 +0900"
+      "title": "[특징주] 연일 오르던 현대차그룹주, 실적우려속 동반 하락(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228040351008",
+      "pubDate": "Mon, 28 Dec 2026 15:44:25 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
-      "link": "https://www.yna.co.kr/view/AKR20261228034100008",
-      "pubDate": "Mon, 28 Dec 2026 09:16:20 +0900"
+      "title": "美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228036251008",
+      "pubDate": "Mon, 28 Dec 2026 15:43:32 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "새해 첫달 전국 1만6천가구 분양 대기…수도권 73% 달해",
-      "link": "https://www.yna.co.kr/view/AKR20261228028000003",
-      "pubDate": "Mon, 28 Dec 2026 09:11:13 +0900"
+      "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261228044652002",
+      "pubDate": "Mon, 28 Dec 2026 15:41:29 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "코스피, 장초반 1%대 하락 5,200선 하회…코스닥도 약세",
-      "link": "https://www.yna.co.kr/view/AKR20261228032200008",
-      "pubDate": "Mon, 28 Dec 2026 09:10:45 +0900"
+      "title": "수수료 돌려준다며 해외 코인거래소 가입 유도…9곳 수사의뢰",
+      "link": "https://www.yna.co.kr/view/AKR20261228116600002",
+      "pubDate": "Mon, 28 Dec 2026 15:39:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "울산시, 일자리 창출 우수 강소기업 10곳 인증패 수여",
-      "link": "https://www.yna.co.kr/view/AKR20261227053500057",
-      "pubDate": "Mon, 28 Dec 2026 09:03:01 +0900"
+      "title": "코스피, 2.05% 내려 5,139로 마감…코스닥 강보합",
+      "link": "https://www.yna.co.kr/view/AKR20261228119600008",
+      "pubDate": "Mon, 28 Dec 2026 15:38:49 +0900"
     }
   ]
 }
