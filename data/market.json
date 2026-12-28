@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:53:27.558Z",
+  "updatedAt": "2026-12-28T00:44:41.886Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.63,
-      "changePercent": -0.371,
+      "price": 80.25,
+      "changePercent": -0.84,
       "previousClose": 81.94,
       "currency": "USD",
       "history": [
         81.94000244140625,
         84.33999633789062,
         81.29000091552734,
-        80.62999725341797
+        80.93000030517578,
+        80.25
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3651.5,
-      "changePercent": 0.132,
+      "price": 3632.5,
+      "changePercent": -0.389,
       "previousClose": 3635.9,
       "currency": "USD",
       "history": [
         3635.89990234375,
         3607.300048828125,
         3618.60009765625,
-        3651.5
+        3646.699951171875,
+        3632.5
       ],
       "ok": true
     },
@@ -88,15 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.124,
-      "changePercent": 0.057,
+      "price": 106.129,
+      "changePercent": 0.061,
       "previousClose": 106.16,
       "currency": "USD",
       "history": [
         106.16000366210938,
         106.11000061035156,
         106.37000274658203,
-        106.05999755859375
+        106.05999755859375,
+        106.12899780273438
       ],
       "ok": true
     },
@@ -119,94 +122,94 @@
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당",
-      "link": "https://www.hankyung.com/article/202612274412g",
-      "pubDate": "Sun, 27 Dec 2026 22:55:34 +0900"
+      "source": "연합뉴스",
+      "title": "바이낸스, 올해 이용자 보상에 7천748억원 보호기금 사용",
+      "link": "https://www.yna.co.kr/view/AKR20261228042100002",
+      "pubDate": "Mon, 28 Dec 2026 09:40:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261227061700002",
-      "pubDate": "Sun, 27 Dec 2026 21:36:50 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "연비 5등급이라 기대 안 했는데…1억대 벤츠 직접 몰아보니 [신차털기]",
-      "link": "https://www.hankyung.com/article/202612239146g",
-      "pubDate": "Sun, 27 Dec 2026 21:00:16 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
-      "link": "https://www.hankyung.com/article/2026122742861",
-      "pubDate": "Sun, 27 Dec 2026 20:35:54 +0900"
+      "title": "원주시, 고유가피해지원금 집행 평가 최고등급…1억5천만원 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261228041100062",
+      "pubDate": "Mon, 28 Dec 2026 09:37:34 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
-      "link": "https://www.yna.co.kr/view/AKR20261227055000001",
-      "pubDate": "Sun, 27 Dec 2026 19:03:13 +0900"
+      "title": "삼성바이오, 내년 JP모건 헬스케어 참가…11년 연속",
+      "link": "https://www.yna.co.kr/view/AKR20261228028100017",
+      "pubDate": "Mon, 28 Dec 2026 09:37:15 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "해외에선 못 먹어 난리인데…한국선 7000곳 줄폐업",
-      "link": "https://www.hankyung.com/article/2026122742877",
-      "pubDate": "Sun, 27 Dec 2026 18:55:45 +0900"
+      "source": "연합뉴스",
+      "title": "부산 12월 소비자심리지수 소폭 반등…금리전망 큰 폭 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261228039700051",
+      "pubDate": "Mon, 28 Dec 2026 09:33:36 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "6개월 새 '12조' 늘었다…LH 덮친 '370조 빚 폭탄' 공포",
-      "link": "https://www.hankyung.com/article/202612241027H",
-      "pubDate": "Sun, 27 Dec 2026 18:27:08 +0900"
+      "source": "연합뉴스",
+      "title": "감자칩부터 김치까지…식품업계, 'K-매운맛'으로 국내외 공략",
+      "link": "https://www.yna.co.kr/view/AKR20261228026900030",
+      "pubDate": "Mon, 28 Dec 2026 09:33:14 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "나라 살리자고 돌반지까지 모았는데…30년 만에 벌어진 기적",
-      "link": "https://www.hankyung.com/article/2026122741631",
-      "pubDate": "Sun, 27 Dec 2026 17:43:05 +0900"
+      "source": "연합뉴스",
+      "title": "평택 창고 선반 붕괴 2명 사망…노동부·경찰, 본사 등 압수수색",
+      "link": "https://www.yna.co.kr/view/AKR20261228038900530",
+      "pubDate": "Mon, 28 Dec 2026 09:31:57 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"",
-      "link": "https://www.hankyung.com/article/2026122741921",
-      "pubDate": "Sun, 27 Dec 2026 17:39:53 +0900"
+      "source": "연합뉴스",
+      "title": "강동구, 고덕역 일대 개발규제 완화…대규모 복합개발 유도",
+      "link": "https://www.yna.co.kr/view/AKR20261228037400004",
+      "pubDate": "Mon, 28 Dec 2026 09:31:34 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "'30년 묶인' 상속세…\"집 한 채만 있어도 과세\"",
-      "link": "https://www.hankyung.com/article/2026122741221",
-      "pubDate": "Sun, 27 Dec 2026 17:37:02 +0900"
+      "source": "연합뉴스",
+      "title": "[특징주] 연일 오르던 현대차그룹주, 실적우려속 동반 약세",
+      "link": "https://www.yna.co.kr/view/AKR20261228040300008",
+      "pubDate": "Mon, 28 Dec 2026 09:31:18 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
-      "link": "https://www.hankyung.com/article/2026122741211",
-      "pubDate": "Sun, 27 Dec 2026 17:36:45 +0900"
+      "source": "연합뉴스",
+      "title": "방문턱 없애고 안전손잡이…울주 농어촌 장애인주택 맞춤형 개선",
+      "link": "https://www.yna.co.kr/view/AKR20261228038400057",
+      "pubDate": "Mon, 28 Dec 2026 09:30:55 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "'유커 귀환'에 뷰티·의료 특수…카드 소비액도 180% 늘었다",
-      "link": "https://www.hankyung.com/article/2026122740851",
-      "pubDate": "Sun, 27 Dec 2026 17:36:27 +0900"
+      "source": "연합뉴스",
+      "title": "세금 안 내고 명품·호화생활…체납자 가택수색해 3억원 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261228036300002",
+      "pubDate": "Mon, 28 Dec 2026 09:28:03 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"퇴근 후 주말 원정쇼핑\"…한국인, 상하이 가장 많이 찾았다",
-      "link": "https://www.hankyung.com/article/2026122740831",
-      "pubDate": "Sun, 27 Dec 2026 17:34:43 +0900"
+      "source": "연합뉴스",
+      "title": "[특징주] 美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세",
+      "link": "https://www.yna.co.kr/view/AKR20261228036200008",
+      "pubDate": "Mon, 28 Dec 2026 09:26:42 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "중국산 공포 덮친 한국 '희소식'…中, 11년만에 결단 내렸다",
-      "link": "https://www.hankyung.com/article/2026122740911",
-      "pubDate": "Sun, 27 Dec 2026 17:31:57 +0900"
+      "source": "연합뉴스",
+      "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
+      "link": "https://www.yna.co.kr/view/AKR20261228034100008",
+      "pubDate": "Mon, 28 Dec 2026 09:16:20 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
-      "link": "https://www.hankyung.com/article/2026122740871",
-      "pubDate": "Sun, 27 Dec 2026 17:31:23 +0900"
+      "source": "연합뉴스",
+      "title": "새해 첫달 전국 1만6천가구 분양 대기…수도권 73% 달해",
+      "link": "https://www.yna.co.kr/view/AKR20261228028000003",
+      "pubDate": "Mon, 28 Dec 2026 09:11:13 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "코스피, 장초반 1%대 하락 5,200선 하회…코스닥도 약세",
+      "link": "https://www.yna.co.kr/view/AKR20261228032200008",
+      "pubDate": "Mon, 28 Dec 2026 09:10:45 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "울산시, 일자리 창출 우수 강소기업 10곳 인증패 수여",
+      "link": "https://www.yna.co.kr/view/AKR20261227053500057",
+      "pubDate": "Mon, 28 Dec 2026 09:03:01 +0900"
     }
   ]
 }
