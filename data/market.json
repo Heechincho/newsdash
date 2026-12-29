@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:47:58.995Z",
+  "updatedAt": "2026-12-29T08:52:11.775Z",
   "instruments": [
     {
       "key": "sp500",
@@ -58,12 +58,12 @@
       "symbol": "CL=F",
       "price": 80.65,
       "changePercent": 0.951,
-      "previousClose": 84.34,
+      "previousClose": 81.29,
       "currency": "USD",
       "history": [
-        84.33999633789062,
         81.29000091552734,
         80.93000030517578,
+        79.88999938964844,
         80.6500015258789
       ],
       "ok": true
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3625.2,
-      "changePercent": 0.613,
-      "previousClose": 3607.3,
+      "price": 3635.3,
+      "changePercent": 0.894,
+      "previousClose": 3618.6,
       "currency": "USD",
       "history": [
-        3607.300048828125,
         3618.60009765625,
         3646.699951171875,
-        3625.199951171875
+        3603.10009765625,
+        3635.300048828125
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.355,
-      "changePercent": -0.042,
-      "previousClose": 106.11,
+      "price": 106.373,
+      "changePercent": -0.025,
+      "previousClose": 106.37,
       "currency": "USD",
       "history": [
-        106.11000061035156,
         106.37000274658203,
         106.05999755859375,
-        106.3550033569336
+        106.4000015258789,
+        106.37300109863281
       ],
       "ok": true
     },
@@ -104,15 +104,15 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.43,
-      "changePercent": 4.116,
-      "previousClose": 17.35,
+      "price": 15.53,
+      "changePercent": 0.647,
+      "previousClose": 15.68,
       "currency": "USD",
       "history": [
-        17.350000381469727,
         15.680000305175781,
         14.819999694824219,
-        15.430000305175781
+        15.430000305175781,
+        15.529999732971191
       ],
       "ok": true
     }
@@ -120,93 +120,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "부산시교육청, 중등교사 임용시험 1차 합격자 발표",
-      "link": "https://www.yna.co.kr/view/AKR20261229066400051",
-      "pubDate": "Tue, 29 Dec 2026 10:37:35 +0900"
+      "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+      "link": "https://www.yna.co.kr/view/AKR20261229164200002",
+      "pubDate": "Tue, 29 Dec 2026 17:48:13 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "경주시 공무원 기소 파장에 경북 지자체 계절근로자 유치 '비상'",
-      "link": "https://www.yna.co.kr/view/AKR20261229064700053",
-      "pubDate": "Tue, 29 Dec 2026 10:37:30 +0900"
+      "title": "11월 울산항 물동량 4.0%↓…원유·차량·철강 약세",
+      "link": "https://www.yna.co.kr/view/AKR20261229162500057",
+      "pubDate": "Tue, 29 Dec 2026 17:43:23 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "인공지능산업융합사업단, AI 스타트업 미국 진출 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261229063300054",
-      "pubDate": "Tue, 29 Dec 2026 10:31:48 +0900"
+      "title": "주택임대인협회, '매입임대 양도세 특례 폐지'에 헌법소원 청구",
+      "link": "https://www.yna.co.kr/view/AKR20261228136700003",
+      "pubDate": "Tue, 29 Dec 2026 17:41:59 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "전주시, 청년 1인 소상공인·농어업인에 출산 시 90만원",
-      "link": "https://www.yna.co.kr/view/AKR20261229059900055",
-      "pubDate": "Tue, 29 Dec 2026 10:31:06 +0900"
+      "title": "허위 근로 신고로 건설 실업급여 챙긴 31명 적발",
+      "link": "https://www.yna.co.kr/view/AKR20261229160700061",
+      "pubDate": "Tue, 29 Dec 2026 17:33:57 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261229061200011",
-      "pubDate": "Tue, 29 Dec 2026 10:30:00 +0900"
+      "title": "국토부, 서소문고가 참변에 \"사고 12시간 전 사실상 붕괴\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229098751003",
+      "pubDate": "Tue, 29 Dec 2026 17:30:54 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "송미령 장관 \"농촌창업네트워크, 기대 이상 성장 가능성 보여\"",
+      "link": "https://www.yna.co.kr/view/AKR20261229154100030",
+      "pubDate": "Tue, 29 Dec 2026 17:30:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "쿠쿠홀딩스, 신임 대표이사로 구본학 사내이사 선임",
+      "link": "https://www.yna.co.kr/view/AKR20261229159000030",
+      "pubDate": "Tue, 29 Dec 2026 17:27:06 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "부산 이전 추진부터 서울 잔류까지…산업은행 4년여의 우여곡절",
+      "link": "https://www.yna.co.kr/view/AKR20261229156900002",
+      "pubDate": "Tue, 29 Dec 2026 17:26:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "삼성 청년 SW·AI아카데미 출범 8년만에 취업자 1만명",
+      "link": "https://www.yna.co.kr/view/AKR20261229051900003",
+      "pubDate": "Tue, 29 Dec 2026 17:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "농식품부 \"올해 수확기 쌀값 20㎏당 5만7천614원…작년과 비슷\"",
+      "link": "https://www.yna.co.kr/view/AKR20261229142200030",
+      "pubDate": "Tue, 29 Dec 2026 17:00:03 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
+      "link": "https://www.yna.co.kr/view/AKR20261229142900002",
+      "pubDate": "Tue, 29 Dec 2026 17:00:03 +0900"
     },
     {
       "source": "한국경제",
-      "title": "미국이 AI칩 조이자 희토류주 19% 급등…몸값 높아진 자석 [오기자의 미주ㅊㅊ]",
-      "link": "https://www.hankyung.com/article/202612297710i",
-      "pubDate": "Tue, 29 Dec 2026 10:24:00 +0900"
+      "title": "\"매달 100만원에 취업까지\"…삼성 '파격 지원'에 1만명 취업",
+      "link": "https://www.hankyung.com/article/202612298422g",
+      "pubDate": "Tue, 29 Dec 2026 17:00:03 +0900"
     },
     {
       "source": "한국경제",
-      "title": "광산 있어도 자석은 못 만든다…희토류 공급망의 숨은 수혜주 [오기자의 미주ㅊㅊ+]",
-      "link": "https://www.hankyung.com/article/202612297793i",
-      "pubDate": "Tue, 29 Dec 2026 10:23:57 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "경남은행노조 \"BNK금융, 합병검토 중단해야\"…은행장 사퇴 촉구",
-      "link": "https://www.yna.co.kr/view/AKR20261229061400052",
-      "pubDate": "Tue, 29 Dec 2026 10:22:47 +0900"
+      "title": "코어위브 인수전 변수로 떠오른 MS의 계약 해지권 [김주완의 글로벌 머니 X파일]",
+      "link": "https://www.hankyung.com/article/202612297337i",
+      "pubDate": "Tue, 29 Dec 2026 17:00:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "엔비디아, AI칩 검사조직 개편…복잡해진 GPU 품질 검증 강화",
-      "link": "https://www.hankyung.com/article/202612297862i",
-      "pubDate": "Tue, 29 Dec 2026 10:20:56 +0900"
+      "title": "한화에어로, 독자 발사체에 페리지 메탄엔진 탑재…2029년 우주수송 목표",
+      "link": "https://www.hankyung.com/article/202612299009i",
+      "pubDate": "Tue, 29 Dec 2026 16:59:32 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "올해 코스닥 신규 상장 12년만 최저…AI·방산·우주 기업↑",
-      "link": "https://www.yna.co.kr/view/AKR20261229056500008",
-      "pubDate": "Tue, 29 Dec 2026 10:19:30 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "강원도, 물가 안정관리 2년 연속 우수…도·시군 특교세 8억원",
-      "link": "https://www.yna.co.kr/view/AKR20261229058200062",
-      "pubDate": "Tue, 29 Dec 2026 10:12:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "수협, 'AI 선박 모니터링 시스템' 특허…어선 사고 자동 감지",
-      "link": "https://www.yna.co.kr/view/AKR20261229054100030",
-      "pubDate": "Tue, 29 Dec 2026 10:11:48 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "평창군, 그린바이오 육성으로 인구감소 대응 강원 최우수",
-      "link": "https://www.yna.co.kr/view/AKR20261229057200062",
-      "pubDate": "Tue, 29 Dec 2026 10:11:44 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "하나금융, 전국 15개 장애인 복지시설에 차량 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261229050500002",
-      "pubDate": "Tue, 29 Dec 2026 10:08:28 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "경기도, 노후계획도시 정비 속도 높인다…'사전 검토조서' 마련",
-      "link": "https://www.yna.co.kr/view/AKR20261229054300061",
-      "pubDate": "Tue, 29 Dec 2026 10:05:17 +0900"
+      "title": "\"취업·자산형성 이유로 북향민 보호종료 못한다\"…시행령 개정",
+      "link": "https://www.yna.co.kr/view/AKR20261229152500504",
+      "pubDate": "Tue, 29 Dec 2026 16:53:56 +0900"
     }
   ]
 }
