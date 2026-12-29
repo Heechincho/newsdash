@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T08:52:11.775Z",
+  "updatedAt": "2026-12-29T16:59:33.244Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7418.97,
-      "changePercent": -0.161,
-      "previousClose": 7301.33,
+      "price": 7396.84,
+      "changePercent": -0.298,
+      "previousClose": 7349.16,
       "currency": "USD",
       "history": [
-        7349.16015625,
         7318.06982421875,
         7378.43994140625,
         7430.93017578125,
-        7418.97021484375
+        7418.97021484375,
+        7396.83984375
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 25090.63,
-      "changePercent": -0.383,
-      "previousClose": 24888.18,
+      "price": 25017.06,
+      "changePercent": -0.293,
+      "previousClose": 25017.28,
       "currency": "USD",
       "history": [
-        25017.279296875,
         24745.98046875,
         25028.9609375,
         25187.150390625,
-        25090.630859375
+        25090.630859375,
+        25017.060546875
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50481.92,
-      "changePercent": -0.113,
-      "previousClose": 49574.63,
+      "price": 50425.42,
+      "changePercent": -0.112,
+      "previousClose": 49799.83,
       "currency": "USD",
       "history": [
-        49799.828125,
         49781.23046875,
         50106.4609375,
         50539.1484375,
-        50481.921875
+        50481.921875,
+        50425.421875
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.65,
-      "changePercent": 0.951,
+      "price": 79.66,
+      "changePercent": -0.288,
       "previousClose": 81.29,
       "currency": "USD",
       "history": [
         81.29000091552734,
         80.93000030517578,
         79.88999938964844,
-        80.6500015258789
+        79.66000366210938
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3635.3,
-      "changePercent": 0.894,
+      "price": 3568.1,
+      "changePercent": -0.971,
       "previousClose": 3618.6,
       "currency": "USD",
       "history": [
         3618.60009765625,
         3646.699951171875,
         3603.10009765625,
-        3635.300048828125
+        3568.10009765625
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.373,
-      "changePercent": -0.025,
+      "price": 106.667,
+      "changePercent": 0.251,
       "previousClose": 106.37,
       "currency": "USD",
       "history": [
         106.37000274658203,
         106.05999755859375,
         106.4000015258789,
-        106.37300109863281
+        106.66699981689453
       ],
       "ok": true
     },
@@ -104,109 +104,109 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.53,
-      "changePercent": 0.647,
+      "price": 15.62,
+      "changePercent": 1.232,
       "previousClose": 15.68,
       "currency": "USD",
       "history": [
         15.680000305175781,
         14.819999694824219,
         15.430000305175781,
-        15.529999732971191
+        15.619999885559082
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
-      "link": "https://www.yna.co.kr/view/AKR20261229164200002",
-      "pubDate": "Tue, 29 Dec 2026 17:48:13 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "11월 울산항 물동량 4.0%↓…원유·차량·철강 약세",
-      "link": "https://www.yna.co.kr/view/AKR20261229162500057",
-      "pubDate": "Tue, 29 Dec 2026 17:43:23 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "주택임대인협회, '매입임대 양도세 특례 폐지'에 헌법소원 청구",
-      "link": "https://www.yna.co.kr/view/AKR20261228136700003",
-      "pubDate": "Tue, 29 Dec 2026 17:41:59 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "허위 근로 신고로 건설 실업급여 챙긴 31명 적발",
-      "link": "https://www.yna.co.kr/view/AKR20261229160700061",
-      "pubDate": "Tue, 29 Dec 2026 17:33:57 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "국토부, 서소문고가 참변에 \"사고 12시간 전 사실상 붕괴\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261229098751003",
-      "pubDate": "Tue, 29 Dec 2026 17:30:54 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "송미령 장관 \"농촌창업네트워크, 기대 이상 성장 가능성 보여\"",
-      "link": "https://www.yna.co.kr/view/AKR20261229154100030",
-      "pubDate": "Tue, 29 Dec 2026 17:30:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "쿠쿠홀딩스, 신임 대표이사로 구본학 사내이사 선임",
-      "link": "https://www.yna.co.kr/view/AKR20261229159000030",
-      "pubDate": "Tue, 29 Dec 2026 17:27:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "부산 이전 추진부터 서울 잔류까지…산업은행 4년여의 우여곡절",
-      "link": "https://www.yna.co.kr/view/AKR20261229156900002",
-      "pubDate": "Tue, 29 Dec 2026 17:26:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "삼성 청년 SW·AI아카데미 출범 8년만에 취업자 1만명",
-      "link": "https://www.yna.co.kr/view/AKR20261229051900003",
-      "pubDate": "Tue, 29 Dec 2026 17:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "농식품부 \"올해 수확기 쌀값 20㎏당 5만7천614원…작년과 비슷\"",
-      "link": "https://www.yna.co.kr/view/AKR20261229142200030",
-      "pubDate": "Tue, 29 Dec 2026 17:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
-      "link": "https://www.yna.co.kr/view/AKR20261229142900002",
-      "pubDate": "Tue, 29 Dec 2026 17:00:03 +0900"
+      "source": "한국경제",
+      "title": "[포토] 한화시스템, 국방 AI에이전트 개발",
+      "link": "https://www.hankyung.com/article/2026122991681",
+      "pubDate": "Wed, 30 Dec 2026 01:06:57 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"매달 100만원에 취업까지\"…삼성 '파격 지원'에 1만명 취업",
-      "link": "https://www.hankyung.com/article/202612298422g",
-      "pubDate": "Tue, 29 Dec 2026 17:00:03 +0900"
+      "title": "\"내년에도 80% 가까이 오른다\"…월가가 뽑은 2027년 유망종목",
+      "link": "https://www.hankyung.com/article/202612309588i",
+      "pubDate": "Wed, 30 Dec 2026 00:42:22 +0900"
     },
     {
       "source": "한국경제",
-      "title": "코어위브 인수전 변수로 떠오른 MS의 계약 해지권 [김주완의 글로벌 머니 X파일]",
-      "link": "https://www.hankyung.com/article/202612297337i",
-      "pubDate": "Tue, 29 Dec 2026 17:00:02 +0900"
+      "title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612309578i",
+      "pubDate": "Wed, 30 Dec 2026 00:20:05 +0900"
     },
     {
       "source": "한국경제",
-      "title": "한화에어로, 독자 발사체에 페리지 메탄엔진 탑재…2029년 우주수송 목표",
-      "link": "https://www.hankyung.com/article/202612299009i",
-      "pubDate": "Tue, 29 Dec 2026 16:59:32 +0900"
+      "title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
+      "link": "https://www.hankyung.com/article/202612299542i",
+      "pubDate": "Tue, 29 Dec 2026 23:01:19 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
+      "link": "https://www.hankyung.com/article/202612299531i",
+      "pubDate": "Tue, 29 Dec 2026 22:56:48 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"누가 '부어라 마셔라' 해요\"…요즘 '법카' 긁는 뜻밖의 장소 [트렌드+]",
+      "link": "https://www.hankyung.com/article/202612298356g",
+      "pubDate": "Tue, 29 Dec 2026 21:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "中 반도체 더 막는다더니…美, 中 D램 1위 블랙리스트서 뺀 이유",
+      "link": "https://www.hankyung.com/article/202612299456i",
+      "pubDate": "Tue, 29 Dec 2026 20:58:32 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"취업·자산형성 이유로 북향민 보호종료 못한다\"…시행령 개정",
-      "link": "https://www.yna.co.kr/view/AKR20261229152500504",
-      "pubDate": "Tue, 29 Dec 2026 16:53:56 +0900"
+      "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
+      "link": "https://www.yna.co.kr/view/AKR20261229178300030",
+      "pubDate": "Tue, 29 Dec 2026 20:09:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "세종 이전 공무원 매달 20만원 지원…수도권 통근버스도 운영",
+      "link": "https://www.hankyung.com/article/2026122994357",
+      "pubDate": "Tue, 29 Dec 2026 19:55:42 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
+      "link": "https://www.yna.co.kr/view/AKR20261229174400003",
+      "pubDate": "Tue, 29 Dec 2026 19:51:26 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
+      "link": "https://www.hankyung.com/article/202612299392i",
+      "pubDate": "Tue, 29 Dec 2026 19:12:27 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "대구 중수청 개청 후 첫 구속…필로폰 밀수 튀르키예인 송치",
+      "link": "https://www.yna.co.kr/view/AKR20261229169800053",
+      "pubDate": "Tue, 29 Dec 2026 18:30:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "알짜 스타트업 발굴하는 벤처기업확인제도",
+      "link": "https://www.hankyung.com/article/2026122991901",
+      "pubDate": "Tue, 29 Dec 2026 18:26:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "이광재, '가짜 부자식당 방지법' 발의…\"요식업 납세부담 완화\"",
+      "link": "https://www.yna.co.kr/view/AKR20261229168500001",
+      "pubDate": "Tue, 29 Dec 2026 18:22:58 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[인사] iM금융그룹",
+      "link": "https://www.yna.co.kr/view/AKR20261229163500053",
+      "pubDate": "Tue, 29 Dec 2026 18:21:44 +0900"
     }
   ]
 }
