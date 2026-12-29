@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T16:59:33.244Z",
+  "updatedAt": "2026-12-29T22:40:09.450Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7396.84,
-      "changePercent": -0.298,
+      "price": 7393.4,
+      "changePercent": -0.345,
       "previousClose": 7349.16,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7378.43994140625,
         7430.93017578125,
         7418.97021484375,
-        7396.83984375
+        7393.39990234375
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 25017.06,
-      "changePercent": -0.293,
+      "price": 24936.332,
+      "changePercent": -0.615,
       "previousClose": 25017.28,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         25028.9609375,
         25187.150390625,
         25090.630859375,
-        25017.060546875
+        24936.33203125
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50425.42,
-      "changePercent": -0.112,
+      "price": 50455.94,
+      "changePercent": -0.051,
       "previousClose": 49799.83,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         50106.4609375,
         50539.1484375,
         50481.921875,
-        50425.421875
+        50455.94140625
       ],
       "ok": true
     },
@@ -56,15 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 79.66,
-      "changePercent": -0.288,
+      "price": 78.75,
+      "changePercent": -1.427,
       "previousClose": 81.29,
       "currency": "USD",
       "history": [
         81.29000091552734,
         80.93000030517578,
         79.88999938964844,
-        79.66000366210938
+        78.75
       ],
       "ok": true
     },
@@ -72,15 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3568.1,
-      "changePercent": -0.971,
+      "price": 3556.2,
+      "changePercent": -1.302,
       "previousClose": 3618.6,
       "currency": "USD",
       "history": [
         3618.60009765625,
         3646.699951171875,
         3603.10009765625,
-        3568.10009765625
+        3556.199951171875
       ],
       "ok": true
     },
@@ -88,15 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.667,
-      "changePercent": 0.251,
+      "price": 106.773,
+      "changePercent": 0.351,
       "previousClose": 106.37,
       "currency": "USD",
       "history": [
         106.37000274658203,
         106.05999755859375,
         106.4000015258789,
-        106.66699981689453
+        106.77300262451172
       ],
       "ok": true
     },
@@ -104,20 +104,80 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.62,
-      "changePercent": 1.232,
+      "price": 15.55,
+      "changePercent": 0.778,
       "previousClose": 15.68,
       "currency": "USD",
       "history": [
         15.680000305175781,
         14.819999694824219,
         15.430000305175781,
-        15.619999885559082
+        15.550000190734863
       ],
       "ok": true
     }
   ],
   "news": [
+    {
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261230015400011",
+      "pubDate": "Wed, 30 Dec 2026 07:30:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[곽민수칼럼] ③영원을 향한 유희…고대 이집트 보드게임 '세네트'",
+      "link": "https://www.yna.co.kr/view/AKR20261228142400898",
+      "pubDate": "Wed, 30 Dec 2026 07:01:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝)",
+      "link": "https://www.yna.co.kr/view/AKR20261229122700062",
+      "pubDate": "Wed, 30 Dec 2026 07:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "출근할 때도 주말에도 입는다…요즘 여성들 푹 빠진 '이 옷'",
+      "link": "https://www.hankyung.com/article/2026122992001",
+      "pubDate": "Wed, 30 Dec 2026 06:00:06 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+      "link": "https://www.yna.co.kr/view/AKR20261229163400004",
+      "pubDate": "Wed, 30 Dec 2026 06:00:05 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "햄버거 먹겠다고 새벽 2시부터…한국인들 참 부지런했다 [2026 트렌드워치 ②]",
+      "link": "https://www.hankyung.com/article/202612297693i",
+      "pubDate": "Wed, 30 Dec 2026 06:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
+      "link": "https://www.yna.co.kr/view/AKR20261229111000530",
+      "pubDate": "Wed, 30 Dec 2026 06:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "남의 집에선 헤매더니 자기 집에선 척척…장보기 맡겼더니 [AI비서 실력고사⑤]",
+      "link": "https://www.hankyung.com/article/202612241260g",
+      "pubDate": "Wed, 30 Dec 2026 06:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261229158100002",
+      "pubDate": "Wed, 30 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
+      "link": "https://www.yna.co.kr/view/AKR20261229089200505",
+      "pubDate": "Wed, 30 Dec 2026 05:50:00 +0900"
+    },
     {
       "source": "한국경제",
       "title": "[포토] 한화시스템, 국방 AI에이전트 개발",
@@ -147,66 +207,6 @@
       "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
       "link": "https://www.hankyung.com/article/202612299531i",
       "pubDate": "Tue, 29 Dec 2026 22:56:48 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"누가 '부어라 마셔라' 해요\"…요즘 '법카' 긁는 뜻밖의 장소 [트렌드+]",
-      "link": "https://www.hankyung.com/article/202612298356g",
-      "pubDate": "Tue, 29 Dec 2026 21:00:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "中 반도체 더 막는다더니…美, 中 D램 1위 블랙리스트서 뺀 이유",
-      "link": "https://www.hankyung.com/article/202612299456i",
-      "pubDate": "Tue, 29 Dec 2026 20:58:32 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-      "link": "https://www.yna.co.kr/view/AKR20261229178300030",
-      "pubDate": "Tue, 29 Dec 2026 20:09:03 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "세종 이전 공무원 매달 20만원 지원…수도권 통근버스도 운영",
-      "link": "https://www.hankyung.com/article/2026122994357",
-      "pubDate": "Tue, 29 Dec 2026 19:55:42 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
-      "link": "https://www.yna.co.kr/view/AKR20261229174400003",
-      "pubDate": "Tue, 29 Dec 2026 19:51:26 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
-      "link": "https://www.hankyung.com/article/202612299392i",
-      "pubDate": "Tue, 29 Dec 2026 19:12:27 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "대구 중수청 개청 후 첫 구속…필로폰 밀수 튀르키예인 송치",
-      "link": "https://www.yna.co.kr/view/AKR20261229169800053",
-      "pubDate": "Tue, 29 Dec 2026 18:30:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "알짜 스타트업 발굴하는 벤처기업확인제도",
-      "link": "https://www.hankyung.com/article/2026122991901",
-      "pubDate": "Tue, 29 Dec 2026 18:26:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "이광재, '가짜 부자식당 방지법' 발의…\"요식업 납세부담 완화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261229168500001",
-      "pubDate": "Tue, 29 Dec 2026 18:22:58 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] iM금융그룹",
-      "link": "https://www.yna.co.kr/view/AKR20261229163500053",
-      "pubDate": "Tue, 29 Dec 2026 18:21:44 +0900"
     }
   ]
 }
