@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-30T10:37:19.237Z",
+  "updatedAt": "2026-12-30T18:02:47.994Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7393.4,
-      "changePercent": -0.345,
-      "previousClose": 7349.16,
+      "price": 7334.07,
+      "changePercent": -0.802,
+      "previousClose": 7318.07,
       "currency": "USD",
       "history": [
-        7318.06982421875,
         7378.43994140625,
         7430.93017578125,
         7418.97021484375,
-        7393.39990234375
+        7393.39990234375,
+        7334.06982421875
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24936.332,
-      "changePercent": -0.615,
-      "previousClose": 25017.28,
+      "price": 24706.205,
+      "changePercent": -0.923,
+      "previousClose": 24745.98,
       "currency": "USD",
       "history": [
-        24745.98046875,
         25028.9609375,
         25187.150390625,
         25090.630859375,
-        24936.330078125
+        24936.330078125,
+        24706.205078125
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 50455.94,
-      "changePercent": -0.051,
-      "previousClose": 49799.83,
+      "price": 50046.54,
+      "changePercent": -0.811,
+      "previousClose": 49781.23,
       "currency": "USD",
       "history": [
-        49781.23046875,
         50106.4609375,
         50539.1484375,
         50481.921875,
-        50455.94140625
+        50455.94140625,
+        50046.5390625
       ],
       "ok": true
     },
@@ -56,47 +56,37 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 77.31,
-      "changePercent": -2.052,
+      "price": 76.89,
+      "changePercent": -2.585,
       "previousClose": 81.29,
       "currency": "USD",
-      "history": [
-        80.93000030517578,
-        79.88999938964844,
-        78.93000030517578,
-        77.30999755859375
-      ],
+      "history": [],
       "ok": true
     },
     {
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3556.5,
-      "changePercent": -0.216,
+      "price": 3529.5,
+      "changePercent": -0.974,
       "previousClose": 3618.6,
       "currency": "USD",
-      "history": [
-        3646.699951171875,
-        3603.10009765625,
-        3564.199951171875,
-        3556.5
-      ],
+      "history": [],
       "ok": true
     },
     {
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.918,
-      "changePercent": 0.105,
+      "price": 106.931,
+      "changePercent": 0.117,
       "previousClose": 106.37,
       "currency": "USD",
       "history": [
         106.05999755859375,
         106.4000015258789,
         106.80999755859375,
-        106.91799926757812
+        106.93099975585938
       ],
       "ok": true
     },
@@ -104,109 +94,109 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.76,
-      "changePercent": 1.35,
+      "price": 16.57,
+      "changePercent": 6.564,
       "previousClose": 14.82,
       "currency": "USD",
       "history": [
         14.819999694824219,
         15.430000305175781,
         15.550000190734863,
-        15.760000228881836
+        16.56999969482422
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230170400003",
-      "pubDate": "Wed, 30 Dec 2026 18:52:45 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 농림축산식품부",
-      "link": "https://www.yna.co.kr/view/AKR20261230168400030",
-      "pubDate": "Wed, 30 Dec 2026 18:43:22 +0900"
+      "source": "한국경제",
+      "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612312332i",
+      "pubDate": "Thu, 31 Dec 2026 00:37:19 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'커피믹스 아버지' 김재명 동서 명예회장 별세…향년 104세",
-      "link": "https://www.hankyung.com/article/2026123020447",
-      "pubDate": "Wed, 30 Dec 2026 18:31:49 +0900"
+      "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+      "link": "https://www.hankyung.com/article/202612302293i",
+      "pubDate": "Wed, 30 Dec 2026 23:52:07 +0900"
     },
     {
       "source": "한국경제",
-      "title": "커피믹스로 세계인 입맛 잡은 '커피왕'",
-      "link": "https://www.hankyung.com/article/2026123019191",
-      "pubDate": "Wed, 30 Dec 2026 18:26:33 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "휠라 인수해 한국 첫 '글로벌 패션기업' 일궈",
-      "link": "https://www.hankyung.com/article/2026123019211",
-      "pubDate": "Wed, 30 Dec 2026 18:25:43 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "유튜브 '100만 뷰'…김정관 산업부 장관의 소통법",
-      "link": "https://www.hankyung.com/article/2026123019231",
-      "pubDate": "Wed, 30 Dec 2026 18:24:46 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "에쓰오일, 16년째 문화예술 나눔공연",
-      "link": "https://www.hankyung.com/article/2026123019241",
-      "pubDate": "Wed, 30 Dec 2026 18:24:17 +0900"
+      "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+      "link": "https://www.hankyung.com/article/202612302195i",
+      "pubDate": "Wed, 30 Dec 2026 22:30:10 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
-      "link": "https://www.yna.co.kr/view/AKR20261230166300002",
-      "pubDate": "Wed, 30 Dec 2026 18:08:00 +0900"
+      "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+      "link": "https://www.yna.co.kr/view/AKR20261230180200008",
+      "pubDate": "Wed, 30 Dec 2026 22:26:21 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+      "link": "https://www.hankyung.com/article/202612302184i",
+      "pubDate": "Wed, 30 Dec 2026 20:54:46 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+      "link": "https://www.hankyung.com/article/202612302147i",
+      "pubDate": "Wed, 30 Dec 2026 20:21:56 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
-      "link": "https://www.yna.co.kr/view/AKR20261230165800054",
-      "pubDate": "Wed, 30 Dec 2026 18:07:45 +0900"
+      "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
+      "link": "https://www.yna.co.kr/view/AKR20261230175600530",
+      "pubDate": "Wed, 30 Dec 2026 20:14:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
+      "link": "https://www.hankyung.com/article/202612301074g",
+      "pubDate": "Wed, 30 Dec 2026 20:00:04 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612299525i",
+      "pubDate": "Wed, 30 Dec 2026 20:00:04 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "공소청, '부당 유상증자 의혹' 최윤범 고려아연 회장 불기소",
-      "link": "https://www.yna.co.kr/view/AKR20261230165500004",
-      "pubDate": "Wed, 30 Dec 2026 18:04:27 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
-      "link": "https://www.hankyung.com/article/2026123019101",
-      "pubDate": "Wed, 30 Dec 2026 18:00:15 +0900"
+      "title": "쿠쿠홈시스·쿠쿠전자, 내년부터 각자대표 체제 전환",
+      "link": "https://www.yna.co.kr/view/AKR20261230175100030",
+      "pubDate": "Wed, 30 Dec 2026 19:57:34 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261230155400011",
-      "pubDate": "Wed, 30 Dec 2026 18:00:01 +0900"
+      "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
+      "link": "https://www.yna.co.kr/view/AKR20261230173100004",
+      "pubDate": "Wed, 30 Dec 2026 19:41:07 +0900"
     },
     {
       "source": "한국경제",
-      "title": "올해도 힘들었는데 내년은 더하다…한국 기업들 '초긴장'",
-      "link": "https://www.hankyung.com/article/2026123019091",
-      "pubDate": "Wed, 30 Dec 2026 17:59:20 +0900"
+      "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
+      "link": "https://www.hankyung.com/article/2026123021191",
+      "pubDate": "Wed, 30 Dec 2026 19:35:49 +0900"
     },
     {
       "source": "한국경제",
-      "title": "하이브리드카 놓친 '美 빅3'…韓·日에 안방서 첫 역전 당해",
-      "link": "https://www.hankyung.com/article/2026123019061",
-      "pubDate": "Wed, 30 Dec 2026 17:58:43 +0900"
+      "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
+      "link": "https://www.hankyung.com/article/202612301427H",
+      "pubDate": "Wed, 30 Dec 2026 19:30:03 +0900"
     },
     {
       "source": "한국경제",
-      "title": "'AI 직원'에 사번까지 준 동원",
-      "link": "https://www.hankyung.com/article/2026123019071",
-      "pubDate": "Wed, 30 Dec 2026 17:58:17 +0900"
+      "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
+      "link": "https://www.hankyung.com/article/2026123021061",
+      "pubDate": "Wed, 30 Dec 2026 19:26:25 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "월가 예측 뒤엎고 11년만에 최대폭 오른 美달러…내년에는?",
+      "link": "https://www.hankyung.com/article/202612302092i",
+      "pubDate": "Wed, 30 Dec 2026 19:18:33 +0900"
     }
   ]
 }
