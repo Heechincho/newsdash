@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:40:09.450Z",
+  "updatedAt": "2026-12-30T03:01:20.402Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,15 +56,16 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 78.75,
-      "changePercent": -1.427,
+      "price": 78.47,
+      "changePercent": -0.583,
       "previousClose": 81.29,
       "currency": "USD",
       "history": [
         81.29000091552734,
         80.93000030517578,
         79.88999938964844,
-        78.75
+        78.93000030517578,
+        78.47000122070312
       ],
       "ok": true
     },
@@ -72,15 +73,16 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3556.2,
-      "changePercent": -1.302,
+      "price": 3561.2,
+      "changePercent": -0.084,
       "previousClose": 3618.6,
       "currency": "USD",
       "history": [
         3618.60009765625,
         3646.699951171875,
         3603.10009765625,
-        3556.199951171875
+        3564.199951171875,
+        3561.199951171875
       ],
       "ok": true
     },
@@ -88,15 +90,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.773,
-      "changePercent": 0.351,
+      "price": 106.778,
+      "changePercent": -0.026,
       "previousClose": 106.37,
       "currency": "USD",
       "history": [
         106.37000274658203,
         106.05999755859375,
         106.4000015258789,
-        106.77300262451172
+        106.80999755859375,
+        106.77799987792969
       ],
       "ok": true
     },
@@ -120,93 +123,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261230015400011",
-      "pubDate": "Wed, 30 Dec 2026 07:30:01 +0900"
+      "title": "산업장관, 유가 안정 기여 '착하디착한주유소' 직접 포상",
+      "link": "https://www.yna.co.kr/view/AKR20261230041500003",
+      "pubDate": "Wed, 30 Dec 2026 11:55:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[곽민수칼럼] ③영원을 향한 유희…고대 이집트 보드게임 '세네트'",
-      "link": "https://www.yna.co.kr/view/AKR20261228142400898",
-      "pubDate": "Wed, 30 Dec 2026 07:01:01 +0900"
+      "title": "노란우산, 정보유출 내용 추가 확인…주민번호·여권번호 포함",
+      "link": "https://www.yna.co.kr/view/AKR20261230091051030",
+      "pubDate": "Wed, 30 Dec 2026 11:45:56 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝)",
-      "link": "https://www.yna.co.kr/view/AKR20261229122700062",
-      "pubDate": "Wed, 30 Dec 2026 07:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "출근할 때도 주말에도 입는다…요즘 여성들 푹 빠진 '이 옷'",
-      "link": "https://www.hankyung.com/article/2026122992001",
-      "pubDate": "Wed, 30 Dec 2026 06:00:06 +0900"
+      "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
+      "link": "https://www.yna.co.kr/view/AKR20261230091900008",
+      "pubDate": "Wed, 30 Dec 2026 11:44:58 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
-      "link": "https://www.yna.co.kr/view/AKR20261229163400004",
-      "pubDate": "Wed, 30 Dec 2026 06:00:05 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "햄버거 먹겠다고 새벽 2시부터…한국인들 참 부지런했다 [2026 트렌드워치 ②]",
-      "link": "https://www.hankyung.com/article/202612297693i",
-      "pubDate": "Wed, 30 Dec 2026 06:00:05 +0900"
+      "title": "경기도, 재정난에 해외 비즈니스센터 28곳 중 21곳 폐쇄",
+      "link": "https://www.yna.co.kr/view/AKR20261230089300061",
+      "pubDate": "Wed, 30 Dec 2026 11:37:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
-      "link": "https://www.yna.co.kr/view/AKR20261229111000530",
-      "pubDate": "Wed, 30 Dec 2026 06:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "남의 집에선 헤매더니 자기 집에선 척척…장보기 맡겼더니 [AI비서 실력고사⑤]",
-      "link": "https://www.hankyung.com/article/202612241260g",
-      "pubDate": "Wed, 30 Dec 2026 06:00:02 +0900"
+      "title": "[속보] 노란우산, 개인정보 추가 유출…주민번호·외국인등록번호 등",
+      "link": "https://www.yna.co.kr/view/AKR20261230091000030",
+      "pubDate": "Wed, 30 Dec 2026 11:36:24 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
-      "link": "https://www.yna.co.kr/view/AKR20261229158100002",
-      "pubDate": "Wed, 30 Dec 2026 06:00:00 +0900"
+      "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+      "link": "https://www.yna.co.kr/view/AKR20261230089400003",
+      "pubDate": "Wed, 30 Dec 2026 11:32:06 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
-      "link": "https://www.yna.co.kr/view/AKR20261229089200505",
-      "pubDate": "Wed, 30 Dec 2026 05:50:00 +0900"
+      "title": "3개월 이상 공실 임대주택 입주에 소득·자산 안 본다",
+      "link": "https://www.yna.co.kr/view/AKR20261230074500003",
+      "pubDate": "Wed, 30 Dec 2026 11:30:03 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "[포토] 한화시스템, 국방 AI에이전트 개발",
-      "link": "https://www.hankyung.com/article/2026122991681",
-      "pubDate": "Wed, 30 Dec 2026 01:06:57 +0900"
+      "source": "연합뉴스",
+      "title": "서울 강서·하남교산 등에 청년특화주택 982가구 공급",
+      "link": "https://www.yna.co.kr/view/AKR20261230058900003",
+      "pubDate": "Wed, 30 Dec 2026 11:30:02 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "\"내년에도 80% 가까이 오른다\"…월가가 뽑은 2027년 유망종목",
-      "link": "https://www.hankyung.com/article/202612309588i",
-      "pubDate": "Wed, 30 Dec 2026 00:42:22 +0900"
+      "source": "연합뉴스",
+      "title": "정부, 태릉CC 세계유산영향평가 완료…2029년 9월 첫 삽",
+      "link": "https://www.yna.co.kr/view/AKR20261230071400003",
+      "pubDate": "Wed, 30 Dec 2026 11:30:01 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202612309578i",
-      "pubDate": "Wed, 30 Dec 2026 00:20:05 +0900"
+      "source": "연합뉴스",
+      "title": "든든전세주택 900가구 입주자 모집…내년 4천500가구 공급",
+      "link": "https://www.yna.co.kr/view/AKR20261230086800003",
+      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
-      "link": "https://www.hankyung.com/article/202612299542i",
-      "pubDate": "Tue, 29 Dec 2026 23:01:19 +0900"
+      "source": "연합뉴스",
+      "title": "신한은행, 신용보증기금과 글로벌 스타트업 성장 지원 업무협약",
+      "link": "https://www.yna.co.kr/view/AKR20261230085200002",
+      "pubDate": "Wed, 30 Dec 2026 11:20:13 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
-      "link": "https://www.hankyung.com/article/202612299531i",
-      "pubDate": "Tue, 29 Dec 2026 22:56:48 +0900"
+      "source": "연합뉴스",
+      "title": "[인사] 중흥토건",
+      "link": "https://www.yna.co.kr/view/AKR20261230086600003",
+      "pubDate": "Wed, 30 Dec 2026 11:19:47 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "IPARK현대산업개발 강민석 대표이사, 목련마을 재건축 현장 점검",
+      "link": "https://www.yna.co.kr/view/AKR20261230086300003",
+      "pubDate": "Wed, 30 Dec 2026 11:19:35 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+      "link": "https://www.yna.co.kr/view/AKR20261230084600005",
+      "pubDate": "Wed, 30 Dec 2026 11:18:52 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "중흥토건 총괄 부사장에 정정길 상무 선임…3세 경영 시동",
+      "link": "https://www.yna.co.kr/view/AKR20261230086000003",
+      "pubDate": "Wed, 30 Dec 2026 11:18:39 +0900"
     }
   ]
 }
