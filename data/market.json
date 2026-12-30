@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:01:20.402Z",
+  "updatedAt": "2026-12-30T10:37:19.237Z",
   "instruments": [
     {
       "key": "sp500",
@@ -31,7 +31,7 @@
         25028.9609375,
         25187.150390625,
         25090.630859375,
-        24936.33203125
+        24936.330078125
       ],
       "ok": true
     },
@@ -56,16 +56,15 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 78.47,
-      "changePercent": -0.583,
+      "price": 77.31,
+      "changePercent": -2.052,
       "previousClose": 81.29,
       "currency": "USD",
       "history": [
-        81.29000091552734,
         80.93000030517578,
         79.88999938964844,
         78.93000030517578,
-        78.47000122070312
+        77.30999755859375
       ],
       "ok": true
     },
@@ -73,16 +72,15 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3561.2,
-      "changePercent": -0.084,
+      "price": 3556.5,
+      "changePercent": -0.216,
       "previousClose": 3618.6,
       "currency": "USD",
       "history": [
-        3618.60009765625,
         3646.699951171875,
         3603.10009765625,
         3564.199951171875,
-        3561.199951171875
+        3556.5
       ],
       "ok": true
     },
@@ -90,16 +88,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.778,
-      "changePercent": -0.026,
+      "price": 106.918,
+      "changePercent": 0.105,
       "previousClose": 106.37,
       "currency": "USD",
       "history": [
-        106.37000274658203,
         106.05999755859375,
         106.4000015258789,
         106.80999755859375,
-        106.77799987792969
+        106.91799926757812
       ],
       "ok": true
     },
@@ -107,15 +104,15 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 15.55,
-      "changePercent": 0.778,
-      "previousClose": 15.68,
+      "price": 15.76,
+      "changePercent": 1.35,
+      "previousClose": 14.82,
       "currency": "USD",
       "history": [
-        15.680000305175781,
         14.819999694824219,
         15.430000305175781,
-        15.550000190734863
+        15.550000190734863,
+        15.760000228881836
       ],
       "ok": true
     }
@@ -123,93 +120,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "산업장관, 유가 안정 기여 '착하디착한주유소' 직접 포상",
-      "link": "https://www.yna.co.kr/view/AKR20261230041500003",
-      "pubDate": "Wed, 30 Dec 2026 11:55:01 +0900"
+      "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
+      "link": "https://www.yna.co.kr/view/AKR20261230170400003",
+      "pubDate": "Wed, 30 Dec 2026 18:52:45 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "노란우산, 정보유출 내용 추가 확인…주민번호·여권번호 포함",
-      "link": "https://www.yna.co.kr/view/AKR20261230091051030",
-      "pubDate": "Wed, 30 Dec 2026 11:45:56 +0900"
+      "title": "[인사] 농림축산식품부",
+      "link": "https://www.yna.co.kr/view/AKR20261230168400030",
+      "pubDate": "Wed, 30 Dec 2026 18:43:22 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'커피믹스 아버지' 김재명 동서 명예회장 별세…향년 104세",
+      "link": "https://www.hankyung.com/article/2026123020447",
+      "pubDate": "Wed, 30 Dec 2026 18:31:49 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "커피믹스로 세계인 입맛 잡은 '커피왕'",
+      "link": "https://www.hankyung.com/article/2026123019191",
+      "pubDate": "Wed, 30 Dec 2026 18:26:33 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "휠라 인수해 한국 첫 '글로벌 패션기업' 일궈",
+      "link": "https://www.hankyung.com/article/2026123019211",
+      "pubDate": "Wed, 30 Dec 2026 18:25:43 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "유튜브 '100만 뷰'…김정관 산업부 장관의 소통법",
+      "link": "https://www.hankyung.com/article/2026123019231",
+      "pubDate": "Wed, 30 Dec 2026 18:24:46 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "에쓰오일, 16년째 문화예술 나눔공연",
+      "link": "https://www.hankyung.com/article/2026123019241",
+      "pubDate": "Wed, 30 Dec 2026 18:24:17 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
-      "link": "https://www.yna.co.kr/view/AKR20261230091900008",
-      "pubDate": "Wed, 30 Dec 2026 11:44:58 +0900"
+      "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+      "link": "https://www.yna.co.kr/view/AKR20261230166300002",
+      "pubDate": "Wed, 30 Dec 2026 18:08:00 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "경기도, 재정난에 해외 비즈니스센터 28곳 중 21곳 폐쇄",
-      "link": "https://www.yna.co.kr/view/AKR20261230089300061",
-      "pubDate": "Wed, 30 Dec 2026 11:37:55 +0900"
+      "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
+      "link": "https://www.yna.co.kr/view/AKR20261230165800054",
+      "pubDate": "Wed, 30 Dec 2026 18:07:45 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[속보] 노란우산, 개인정보 추가 유출…주민번호·외국인등록번호 등",
-      "link": "https://www.yna.co.kr/view/AKR20261230091000030",
-      "pubDate": "Wed, 30 Dec 2026 11:36:24 +0900"
+      "title": "공소청, '부당 유상증자 의혹' 최윤범 고려아연 회장 불기소",
+      "link": "https://www.yna.co.kr/view/AKR20261230165500004",
+      "pubDate": "Wed, 30 Dec 2026 18:04:27 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
+      "link": "https://www.hankyung.com/article/2026123019101",
+      "pubDate": "Wed, 30 Dec 2026 18:00:15 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
-      "link": "https://www.yna.co.kr/view/AKR20261230089400003",
-      "pubDate": "Wed, 30 Dec 2026 11:32:06 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261230155400011",
+      "pubDate": "Wed, 30 Dec 2026 18:00:01 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "3개월 이상 공실 임대주택 입주에 소득·자산 안 본다",
-      "link": "https://www.yna.co.kr/view/AKR20261230074500003",
-      "pubDate": "Wed, 30 Dec 2026 11:30:03 +0900"
+      "source": "한국경제",
+      "title": "올해도 힘들었는데 내년은 더하다…한국 기업들 '초긴장'",
+      "link": "https://www.hankyung.com/article/2026123019091",
+      "pubDate": "Wed, 30 Dec 2026 17:59:20 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "서울 강서·하남교산 등에 청년특화주택 982가구 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261230058900003",
-      "pubDate": "Wed, 30 Dec 2026 11:30:02 +0900"
+      "source": "한국경제",
+      "title": "하이브리드카 놓친 '美 빅3'…韓·日에 안방서 첫 역전 당해",
+      "link": "https://www.hankyung.com/article/2026123019061",
+      "pubDate": "Wed, 30 Dec 2026 17:58:43 +0900"
     },
     {
-      "source": "연합뉴스",
-      "title": "정부, 태릉CC 세계유산영향평가 완료…2029년 9월 첫 삽",
-      "link": "https://www.yna.co.kr/view/AKR20261230071400003",
-      "pubDate": "Wed, 30 Dec 2026 11:30:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "든든전세주택 900가구 입주자 모집…내년 4천500가구 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261230086800003",
-      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "신한은행, 신용보증기금과 글로벌 스타트업 성장 지원 업무협약",
-      "link": "https://www.yna.co.kr/view/AKR20261230085200002",
-      "pubDate": "Wed, 30 Dec 2026 11:20:13 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 중흥토건",
-      "link": "https://www.yna.co.kr/view/AKR20261230086600003",
-      "pubDate": "Wed, 30 Dec 2026 11:19:47 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "IPARK현대산업개발 강민석 대표이사, 목련마을 재건축 현장 점검",
-      "link": "https://www.yna.co.kr/view/AKR20261230086300003",
-      "pubDate": "Wed, 30 Dec 2026 11:19:35 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
-      "link": "https://www.yna.co.kr/view/AKR20261230084600005",
-      "pubDate": "Wed, 30 Dec 2026 11:18:52 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "중흥토건 총괄 부사장에 정정길 상무 선임…3세 경영 시동",
-      "link": "https://www.yna.co.kr/view/AKR20261230086000003",
-      "pubDate": "Wed, 30 Dec 2026 11:18:39 +0900"
+      "source": "한국경제",
+      "title": "'AI 직원'에 사번까지 준 동원",
+      "link": "https://www.hankyung.com/article/2026123019071",
+      "pubDate": "Wed, 30 Dec 2026 17:58:17 +0900"
     }
   ]
 }
