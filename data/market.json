@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:32:25.949Z",
+  "updatedAt": "2026-12-31T03:52:18.695Z",
   "instruments": [
     {
       "key": "sp500",
@@ -56,7 +56,7 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 77.42,
+      "price": 78.88,
       "changePercent": null,
       "previousClose": 81.29,
       "currency": "USD",
@@ -67,7 +67,7 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3534.5,
+      "price": 3580.3,
       "changePercent": null,
       "previousClose": 3618.6,
       "currency": "USD",
@@ -78,15 +78,16 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.981,
-      "changePercent": 0.164,
+      "price": 106.986,
+      "changePercent": -0.013,
       "previousClose": 106.37,
       "currency": "USD",
       "history": [
         106.05999755859375,
         106.4000015258789,
         106.80999755859375,
-        106.98100280761719
+        107,
+        106.98600006103516
       ],
       "ok": true
     },
@@ -110,93 +111,93 @@
   "news": [
     {
       "source": "연합뉴스",
-      "title": "부산시 일자리대책 종합계획 수립…2030년 고용률 72.3% 목표",
-      "link": "https://www.yna.co.kr/view/AKR20261231020100051",
-      "pubDate": "Thu, 31 Dec 2026 08:04:27 +0900"
+      "title": "요기요, AI 에이전트 '피클' 협력…대화형 주문·결제 연동 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261231081800030",
+      "pubDate": "Thu, 31 Dec 2026 12:08:11 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "부산 청년 '첫 경력 보장제' 시행…수정산터널 4월 무료화",
-      "link": "https://www.yna.co.kr/view/AKR20261231020000051",
-      "pubDate": "Thu, 31 Dec 2026 08:01:28 +0900"
+      "title": "올해 중고차 피해 구제 신청 급증…70%는 '성능·상태 불일치'",
+      "link": "https://www.yna.co.kr/view/AKR20261230121100030",
+      "pubDate": "Thu, 31 Dec 2026 12:00:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "재경차관 \"올해 물가 2.7% 상승…정책 노력에 주요국 대비 안정\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231021700002",
-      "pubDate": "Thu, 31 Dec 2026 08:00:11 +0900"
+      "title": "내년 오피스텔·상가 기준시가 2년째 동반 하락…서울만 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261231060500002",
+      "pubDate": "Thu, 31 Dec 2026 12:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[2보] 올해 소비자물가 2.7% 상승…고유가에 3년만에 최고",
-      "link": "https://www.yna.co.kr/view/AKR20261231017351002",
-      "pubDate": "Thu, 31 Dec 2026 08:00:10 +0900"
+      "title": "작년 지방세외수입 징수액 37조6천억…전년비 3%↑·징수율↓",
+      "link": "https://www.yna.co.kr/view/AKR20261231048700530",
+      "pubDate": "Thu, 31 Dec 2026 12:00:01 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[속보] 12월 소비자물가 상승률 2.9%…넉달 만에 반등",
-      "link": "https://www.yna.co.kr/view/AKR20261231017500002",
-      "pubDate": "Thu, 31 Dec 2026 08:00:07 +0900"
+      "title": "한은·예보 등 6개 기관 노조 광화문 집결…지방이전 철회 촉구",
+      "link": "https://www.yna.co.kr/view/AKR20261231079500002",
+      "pubDate": "Thu, 31 Dec 2026 11:59:25 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[르포] 새벽 4시에 왔는데 \"또 허탕\"…인력시장 새해소망은 '일감'",
-      "link": "https://www.yna.co.kr/view/AKR20261230175800004",
-      "pubDate": "Thu, 31 Dec 2026 08:00:06 +0900"
+      "title": "'취임 100일' 이소영 장관 \"자영업 대책 마련하고 양극화 완화\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231080800030",
+      "pubDate": "Thu, 31 Dec 2026 11:55:22 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[1보] 올해 소비자물가 2.7% 상승…3년 만에 최고",
-      "link": "https://www.yna.co.kr/view/AKR20261231017300002",
-      "pubDate": "Thu, 31 Dec 2026 08:00:05 +0900"
+      "title": "김용식 인천본부세관장 취임…\"촘촘한 검사체계 구축\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231076900065",
+      "pubDate": "Thu, 31 Dec 2026 11:35:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
-      "link": "https://www.yna.co.kr/view/AKR20261231017200002",
-      "pubDate": "Thu, 31 Dec 2026 07:39:58 +0900"
+      "title": "정점식 \"조의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231071300001",
+      "pubDate": "Thu, 31 Dec 2026 11:34:32 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "'강남 1호' 반포현대 재초환 부담금 부과…1인당 2억1천850만원",
-      "link": "https://www.yna.co.kr/view/AKR20261231015700004",
-      "pubDate": "Thu, 31 Dec 2026 07:30:20 +0900"
+      "title": "비트코인 5%대 급등 5만달러 회복…양자 위협 대응 절충안 나와",
+      "link": "https://www.yna.co.kr/view/AKR20261231076000002",
+      "pubDate": "Thu, 31 Dec 2026 11:32:50 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261231012800011",
-      "pubDate": "Thu, 31 Dec 2026 07:30:00 +0900"
+      "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231075000008",
+      "pubDate": "Thu, 31 Dec 2026 11:28:29 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년인터뷰] 이순걸 울산 울주군수 \"민생경제 회복·인구감소 대응\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230117600057",
-      "pubDate": "Thu, 31 Dec 2026 07:10:14 +0900"
+      "title": "[인사] 한양증권",
+      "link": "https://www.yna.co.kr/view/AKR20261231073400008",
+      "pubDate": "Thu, 31 Dec 2026 11:22:38 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년인터뷰] 이학수 정읍시장 \"민생지원금 지급·천원주택 검토\"",
-      "link": "https://www.yna.co.kr/view/AKR20261228024300055",
-      "pubDate": "Thu, 31 Dec 2026 07:10:12 +0900"
+      "title": "곡성군, 햇빛·바람 연금 시동…재생에너지 업무협약",
+      "link": "https://www.yna.co.kr/view/AKR20261231071600054",
+      "pubDate": "Thu, 31 Dec 2026 11:18:18 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
-      "link": "https://www.yna.co.kr/view/AKR20261228043300055",
-      "pubDate": "Thu, 31 Dec 2026 07:10:04 +0900"
+      "title": "[인사] 일동제약",
+      "link": "https://www.yna.co.kr/view/AKR20261231069800017",
+      "pubDate": "Thu, 31 Dec 2026 11:17:27 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년인터뷰] 조지훈 전주시장 \"기업성장·일자리·청년정착 새 모델 만들 것\"",
-      "link": "https://www.yna.co.kr/view/AKR20261228023700055",
-      "pubDate": "Thu, 31 Dec 2026 07:10:02 +0900"
+      "title": "[신년사] 김철주 생보협회장 \"연금보험 활성화에 역량 집중\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231071200002",
+      "pubDate": "Thu, 31 Dec 2026 11:12:49 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
-      "link": "https://www.yna.co.kr/view/AKR20261229182500008",
-      "pubDate": "Thu, 31 Dec 2026 07:02:08 +0900"
+      "title": "전주시, 보조금 전용계좌 개설 기관 2→5곳 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261231065200055",
+      "pubDate": "Thu, 31 Dec 2026 11:08:09 +0900"
     }
   ]
 }
