@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T11:59:07.016Z",
+  "updatedAt": "2026-12-31T19:44:59.525Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7331.44,
-      "changePercent": -0.838,
-      "previousClose": 7318.07,
+      "price": 7240.85,
+      "changePercent": -1.236,
+      "previousClose": 7378.44,
       "currency": "USD",
       "history": [
-        7378.43994140625,
         7430.93017578125,
         7418.97021484375,
         7393.39990234375,
-        7331.43994140625
+        7331.43994140625,
+        7240.85009765625
       ],
       "ok": true
     },
@@ -22,16 +22,16 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24729.818,
-      "changePercent": -0.828,
-      "previousClose": 24745.98,
+      "price": 24389.695,
+      "changePercent": -1.375,
+      "previousClose": 25028.96,
       "currency": "USD",
       "history": [
-        25028.9609375,
         25187.150390625,
         25090.630859375,
         24936.330078125,
-        24729.8203125
+        24729.8203125,
+        24389.6953125
       ],
       "ok": true
     },
@@ -39,16 +39,16 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49962.51,
-      "changePercent": -0.978,
-      "previousClose": 49781.23,
+      "price": 49392.38,
+      "changePercent": -1.141,
+      "previousClose": 50106.46,
       "currency": "USD",
       "history": [
-        50106.4609375,
         50539.1484375,
         50481.921875,
         50455.94140625,
-        49962.51171875
+        49962.51171875,
+        49392.37890625
       ],
       "ok": true
     },
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 81.06,
-      "changePercent": null,
+      "price": 80.98,
+      "changePercent": 6.05,
       "previousClose": 79.89,
       "currency": "USD",
       "history": [],
@@ -67,8 +67,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3563.6,
-      "changePercent": null,
+      "price": 3590.3,
+      "changePercent": 1.605,
       "previousClose": 3603.1,
       "currency": "USD",
       "history": [],
@@ -78,15 +78,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 107.055,
-      "changePercent": 0.051,
+      "price": 107.434,
+      "changePercent": 0.406,
       "previousClose": 106.4,
       "currency": "USD",
       "history": [
         106.4000015258789,
         106.80999755859375,
         107,
-        107.05500030517578
+        107.43399810791016
       ],
       "ok": true
     },
@@ -94,15 +94,15 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 17.79,
-      "changePercent": 5.764,
+      "price": 18.41,
+      "changePercent": 9.447,
       "previousClose": 15.43,
       "currency": "USD",
       "history": [
         15.430000305175781,
         15.550000190734863,
         16.81999969482422,
-        17.790000915527344
+        18.40999984741211
       ],
       "ok": true
     }
@@ -110,7 +110,61 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "요즘 다들 밥값 아낀다더니…나흘 만에 200억 대박 난 곳 [권용훈의 트렌드워치]",
+      "title": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202701014475i",
+      "pubDate": "Fri, 01 Jan 2027 00:36:22 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231082300030",
+      "pubDate": "Fri, 1 Jan 2027 00:00:12 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231108500530",
+      "pubDate": "Fri, 1 Jan 2027 00:00:10 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
+      "link": "https://www.hankyung.com/article/2026123127681",
+      "pubDate": "Fri, 01 Jan 2027 00:00:05 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
+      "link": "https://www.hankyung.com/article/202612314393i",
+      "pubDate": "Thu, 31 Dec 2026 22:59:36 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
+      "link": "https://www.yna.co.kr/view/AKR20261231162700530",
+      "pubDate": "Thu, 31 Dec 2026 21:35:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "일주일 새 현금 3조원 풀렸다…46년 만에 기록 갈아치운 까닭",
+      "link": "https://www.hankyung.com/article/202612314304i",
+      "pubDate": "Thu, 31 Dec 2026 21:11:56 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "연봉 1억 직원 성과급 얼마길래…삼성SDS 노조 '부글'",
+      "link": "https://www.hankyung.com/article/2026123143207",
+      "pubDate": "Thu, 31 Dec 2026 21:06:24 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "회식 대신 집에서 한잔하더니…한국인들 푹 빠진 '이 맥주'",
+      "link": "https://www.hankyung.com/article/202612313293g",
+      "pubDate": "Thu, 31 Dec 2026 21:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "요즘 밥값 아낀다더니…나흘 만에 200억 대박 터트린 곳 [권용훈의 트렌드워치]",
       "link": "https://www.hankyung.com/article/202612309933i",
       "pubDate": "Thu, 31 Dec 2026 20:00:01 +0900"
     },
@@ -143,60 +197,6 @@
       "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261231082051003",
       "pubDate": "Thu, 31 Dec 2026 19:01:13 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "주유소 휘발유 가격, L당 20원 떨어지나",
-      "link": "https://www.hankyung.com/article/2026123142161",
-      "pubDate": "Thu, 31 Dec 2026 18:50:39 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "석유 최고가격제 10개월만에 해제",
-      "link": "https://www.hankyung.com/article/2026123142151",
-      "pubDate": "Thu, 31 Dec 2026 18:48:59 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231135451003",
-      "pubDate": "Thu, 31 Dec 2026 18:47:43 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
-      "link": "https://www.yna.co.kr/view/AKR20261231152800002",
-      "pubDate": "Thu, 31 Dec 2026 18:46:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
-      "link": "https://www.yna.co.kr/view/AKR20261231151100009",
-      "pubDate": "Thu, 31 Dec 2026 18:41:33 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
-      "link": "https://www.yna.co.kr/view/AKR20261231150300003",
-      "pubDate": "Thu, 31 Dec 2026 18:31:40 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[인사] 국가데이터처",
-      "link": "https://www.yna.co.kr/view/AKR20261231142900002",
-      "pubDate": "Thu, 31 Dec 2026 18:28:43 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "김철회 농협손보 신임 대표 취임…\"현장경영 강화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231149100002",
-      "pubDate": "Thu, 31 Dec 2026 18:28:27 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231146551030",
-      "pubDate": "Thu, 31 Dec 2026 18:27:34 +0900"
     }
   ]
 }
