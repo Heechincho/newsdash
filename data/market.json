@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:01:20.637Z",
+  "updatedAt": "2027-01-01T16:37:08.958Z",
   "instruments": [
     {
       "key": "sp500",
@@ -57,7 +57,7 @@
       "label": "WTI유가",
       "symbol": "CL=F",
       "price": 80.64,
-      "changePercent": null,
+      "changePercent": 5.605,
       "previousClose": 79.89,
       "currency": "USD",
       "history": [],
@@ -68,7 +68,7 @@
       "label": "금",
       "symbol": "GC=F",
       "price": 3588.9,
-      "changePercent": null,
+      "changePercent": 1.565,
       "previousClose": 3603.1,
       "currency": "USD",
       "history": [],
@@ -95,7 +95,7 @@
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
       "price": 17.69,
-      "changePercent": 5.172,
+      "changePercent": 0,
       "previousClose": 15.43,
       "currency": "USD",
       "history": [
@@ -110,93 +110,93 @@
   "news": [
     {
       "source": "한국경제",
-      "title": "4000만원대 전기차 내놓더니 '불티'…1위 쏘렌토마저 제쳤다 [최수진의 모빌리티톡]",
-      "link": "https://www.hankyung.com/article/202612313740g",
-      "pubDate": "Fri, 01 Jan 2027 16:00:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "韓 경제 성적표 '세계 2위'라는데…30대에 물었더니 '충격' [신현보의 딥데이터]",
-      "link": "https://www.hankyung.com/article/202612313541H",
-      "pubDate": "Fri, 01 Jan 2027 15:30:02 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "새해 테슬라 사려던 사람들 어쩌나…\"작년에 살 걸\" 울상 [프라이스&]",
-      "link": "https://www.hankyung.com/article/202701015092i",
-      "pubDate": "Fri, 01 Jan 2027 15:28:12 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "한겨울 맨몸으로 7㎞ 달렸다…새해 첫날 2027명 몰린 대전",
-      "link": "https://www.hankyung.com/article/202701015085i",
-      "pubDate": "Fri, 01 Jan 2027 15:18:34 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "[단독] AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
-      "link": "https://www.hankyung.com/article/202701015017i",
-      "pubDate": "Fri, 01 Jan 2027 15:06:58 +0900"
+      "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
+      "link": "https://www.hankyung.com/article/202612301539H",
+      "pubDate": "Fri, 01 Jan 2027 21:00:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "link": "https://www.yna.co.kr/view/AKR20270101046000011",
-      "pubDate": "Fri, 1 Jan 2027 15:00:00 +0900"
+      "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+      "link": "https://www.yna.co.kr/view/AKR20270101065500003",
+      "pubDate": "Fri, 1 Jan 2027 19:48:43 +0900"
     },
     {
       "source": "한국경제",
-      "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
-      "link": "https://www.hankyung.com/article/2027010150437",
-      "pubDate": "Fri, 01 Jan 2027 14:28:14 +0900"
+      "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+      "link": "https://www.hankyung.com/article/2027010153657",
+      "pubDate": "Fri, 01 Jan 2027 19:42:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
+      "link": "https://www.hankyung.com/article/202701015332i",
+      "pubDate": "Fri, 01 Jan 2027 19:12:05 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
-      "link": "https://www.yna.co.kr/view/AKR20270101045100546",
-      "pubDate": "Fri, 1 Jan 2027 14:04:31 +0900"
+      "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
+      "link": "https://www.yna.co.kr/view/AKR20270101062200002",
+      "pubDate": "Fri, 1 Jan 2027 18:48:47 +0900"
     },
     {
       "source": "한국경제",
-      "title": "끝의 시작, 2027년 은퇴의 새로운 기준과 미래 변화",
-      "link": "https://www.hankyung.com/article/202612313093i",
-      "pubDate": "Fri, 01 Jan 2027 14:00:03 +0900"
+      "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+      "link": "https://www.hankyung.com/article/2027010153167",
+      "pubDate": "Fri, 01 Jan 2027 18:26:39 +0900"
     },
     {
       "source": "한국경제",
-      "title": "먹는 것도 아닌데 10시간씩 대기…2030 홀린 '만두' 정체 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202701014907i",
-      "pubDate": "Fri, 01 Jan 2027 14:00:02 +0900"
+      "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
+      "link": "https://www.hankyung.com/article/202612314130i",
+      "pubDate": "Fri, 01 Jan 2027 18:12:09 +0900"
     },
     {
       "source": "한국경제",
-      "title": "정용진, 트럼프 신년행사 참석…머스크·루비오도 한자리에",
-      "link": "https://www.hankyung.com/article/2027010149847",
-      "pubDate": "Fri, 01 Jan 2027 13:27:00 +0900"
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "link": "https://www.hankyung.com/article/2027010152391",
+      "pubDate": "Fri, 01 Jan 2027 18:02:16 +0900"
     },
     {
       "source": "한국경제",
-      "title": "\"월세 감당 못해\" 결국 문 닫더니…먹자골목 빈자리 채운 정체 [벼랑 끝 자영업①]",
-      "link": "https://www.hankyung.com/article/202612301443g",
-      "pubDate": "Fri, 01 Jan 2027 13:00:02 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류",
-      "link": "https://www.yna.co.kr/view/AKR20270101040400030",
-      "pubDate": "Fri, 1 Jan 2027 12:59:42 +0900"
+      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
+      "link": "https://www.hankyung.com/article/2027010152371",
+      "pubDate": "Fri, 01 Jan 2027 18:00:50 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[포토] 정미년 새해 소망 띄웠다…하나은행 신입행원들의 비행",
-      "link": "https://www.hankyung.com/article/202701014925i",
-      "pubDate": "Fri, 01 Jan 2027 12:51:48 +0900"
+      "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+      "link": "https://www.hankyung.com/article/2027010152761",
+      "pubDate": "Fri, 01 Jan 2027 17:59:56 +0900"
     },
     {
       "source": "한국경제",
-      "title": "새해부터 전국 편의점 발칵 뒤집혔다…12년 전 무슨 일이 [권용훈의 유통史]",
-      "link": "https://www.hankyung.com/article/202701014843i",
-      "pubDate": "Fri, 01 Jan 2027 12:00:02 +0900"
+      "title": "드리블에 몸싸움까지…테슬라, 3세대 옵티머스 공개",
+      "link": "https://www.hankyung.com/article/2027010152771",
+      "pubDate": "Fri, 01 Jan 2027 17:58:15 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+      "link": "https://www.hankyung.com/article/2027010152791",
+      "pubDate": "Fri, 01 Jan 2027 17:57:57 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "해외건설 수주 5년 만에 최저",
+      "link": "https://www.hankyung.com/article/2027010152781",
+      "pubDate": "Fri, 01 Jan 2027 17:57:43 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "최태원 \"상득익창의 지혜로 AI 플라이휠 성장 이어가자\"",
+      "link": "https://www.hankyung.com/article/2027010152801",
+      "pubDate": "Fri, 01 Jan 2027 17:57:26 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "박정원 \"AI 주도권 확보 위한 투자 지속\"",
+      "link": "https://www.hankyung.com/article/2027010152811",
+      "pubDate": "Fri, 01 Jan 2027 17:56:59 +0900"
     }
   ]
 }
