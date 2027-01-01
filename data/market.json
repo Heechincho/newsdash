@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:37:08.958Z",
+  "updatedAt": "2027-01-01T22:27:22.838Z",
   "instruments": [
     {
       "key": "sp500",
@@ -57,7 +57,7 @@
       "label": "WTI유가",
       "symbol": "CL=F",
       "price": 80.64,
-      "changePercent": 5.605,
+      "changePercent": null,
       "previousClose": 79.89,
       "currency": "USD",
       "history": [],
@@ -68,7 +68,7 @@
       "label": "금",
       "symbol": "GC=F",
       "price": 3588.9,
-      "changePercent": 1.565,
+      "changePercent": null,
       "previousClose": 3603.1,
       "currency": "USD",
       "history": [],
@@ -109,10 +109,70 @@
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
-      "link": "https://www.hankyung.com/article/202612301539H",
-      "pubDate": "Fri, 01 Jan 2027 21:00:02 +0900"
+      "source": "연합뉴스",
+      "title": "새해에도 인천 연안여객선 유류할증료 최고 단계…9개월 연속",
+      "link": "https://www.yna.co.kr/view/AKR20261231108600065",
+      "pubDate": "Sat, 2 Jan 2027 07:17:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+      "link": "https://www.yna.co.kr/view/AKR20261231151700003",
+      "pubDate": "Sat, 2 Jan 2027 07:05:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[바이오2027] ①국산 에페 가세로 3파전 된 비만약 시장…경쟁 본격화할까",
+      "link": "https://www.yna.co.kr/view/AKR20261225028300017",
+      "pubDate": "Sat, 2 Jan 2027 07:01:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
+      "link": "https://www.yna.co.kr/view/AKR20261231122700008",
+      "pubDate": "Sat, 2 Jan 2027 07:01:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[신상잇슈] 스타벅스 '라이스 크림 라테'·파리바게뜨 '복떡이 케이크'",
+      "link": "https://www.yna.co.kr/view/AKR20261231120900030",
+      "pubDate": "Sat, 2 Jan 2027 07:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[금주핫템] 코웨이 '비렉스 세렌토 프레임'·형지엘리트 '워크웨어'",
+      "link": "https://www.yna.co.kr/view/AKR20261230174800030",
+      "pubDate": "Sat, 2 Jan 2027 07:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로",
+      "link": "https://www.yna.co.kr/view/AKR20261231163700003",
+      "pubDate": "Sat, 2 Jan 2027 06:31:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "대구 서구, 취약계층 일자리 사업 추진…4일부터 모집",
+      "link": "https://www.yna.co.kr/view/AKR20261231073700053",
+      "pubDate": "Sat, 2 Jan 2027 06:30:01 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
+      "link": "https://www.yna.co.kr/view/AKR20261230162100003",
+      "pubDate": "Sat, 2 Jan 2027 06:05:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "비정규직 비중 상승 원인 달랐다…고령화·청년 정규직 감소",
+      "link": "https://www.yna.co.kr/view/AKR20270101054200530",
+      "pubDate": "Sat, 2 Jan 2027 06:05:00 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "주유소 휘발윳값 33주째 하락…경유 10개월만에 1천800원 밑돌아",
+      "link": "https://www.yna.co.kr/view/AKR20270101064700003",
+      "pubDate": "Sat, 2 Jan 2027 06:00:01 +0900"
     },
     {
       "source": "연합뉴스",
@@ -121,82 +181,22 @@
       "pubDate": "Fri, 1 Jan 2027 19:48:43 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
-      "link": "https://www.hankyung.com/article/2027010153657",
-      "pubDate": "Fri, 01 Jan 2027 19:42:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
-      "link": "https://www.hankyung.com/article/202701015332i",
-      "pubDate": "Fri, 01 Jan 2027 19:12:05 +0900"
-    },
-    {
       "source": "연합뉴스",
       "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
       "link": "https://www.yna.co.kr/view/AKR20270101062200002",
       "pubDate": "Fri, 1 Jan 2027 18:48:47 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
-      "link": "https://www.hankyung.com/article/2027010153167",
-      "pubDate": "Fri, 01 Jan 2027 18:26:39 +0900"
+      "source": "연합뉴스",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20270101046000011",
+      "pubDate": "Fri, 1 Jan 2027 15:00:00 +0900"
     },
     {
-      "source": "한국경제",
-      "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
-      "link": "https://www.hankyung.com/article/202612314130i",
-      "pubDate": "Fri, 01 Jan 2027 18:12:09 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-      "link": "https://www.hankyung.com/article/2027010152391",
-      "pubDate": "Fri, 01 Jan 2027 18:02:16 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
-      "link": "https://www.hankyung.com/article/2027010152371",
-      "pubDate": "Fri, 01 Jan 2027 18:00:50 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
-      "link": "https://www.hankyung.com/article/2027010152761",
-      "pubDate": "Fri, 01 Jan 2027 17:59:56 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "드리블에 몸싸움까지…테슬라, 3세대 옵티머스 공개",
-      "link": "https://www.hankyung.com/article/2027010152771",
-      "pubDate": "Fri, 01 Jan 2027 17:58:15 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
-      "link": "https://www.hankyung.com/article/2027010152791",
-      "pubDate": "Fri, 01 Jan 2027 17:57:57 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "해외건설 수주 5년 만에 최저",
-      "link": "https://www.hankyung.com/article/2027010152781",
-      "pubDate": "Fri, 01 Jan 2027 17:57:43 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "최태원 \"상득익창의 지혜로 AI 플라이휠 성장 이어가자\"",
-      "link": "https://www.hankyung.com/article/2027010152801",
-      "pubDate": "Fri, 01 Jan 2027 17:57:26 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "박정원 \"AI 주도권 확보 위한 투자 지속\"",
-      "link": "https://www.hankyung.com/article/2027010152811",
-      "pubDate": "Fri, 01 Jan 2027 17:56:59 +0900"
+      "source": "연합뉴스",
+      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
+      "link": "https://www.yna.co.kr/view/AKR20270101045100546",
+      "pubDate": "Fri, 1 Jan 2027 14:04:31 +0900"
     }
   ]
 }
