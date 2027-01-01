@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T19:44:59.525Z",
+  "updatedAt": "2027-01-01T00:57:39.139Z",
   "instruments": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7240.85,
-      "changePercent": -1.236,
+      "price": 7265.61,
+      "changePercent": -0.898,
       "previousClose": 7378.44,
       "currency": "USD",
       "history": [
@@ -14,7 +14,7 @@
         7418.97021484375,
         7393.39990234375,
         7331.43994140625,
-        7240.85009765625
+        7265.60986328125
       ],
       "ok": true
     },
@@ -22,8 +22,8 @@
       "key": "nasdaq",
       "label": "나스닥",
       "symbol": "^IXIC",
-      "price": 24389.695,
-      "changePercent": -1.375,
+      "price": 24493.168,
+      "changePercent": -0.957,
       "previousClose": 25028.96,
       "currency": "USD",
       "history": [
@@ -31,7 +31,7 @@
         25090.630859375,
         24936.330078125,
         24729.8203125,
-        24389.6953125
+        24493.16796875
       ],
       "ok": true
     },
@@ -39,8 +39,8 @@
       "key": "dow",
       "label": "다우존스",
       "symbol": "^DJI",
-      "price": 49392.38,
-      "changePercent": -1.141,
+      "price": 49520.78,
+      "changePercent": -0.884,
       "previousClose": 50106.46,
       "currency": "USD",
       "history": [
@@ -48,7 +48,7 @@
         50481.921875,
         50455.94140625,
         49962.51171875,
-        49392.37890625
+        49520.78125
       ],
       "ok": true
     },
@@ -56,8 +56,8 @@
       "key": "wti",
       "label": "WTI유가",
       "symbol": "CL=F",
-      "price": 80.98,
-      "changePercent": 6.05,
+      "price": 80.64,
+      "changePercent": null,
       "previousClose": 79.89,
       "currency": "USD",
       "history": [],
@@ -67,8 +67,8 @@
       "key": "gold",
       "label": "금",
       "symbol": "GC=F",
-      "price": 3590.3,
-      "changePercent": 1.605,
+      "price": 3588.9,
+      "changePercent": null,
       "previousClose": 3603.1,
       "currency": "USD",
       "history": [],
@@ -78,15 +78,15 @@
       "key": "dollarIndex",
       "label": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 107.434,
-      "changePercent": 0.406,
+      "price": 107.447,
+      "changePercent": 0.007,
       "previousClose": 106.4,
       "currency": "USD",
       "history": [
         106.4000015258789,
         106.80999755859375,
         107,
-        107.43399810791016
+        107.4469985961914
       ],
       "ok": true
     },
@@ -94,109 +94,109 @@
       "key": "vix",
       "label": "VIX(변동성지수)",
       "symbol": "^VIX",
-      "price": 18.41,
-      "changePercent": 9.447,
+      "price": 17.69,
+      "changePercent": 5.172,
       "previousClose": 15.43,
       "currency": "USD",
       "history": [
         15.430000305175781,
         15.550000190734863,
         16.81999969482422,
-        18.40999984741211
+        17.690000534057617
       ],
       "ok": true
     }
   ],
   "news": [
     {
-      "source": "한국경제",
-      "title": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신영의 개장전 요것만]",
-      "link": "https://www.hankyung.com/article/202701014475i",
-      "pubDate": "Fri, 01 Jan 2027 00:36:22 +0900"
+      "source": "연합뉴스",
+      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+      "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+      "pubDate": "Fri, 1 Jan 2027 09:48:07 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231082300030",
-      "pubDate": "Fri, 1 Jan 2027 00:00:12 +0900"
+      "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+      "link": "https://www.yna.co.kr/view/AKR20270101023951003",
+      "pubDate": "Fri, 1 Jan 2027 09:30:35 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
+      "link": "https://www.hankyung.com/article/2027010147377",
+      "pubDate": "Fri, 01 Jan 2027 09:07:20 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+      "link": "https://www.hankyung.com/article/2027010147367",
+      "pubDate": "Fri, 01 Jan 2027 09:06:41 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
+      "link": "https://www.hankyung.com/article/2027010147347",
+      "pubDate": "Fri, 01 Jan 2027 09:05:59 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231108500530",
-      "pubDate": "Fri, 1 Jan 2027 00:00:10 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
-      "link": "https://www.hankyung.com/article/2026123127681",
-      "pubDate": "Fri, 01 Jan 2027 00:00:05 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
-      "link": "https://www.hankyung.com/article/202612314393i",
-      "pubDate": "Thu, 31 Dec 2026 22:59:36 +0900"
+      "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
+      "link": "https://www.yna.co.kr/view/AKR20270101025600003",
+      "pubDate": "Fri, 1 Jan 2027 09:05:55 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
-      "link": "https://www.yna.co.kr/view/AKR20261231162700530",
-      "pubDate": "Thu, 31 Dec 2026 21:35:00 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "일주일 새 현금 3조원 풀렸다…46년 만에 기록 갈아치운 까닭",
-      "link": "https://www.hankyung.com/article/202612314304i",
-      "pubDate": "Thu, 31 Dec 2026 21:11:56 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "연봉 1억 직원 성과급 얼마길래…삼성SDS 노조 '부글'",
-      "link": "https://www.hankyung.com/article/2026123143207",
-      "pubDate": "Thu, 31 Dec 2026 21:06:24 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "회식 대신 집에서 한잔하더니…한국인들 푹 빠진 '이 맥주'",
-      "link": "https://www.hankyung.com/article/202612313293g",
-      "pubDate": "Thu, 31 Dec 2026 21:00:01 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "요즘 밥값 아낀다더니…나흘 만에 200억 대박 터트린 곳 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612309933i",
-      "pubDate": "Thu, 31 Dec 2026 20:00:01 +0900"
+      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
+      "link": "https://www.yna.co.kr/view/AKR20270101024900003",
+      "pubDate": "Fri, 1 Jan 2027 09:04:57 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
-      "link": "https://www.yna.co.kr/view/AKR20261231157300054",
-      "pubDate": "Thu, 31 Dec 2026 19:31:43 +0900"
+      "title": "[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
+      "link": "https://www.yna.co.kr/view/AKR20270101025400003",
+      "pubDate": "Fri, 1 Jan 2027 09:04:39 +0900"
     },
     {
       "source": "한국경제",
-      "title": "트럼프 구리관세 확정에 뉴욕구리 18% 폭등…세계 공급난 비상",
-      "link": "https://www.hankyung.com/article/202612314231i",
-      "pubDate": "Thu, 31 Dec 2026 19:22:53 +0900"
+      "title": "[속보] 12월 수출 1413억달러로 월 기준 최대…103.5%↑",
+      "link": "https://www.hankyung.com/article/2027010147257",
+      "pubDate": "Fri, 01 Jan 2027 09:01:56 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231156300001",
-      "pubDate": "Thu, 31 Dec 2026 19:18:00 +0900"
+      "title": "[속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑",
+      "link": "https://www.yna.co.kr/view/AKR20270101024000003",
+      "pubDate": "Fri, 1 Jan 2027 09:01:14 +0900"
     },
     {
       "source": "한국경제",
-      "title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
-      "link": "https://www.hankyung.com/article/202612314221i",
-      "pubDate": "Thu, 31 Dec 2026 19:07:32 +0900"
+      "title": "[속보] 작년 수출 1조1931억달러로 68% 증가…사상 최대",
+      "link": "https://www.hankyung.com/article/2027010147237",
+      "pubDate": "Fri, 01 Jan 2027 09:01:09 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231082051003",
-      "pubDate": "Thu, 31 Dec 2026 19:01:13 +0900"
+      "title": "[1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대",
+      "link": "https://www.yna.co.kr/view/AKR20270101023900003",
+      "pubDate": "Fri, 1 Jan 2027 09:00:21 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "고가 피규어 수입하며 세관에 허위 신고한 40대 벌금형",
+      "link": "https://www.yna.co.kr/view/AKR20261231094100051",
+      "pubDate": "Fri, 1 Jan 2027 09:00:06 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[단독] '서울 하늘' 선점한 스타벅스, 1호점은 경매 넘어가",
+      "link": "https://www.hankyung.com/article/202612241535i",
+      "pubDate": "Fri, 01 Jan 2027 09:00:05 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[신년사] 주병기 \"식품·에너지·교육·주거 등 민생분야 집중 감시\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231168400002",
+      "pubDate": "Fri, 1 Jan 2027 09:00:02 +0900"
     }
   ]
 }
