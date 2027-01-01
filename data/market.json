@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:57:39.139Z",
+  "updatedAt": "2027-01-01T08:01:20.637Z",
   "instruments": [
     {
       "key": "sp500",
@@ -31,7 +31,7 @@
         25090.630859375,
         24936.330078125,
         24729.8203125,
-        24493.16796875
+        24493.169921875
       ],
       "ok": true
     },
@@ -86,7 +86,7 @@
         106.4000015258789,
         106.80999755859375,
         107,
-        107.4469985961914
+        107.44000244140625
       ],
       "ok": true
     },
@@ -109,94 +109,94 @@
   ],
   "news": [
     {
-      "source": "연합뉴스",
-      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
-      "link": "https://www.yna.co.kr/view/AKR20270101028100009",
-      "pubDate": "Fri, 1 Jan 2027 09:48:07 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
-      "link": "https://www.yna.co.kr/view/AKR20270101023951003",
-      "pubDate": "Fri, 1 Jan 2027 09:30:35 +0900"
+      "source": "한국경제",
+      "title": "4000만원대 전기차 내놓더니 '불티'…1위 쏘렌토마저 제쳤다 [최수진의 모빌리티톡]",
+      "link": "https://www.hankyung.com/article/202612313740g",
+      "pubDate": "Fri, 01 Jan 2027 16:00:01 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
-      "link": "https://www.hankyung.com/article/2027010147377",
-      "pubDate": "Fri, 01 Jan 2027 09:07:20 +0900"
+      "title": "韓 경제 성적표 '세계 2위'라는데…30대에 물었더니 '충격' [신현보의 딥데이터]",
+      "link": "https://www.hankyung.com/article/202612313541H",
+      "pubDate": "Fri, 01 Jan 2027 15:30:02 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
-      "link": "https://www.hankyung.com/article/2027010147367",
-      "pubDate": "Fri, 01 Jan 2027 09:06:41 +0900"
+      "title": "새해 테슬라 사려던 사람들 어쩌나…\"작년에 살 걸\" 울상 [프라이스&]",
+      "link": "https://www.hankyung.com/article/202701015092i",
+      "pubDate": "Fri, 01 Jan 2027 15:28:12 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
-      "link": "https://www.hankyung.com/article/2027010147347",
-      "pubDate": "Fri, 01 Jan 2027 09:05:59 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
-      "link": "https://www.yna.co.kr/view/AKR20270101025600003",
-      "pubDate": "Fri, 1 Jan 2027 09:05:55 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
-      "link": "https://www.yna.co.kr/view/AKR20270101024900003",
-      "pubDate": "Fri, 1 Jan 2027 09:04:57 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
-      "link": "https://www.yna.co.kr/view/AKR20270101025400003",
-      "pubDate": "Fri, 1 Jan 2027 09:04:39 +0900"
+      "title": "한겨울 맨몸으로 7㎞ 달렸다…새해 첫날 2027명 몰린 대전",
+      "link": "https://www.hankyung.com/article/202701015085i",
+      "pubDate": "Fri, 01 Jan 2027 15:18:34 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[속보] 12월 수출 1413억달러로 월 기준 최대…103.5%↑",
-      "link": "https://www.hankyung.com/article/2027010147257",
-      "pubDate": "Fri, 01 Jan 2027 09:01:56 +0900"
+      "title": "[단독] AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+      "link": "https://www.hankyung.com/article/202701015017i",
+      "pubDate": "Fri, 01 Jan 2027 15:06:58 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑",
-      "link": "https://www.yna.co.kr/view/AKR20270101024000003",
-      "pubDate": "Fri, 1 Jan 2027 09:01:14 +0900"
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20270101046000011",
+      "pubDate": "Fri, 1 Jan 2027 15:00:00 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[속보] 작년 수출 1조1931억달러로 68% 증가…사상 최대",
-      "link": "https://www.hankyung.com/article/2027010147237",
-      "pubDate": "Fri, 01 Jan 2027 09:01:09 +0900"
+      "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+      "link": "https://www.hankyung.com/article/2027010150437",
+      "pubDate": "Fri, 01 Jan 2027 14:28:14 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대",
-      "link": "https://www.yna.co.kr/view/AKR20270101023900003",
-      "pubDate": "Fri, 1 Jan 2027 09:00:21 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "고가 피규어 수입하며 세관에 허위 신고한 40대 벌금형",
-      "link": "https://www.yna.co.kr/view/AKR20261231094100051",
-      "pubDate": "Fri, 1 Jan 2027 09:00:06 +0900"
+      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
+      "link": "https://www.yna.co.kr/view/AKR20270101045100546",
+      "pubDate": "Fri, 1 Jan 2027 14:04:31 +0900"
     },
     {
       "source": "한국경제",
-      "title": "[단독] '서울 하늘' 선점한 스타벅스, 1호점은 경매 넘어가",
-      "link": "https://www.hankyung.com/article/202612241535i",
-      "pubDate": "Fri, 01 Jan 2027 09:00:05 +0900"
+      "title": "끝의 시작, 2027년 은퇴의 새로운 기준과 미래 변화",
+      "link": "https://www.hankyung.com/article/202612313093i",
+      "pubDate": "Fri, 01 Jan 2027 14:00:03 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "먹는 것도 아닌데 10시간씩 대기…2030 홀린 '만두' 정체 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202701014907i",
+      "pubDate": "Fri, 01 Jan 2027 14:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "정용진, 트럼프 신년행사 참석…머스크·루비오도 한자리에",
+      "link": "https://www.hankyung.com/article/2027010149847",
+      "pubDate": "Fri, 01 Jan 2027 13:27:00 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"월세 감당 못해\" 결국 문 닫더니…먹자골목 빈자리 채운 정체 [벼랑 끝 자영업①]",
+      "link": "https://www.hankyung.com/article/202612301443g",
+      "pubDate": "Fri, 01 Jan 2027 13:00:02 +0900"
     },
     {
       "source": "연합뉴스",
-      "title": "[신년사] 주병기 \"식품·에너지·교육·주거 등 민생분야 집중 감시\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231168400002",
-      "pubDate": "Fri, 1 Jan 2027 09:00:02 +0900"
+      "title": "정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류",
+      "link": "https://www.yna.co.kr/view/AKR20270101040400030",
+      "pubDate": "Fri, 1 Jan 2027 12:59:42 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[포토] 정미년 새해 소망 띄웠다…하나은행 신입행원들의 비행",
+      "link": "https://www.hankyung.com/article/202701014925i",
+      "pubDate": "Fri, 01 Jan 2027 12:51:48 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "새해부터 전국 편의점 발칵 뒤집혔다…12년 전 무슨 일이 [권용훈의 유통史]",
+      "link": "https://www.hankyung.com/article/202701014843i",
+      "pubDate": "Fri, 01 Jan 2027 12:00:02 +0900"
     }
   ]
 }
