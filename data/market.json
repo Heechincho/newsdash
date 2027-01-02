@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:51:49.219Z",
+  "updatedAt": "2027-01-02T09:59:24.681Z",
   "instruments": [
     {
       "key": "sp500",
@@ -110,6 +110,48 @@
   "news": [
     {
       "source": "연합뉴스",
+      "title": "제28대 중기중앙회장 선거에 6명 후보 등록…내일부터 선거운동",
+      "link": "https://www.yna.co.kr/view/AKR20270102066000030",
+      "pubDate": "Sat, 2 Jan 2027 18:32:45 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "'이럴 거면 고기만 먹지'…삼겹살보다 비싸진 '이 채소' [프라이스&]",
+      "link": "https://www.hankyung.com/article/202701026021i",
+      "pubDate": "Sat, 02 Jan 2027 17:00:02 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+      "link": "https://www.hankyung.com/article/2027010260127",
+      "pubDate": "Sat, 02 Jan 2027 16:20:37 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "트럼프 장남 옆에 선 정용진 회장, 턱시도 펼쳤더니…'깜짝'",
+      "link": "https://www.hankyung.com/article/2027010259397",
+      "pubDate": "Sat, 02 Jan 2027 14:39:53 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "휘발유 최고가격제 풀자마자 이란 공습…정부 '비상'",
+      "link": "https://www.hankyung.com/article/2027010259177",
+      "pubDate": "Sat, 02 Jan 2027 14:02:34 +0900"
+    },
+    {
+      "source": "연합뉴스",
+      "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+      "link": "https://www.yna.co.kr/view/AKR20270101054400002",
+      "pubDate": "Sat, 2 Jan 2027 13:00:01 +0900"
+    },
+    {
+      "source": "한국경제",
+      "title": "\"어릴 때 보던 해리포터인데\"…3040 지갑 열게 한 마법 [권용훈의 트렌드워치]",
+      "link": "https://www.hankyung.com/article/202612312611i",
+      "pubDate": "Sat, 02 Jan 2027 12:00:02 +0900"
+    },
+    {
+      "source": "연합뉴스",
       "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
       "link": "https://www.yna.co.kr/view/AKR20261230061100980",
       "pubDate": "Sat, 2 Jan 2027 10:30:03 +0900"
@@ -155,48 +197,6 @@
       "title": "中 큰손 매출 7% 줄어든 日 백화점…韓 백화점은 2.6배로 [권용훈의 트렌드워치]",
       "link": "https://www.hankyung.com/article/202612309780i",
       "pubDate": "Sat, 02 Jan 2027 09:00:06 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
-      "link": "https://www.yna.co.kr/view/AKR20261231130200004",
-      "pubDate": "Sat, 2 Jan 2027 09:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "30년 터줏대감도 못 버텼다…사라지는 '밤의 랜드마크' [벼랑 끝 자영업②]",
-      "link": "https://www.hankyung.com/article/202612312547g",
-      "pubDate": "Sat, 02 Jan 2027 09:00:04 +0900"
-    },
-    {
-      "source": "한국경제",
-      "title": "\"유통기한 단 하루\"…중국 MZ 몰려간 간식 가게의 비밀",
-      "link": "https://www.hankyung.com/article/202610253682i",
-      "pubDate": "Sat, 02 Jan 2027 09:00:03 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[코인인사이트] 거래도 상담도 멈췄다…'개점휴업' 코인 거래소",
-      "link": "https://www.yna.co.kr/view/AKR20270101059600002",
-      "pubDate": "Sat, 2 Jan 2027 09:00:01 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "지역화폐 '양평통보' 인센티브 8→11% 인상",
-      "link": "https://www.yna.co.kr/view/AKR20261231116400061",
-      "pubDate": "Sat, 2 Jan 2027 08:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[신간] 일상의 언어로 쓴 경제 에세이…'경제가 이렇게 쉬웠어요?'",
-      "link": "https://www.yna.co.kr/view/AKR20261231112200005",
-      "pubDate": "Sat, 2 Jan 2027 08:00:05 +0900"
-    },
-    {
-      "source": "연합뉴스",
-      "title": "[다음주 경제] 수출 호황에 외환보유액 4천500억달러 넘었나",
-      "link": "https://www.yna.co.kr/view/AKR20270102010400002",
-      "pubDate": "Sat, 2 Jan 2027 07:49:04 +0900"
     }
   ]
 }
